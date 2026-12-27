@@ -1,0 +1,9 @@
+policy,marginal,familywise
+Acquired,2,4
+Bilinear,2,4
+Bicubic,3,4
+Smooth bic.,2,4
+Sharp bic.,1,4
+Learned,0,1
+Resto. pool,0,3
+All-action,1,3

@@ -1,0 +1,60 @@
+{
+ "passed": true,
+ "problems": [],
+ "roles": {
+  "training": {
+   "components": 1633,
+   "images": 1788,
+   "class_3": 1362,
+   "class_4": 289,
+   "class_6": 137
+  },
+  "checkpoint_selection": {
+   "components": 254,
+   "images": 254,
+   "class_3": 250,
+   "class_4": 0,
+   "class_6": 4
+  },
+  "score_fitting": {
+   "components": 406,
+   "images": 406,
+   "class_3": 400,
+   "class_4": 0,
+   "class_6": 6
+  },
+  "tuning": {
+   "components": 352,
+   "images": 352,
+   "class_3": 350,
+   "class_4": 0,
+   "class_6": 2
+  },
+  "preview_source": {
+   "components": 404,
+   "images": 404,
+   "class_3": 400,
+   "class_4": 0,
+   "class_6": 4
+  },
+  "eligible_qualification": {
+   "components": 836,
+   "images": 837,
+   "class_3": 833,
+   "class_4": 0,
+   "class_6": 4
+  },
+  "eligible_test": {
+   "components": 390,
+   "images": 391,
+   "class_3": 391,
+   "class_4": 0,
+   "class_6": 0
+  }
+ },
+ "pairs_of_roles_compared": 21,
+ "components_shared_by_any_pair": 0,
+ "reserved_identifiers": 1320,
+ "reserved_images_in_development_roles": 0,
+ "reserved_images_in_development_folder": 0
+}

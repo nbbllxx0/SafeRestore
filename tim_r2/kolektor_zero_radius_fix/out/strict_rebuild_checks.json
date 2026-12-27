@@ -1,0 +1,45 @@
+{
+ "strict_labels_radius_independent": true,
+ "strict_equals_radius0_standard_label": true,
+ "label_changes_total": 138,
+ "by_radius": {
+  "0": 0,
+  "2": 4,
+  "4": 7,
+  "6": 15,
+  "8": 21,
+  "12": 38,
+  "16": 53
+ },
+ "directions": {
+  "1->0": 138
+ },
+ "by_role": {
+  "detector_val": 27,
+  "calibration": 64,
+  "test": 47
+ },
+ "raw_action_by_radius": {
+  "0": 0,
+  "2": 1,
+  "4": 1,
+  "6": 3,
+  "8": 6,
+  "12": 6,
+  "16": 9
+ },
+ "raw_action_calibration_by_radius": {
+  "0": 0,
+  "2": 0,
+  "4": 0,
+  "6": 0,
+  "8": 3,
+  "12": 3,
+  "16": 5
+ },
+ "native_kolektor_sdd2": {
+  "rows": 39140,
+  "strict_label_changes": 20,
+  "note": "columns not used by any reported analysis"
+ }
+}

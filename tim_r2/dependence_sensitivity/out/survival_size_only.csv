@@ -1,0 +1,51 @@
+threshold,repetition,variant,holdout_images,portfolio_qualifies,published_pair_qualifies,random_subsets_portfolio_share,random_subsets_published_pair_share
+0.98,1,representatives,311,yes,yes,1.0,1.0
+0.98,1,without development links,308,yes,yes,1.0,0.6865
+0.98,1,without groups in both roles,309,yes,yes,1.0,0.814
+0.98,1,without either,308,yes,yes,1.0,0.6675
+0.98,1,"without either, representatives",308,yes,yes,1.0,0.678
+0.95,1,representatives,199,no,no,0.5555,0.0375
+0.95,1,without development links,180,no,no,0.414,0.035
+0.95,1,without groups in both roles,194,no,no,0.5155,0.04
+0.95,1,without either,179,no,no,0.4055,0.034
+0.95,1,"without either, representatives",177,no,no,0.3985,0.0325
+0.98,2,representatives,311,yes,yes,1.0,1.0
+0.98,2,without development links,308,yes,yes,1.0,0.5075
+0.98,2,without groups in both roles,309,yes,yes,1.0,0.706
+0.98,2,without either,308,yes,yes,1.0,0.516
+0.98,2,"without either, representatives",308,yes,yes,1.0,0.509
+0.95,2,representatives,199,no,no,0.528,0.0395
+0.95,2,without development links,180,no,no,0.423,0.014
+0.95,2,without groups in both roles,194,no,no,0.5075,0.035
+0.95,2,without either,179,no,no,0.4425,0.014
+0.95,2,"without either, representatives",177,no,no,0.4245,0.014
+0.98,3,representatives,311,yes,yes,1.0,1.0
+0.98,3,without development links,308,yes,yes,1.0,1.0
+0.98,3,without groups in both roles,309,yes,yes,1.0,1.0
+0.98,3,without either,308,yes,yes,1.0,1.0
+0.98,3,"without either, representatives",308,yes,yes,1.0,1.0
+0.95,3,representatives,199,yes,yes,0.696,0.1075
+0.95,3,without development links,180,no,no,0.574,0.064
+0.95,3,without groups in both roles,194,yes,yes,0.6825,0.114
+0.95,3,without either,179,no,no,0.5705,0.0785
+0.95,3,"without either, representatives",177,no,no,0.532,0.0655
+0.98,4,representatives,311,yes,yes,1.0,1.0
+0.98,4,without development links,308,yes,yes,1.0,1.0
+0.98,4,without groups in both roles,309,yes,yes,1.0,1.0
+0.98,4,without either,308,yes,yes,1.0,1.0
+0.98,4,"without either, representatives",308,yes,yes,1.0,1.0
+0.95,4,representatives,199,no,no,0.478,0.122
+0.95,4,without development links,180,no,no,0.4085,0.0875
+0.95,4,without groups in both roles,194,no,no,0.431,0.1035
+0.95,4,without either,179,no,no,0.392,0.08
+0.95,4,"without either, representatives",177,no,no,0.3735,0.0815
+0.98,5,representatives,311,yes,yes,1.0,1.0
+0.98,5,without development links,308,yes,yes,1.0,1.0
+0.98,5,without groups in both roles,309,yes,yes,1.0,1.0
+0.98,5,without either,308,yes,yes,1.0,1.0
+0.98,5,"without either, representatives",308,yes,yes,1.0,1.0
+0.95,5,representatives,199,yes,no,0.983,0.175
+0.95,5,without development links,180,yes,no,0.933,0.069
+0.95,5,without groups in both roles,194,yes,no,0.966,0.1295
+0.95,5,without either,179,yes,no,0.9225,0.058
+0.95,5,"without either, representatives",177,yes,no,0.927,0.0595

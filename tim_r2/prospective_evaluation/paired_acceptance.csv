@@ -1,0 +1,3 @@
+contrast,role,first_qualified,second_qualified,n11,n10,n01,n00,images,first_accepted,second_accepted,difference,interval_95_low,interval_95_high,p_value,verdict
+portfolio_fixed_sequence minus tuning_selected,primary contrast,True,True,347,0,31,12,390,347,378,-0.07948717948717948,-0.11565484409161828,-0.04048176877137959,9.313225746154785e-10,loss
+portfolio_fixed_sequence minus acquired,"second named contrast, two complete operating rules",True,True,317,30,9,34,390,347,326,0.05384615384615385,none: descriptive,none: descriptive,none: descriptive,descriptive only

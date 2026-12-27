@@ -1,0 +1,109 @@
+{
+ "project_env_alpha_star_max_abs_diff": 3.3306690738754696e-16,
+ "project_env_qualification_identical": true,
+ "radius0_secondary_peak": {
+  "201_detector_val": {
+   "rows": 2094,
+   "changed": 963,
+   "stored_nonzero": 0,
+   "no_call_rows": 1131
+  },
+  "201_calibration": {
+   "rows": 3624,
+   "changed": 1609,
+   "stored_nonzero": 0,
+   "no_call_rows": 2015
+  },
+  "201_test": {
+   "rows": 6024,
+   "changed": 2624,
+   "stored_nonzero": 0,
+   "no_call_rows": 3400
+  },
+  "203_detector_val": {
+   "rows": 2094,
+   "changed": 759,
+   "stored_nonzero": 0,
+   "no_call_rows": 1335
+  },
+  "203_calibration": {
+   "rows": 3624,
+   "changed": 1298,
+   "stored_nonzero": 0,
+   "no_call_rows": 2326
+  },
+  "203_test": {
+   "rows": 6024,
+   "changed": 1937,
+   "stored_nonzero": 0,
+   "no_call_rows": 4087
+  },
+  "207_detector_val": {
+   "rows": 2094,
+   "changed": 740,
+   "stored_nonzero": 0,
+   "no_call_rows": 1354
+  },
+  "207_calibration": {
+   "rows": 3624,
+   "changed": 1243,
+   "stored_nonzero": 0,
+   "no_call_rows": 2381
+  },
+  "207_test": {
+   "rows": 6024,
+   "changed": 2023,
+   "stored_nonzero": 0,
+   "no_call_rows": 4001
+  },
+  "211_detector_val": {
+   "rows": 2094,
+   "changed": 724,
+   "stored_nonzero": 0,
+   "no_call_rows": 1370
+  },
+  "211_calibration": {
+   "rows": 3624,
+   "changed": 1246,
+   "stored_nonzero": 0,
+   "no_call_rows": 2378
+  },
+  "211_test": {
+   "rows": 6024,
+   "changed": 1898,
+   "stored_nonzero": 0,
+   "no_call_rows": 4126
+  },
+  "223_detector_val": {
+   "rows": 2094,
+   "changed": 701,
+   "stored_nonzero": 0,
+   "no_call_rows": 1393
+  },
+  "223_calibration": {
+   "rows": 3624,
+   "changed": 1128,
+   "stored_nonzero": 0,
+   "no_call_rows": 2496
+  },
+  "223_test": {
+   "rows": 6024,
+   "changed": 1750,
+   "stored_nonzero": 0,
+   "no_call_rows": 4274
+  }
+ },
+ "secondary_peak_above_zero_regenerated_vs_stored": {
+  "rows": 352260,
+  "abs_diff_gt_0_001": 118,
+  "abs_diff_gt_0_01": 72,
+  "p99": 9.745359420776367e-05
+ },
+ "qual_8px_means": {
+  "ring_share_of_off_mask_calls": 0.9104258145981495,
+  "ring_share_of_all_calls": 0.21258167240333203,
+  "tolerant_pos": 0.023853211009174313,
+  "strict_pos": 0.48440366972477056,
+  "clean": 0.04727272727272728
+ }
+}

@@ -1,0 +1,16 @@
+role,class,images,working_mask_not_empty,working_mask_empty
+training,3,1362,1362,0
+training,4,289,289,0
+training,6,137,0,137
+checkpoint_selection,3,250,250,0
+checkpoint_selection,4,0,0,0
+checkpoint_selection,6,4,0,4
+score_fitting,3,400,400,0
+score_fitting,4,0,0,0
+score_fitting,6,6,1,5
+tuning,3,350,350,0
+tuning,4,0,0,0
+tuning,6,2,0,2
+preview_source,3,400,400,0
+preview_source,4,0,0,0
+preview_source,6,4,0,4

@@ -1,0 +1,50 @@
+{
+ "stored_values_compared_degraded_015": 80,
+ "target_0.10_portfolio": {
+  "qualified_of_5": 1,
+  "mean_acceptance": 0.0915
+ },
+ "target_0.10_tuning_selected": {
+  "qualified_of_5": 2,
+  "mean_acceptance": 0.1767
+ },
+ "target_0.12_portfolio": {
+  "qualified_of_5": 5,
+  "mean_acceptance": 0.3552
+ },
+ "target_0.12_tuning_selected": {
+  "qualified_of_5": 3,
+  "mean_acceptance": 0.2852
+ },
+ "target_0.15_portfolio": {
+  "qualified_of_5": 5,
+  "mean_acceptance": 0.4507
+ },
+ "target_0.15_tuning_selected": {
+  "qualified_of_5": 4,
+  "mean_acceptance": 0.3668
+ },
+ "target_0.20_portfolio": {
+  "qualified_of_5": 5,
+  "mean_acceptance": 0.5009
+ },
+ "target_0.20_tuning_selected": {
+  "qualified_of_5": 5,
+  "mean_acceptance": 0.5969
+ },
+ "stored_values_compared_native_015": 10,
+ "resampled_decisions_equal_in_both_implementations": 360,
+ "records_degraded": {
+  "rows": 384,
+  "label_differences": 0,
+  "largest_difference_of_a_number": 0.0015674233436584473
+ },
+ "records_equal_authors_function": 384,
+ "records_native": {
+  "rows": 256,
+  "label_differences": 0,
+  "largest_difference_of_a_number": 0.0017451643943786621
+ },
+ "prepared_images_equal": 64,
+ "all_equal": true
+}

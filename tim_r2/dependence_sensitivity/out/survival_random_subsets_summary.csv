@@ -1,0 +1,11 @@
+threshold,variant,holdout_images,holdout_clean,portfolio_qualifies,expected_same_size,expected_same_class,expected_same_size_and_class,share_same_size_min,share_same_size_max,share_same_class_min,share_same_class_max,share_same_size_and_class_min,share_same_size_and_class_max
+0.98,representatives,311,1,5,5.0,5.0,5.0,1.0,1.0,1.0,1.0,1.0,1.0
+0.98,without development links,308,0,5,5.0,5.0,5.0,1.0,1.0,1.0,1.0,1.0,1.0
+0.98,without groups in both roles,309,0,5,5.0,5.0,5.0,1.0,1.0,1.0,1.0,1.0,1.0
+0.98,without either,308,0,5,5.0,5.0,5.0,1.0,1.0,1.0,1.0,1.0,1.0
+0.98,"without either, representatives",308,0,5,5.0,5.0,5.0,1.0,1.0,1.0,1.0,1.0,1.0
+0.95,representatives,199,1,2,3.1695,5.0,3.2315,0.486,0.989,1.0,1.0,0.46,0.9875
+0.95,without development links,180,0,1,2.5485,5.0,2.779,0.3435,0.937,1.0,1.0,0.403,0.944
+0.95,without groups in both roles,194,0,2,2.996,5.0,3.142,0.4365,0.985,1.0,1.0,0.4575,0.97
+0.95,without either,179,0,1,2.5315,5.0,2.7175,0.354,0.936,1.0,1.0,0.387,0.933
+0.95,"without either, representatives",177,0,1,2.462,5.0,2.707,0.3295,0.929,1.0,1.0,0.3885,0.94

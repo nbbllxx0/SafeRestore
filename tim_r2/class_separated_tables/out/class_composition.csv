@@ -1,0 +1,11 @@
+dataset,repetition,tuning_defective,tuning_clean,hold-out_defective,hold-out_clean,test_defective,test_clean
+Carinthia-S,1,128,4,310,19,430,16
+Carinthia-S,2,128,4,310,19,430,16
+Carinthia-S,3,128,4,310,19,430,16
+Carinthia-S,4,128,4,310,19,430,16
+Carinthia-S,5,128,4,310,19,430,16
+KolektorSDD2,1,36,152,73,343,110,894
+KolektorSDD2,2,36,152,73,343,110,894
+KolektorSDD2,3,36,152,73,343,110,894
+KolektorSDD2,4,36,152,73,343,110,894
+KolektorSDD2,5,36,152,73,343,110,894

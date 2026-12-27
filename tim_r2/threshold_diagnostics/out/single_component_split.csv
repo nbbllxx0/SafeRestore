@@ -1,0 +1,7 @@
+domain,images,image_rows,distinct_images,passing_0.25,passing_and_localised_any,passing_and_localised_all,passing_and_any_overlap_any,passing_and_any_overlap_all,passing_and_iou_0.50_any,passing_and_iou_0.50_all,passing_and_iou_0.25_any,passing_and_iou_0.25_all
+carinthia_s,one component,23820,794,13902,13849,13849,13902,13902,10045,10045,12864,12864
+carinthia_s,two or more,2220,74,812,811,2,812,2,519,0,787,0
+carinthia_s,all,26040,868,14714,14660,13851,14714,13904,10564,10045,13651,12864
+kolektor_sdd2,one component,6060,202,3989,3405,3405,3989,3989,2312,2312,3708,3708
+kolektor_sdd2,two or more,510,17,356,338,278,356,284,236,92,355,207
+kolektor_sdd2,all,6570,219,4345,3743,3683,4345,4273,2548,2404,4063,3915

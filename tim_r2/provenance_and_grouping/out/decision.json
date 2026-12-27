@@ -1,0 +1,20 @@
+{
+ "decision": "go",
+ "eligible_components": 1226,
+ "eligible_images": 1228,
+ "eligible_by_class": {
+  "3": 1224,
+  "6": 4
+ },
+ "quarantined_images": 92,
+ "quarantined_by_class": {
+  "3": 22,
+  "6": 70
+ },
+ "qualification_components": 836,
+ "test_components": 390,
+ "chance_that_a_random_allocation_leaves_test_without_class_6": 0.216,
+ "upper_95_limit_if_all_class_6_representatives_were_clean_accepted_and_free_of_incidents": 0.527,
+ "links_with_correlation_1": 0,
+ "development_images_sharing_a_component_with_quarantined": 161
+}

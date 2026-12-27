@@ -1,0 +1,6 @@
+repetition,condition,action,label,stored,recomputed,stored_value,recomputed_value,limit
+1,nominal,learned,invention_error,0,1,0.001991047989577055,0.0020064825657755136,0.002
+1,jpeg50,learned,invention_error,0,1,0.0019878502935171127,0.0020037530921399593,0.002
+3,jpeg50,smooth_bicubic,invention_error,0,1,0.001996563980355859,0.00201204139739275,0.002
+3,jpeg50,learned,invention_error,0,1,0.001992247300222516,0.0020076909568160772,0.002
+4,jpeg50,smooth_bicubic,invention_error,1,0,0.0020077801309525967,0.0019920943304896355,0.002

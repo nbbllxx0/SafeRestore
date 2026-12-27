@@ -1,0 +1,73 @@
+tuning_pool,fit,arm,target,draws,gain,loss,portfolio_qualified,portfolio_acceptance,tuning_selected_qualified,tuning_selected_acceptance
+all,published 1,degraded,0.15,200,0.12,0.035,1.0,0.422,1.0,0.4079
+all,published 1,degraded,0.1,200,0.16,0.035,0.99,0.3796,0.79,0.2907
+tuning part,published 1,degraded,0.15,200,0.15,0.06,1.0,0.4135,0.99,0.401
+tuning part,published 1,degraded,0.1,200,0.45,0.08,1.0,0.3646,0.895,0.2911
+hold-out part,published 1,degraded,0.15,200,0.245,0.04,1.0,0.4205,0.92,0.3456
+hold-out part,published 1,degraded,0.1,200,0.11,0.04,0.99,0.3739,0.845,0.3144
+all,published 1,native,0.15,200,0.0,0.0,1.0,0.9982,1.0,0.9944
+all,published 1,native,0.1,200,0.0,0.0,1.0,0.9942,1.0,0.9944
+tuning part,published 1,native,0.15,200,0.0,0.0,1.0,0.9957,1.0,0.9922
+tuning part,published 1,native,0.1,200,0.0,0.005,1.0,0.9934,1.0,0.9922
+hold-out part,published 1,native,0.15,200,0.0,0.0,1.0,0.999,1.0,0.9954
+hold-out part,published 1,native,0.1,200,0.0,0.0,1.0,0.9946,1.0,0.9954
+all,published 2,degraded,0.15,200,0.065,0.16,1.0,0.4651,1.0,0.4728
+all,published 2,degraded,0.1,200,0.075,0.27,1.0,0.363,0.98,0.3694
+tuning part,published 2,degraded,0.15,200,0.005,0.28,1.0,0.4547,0.99,0.4696
+tuning part,published 2,degraded,0.1,200,0.0,0.105,0.91,0.3305,0.24,0.1044
+hold-out part,published 2,degraded,0.15,200,0.07,0.105,1.0,0.4654,1.0,0.4687
+hold-out part,published 2,degraded,0.1,200,0.09,0.3,1.0,0.3646,0.995,0.3718
+all,published 2,native,0.15,200,0.0,0.0,1.0,0.9992,1.0,0.9969
+all,published 2,native,0.1,200,0.0,0.06,1.0,0.9897,1.0,0.9956
+tuning part,published 2,native,0.15,200,0.0,0.0,1.0,0.9994,1.0,0.9944
+tuning part,published 2,native,0.1,200,0.01,0.06,1.0,0.988,1.0,0.9914
+hold-out part,published 2,native,0.15,200,0.0,0.0,1.0,0.9991,1.0,0.9976
+hold-out part,published 2,native,0.1,200,0.0,0.055,1.0,0.9888,1.0,0.9957
+all,published 3,degraded,0.15,200,0.295,0.15,1.0,0.5901,0.505,0.2096
+all,published 3,degraded,0.1,200,0.025,0.005,1.0,0.4342,0.09,0.0315
+tuning part,published 3,degraded,0.15,200,0.5,0.18,1.0,0.5792,0.77,0.3501
+tuning part,published 3,degraded,0.1,200,0.045,0.0,0.995,0.4284,0.06,0.0188
+hold-out part,published 3,degraded,0.15,200,0.2,0.14,1.0,0.5809,0.425,0.1961
+hold-out part,published 3,degraded,0.1,200,0.085,0.03,1.0,0.4278,0.29,0.1086
+all,published 3,native,0.15,200,0.015,0.0,1.0,0.9984,1.0,0.9935
+all,published 3,native,0.1,200,0.07,0.325,1.0,0.8934,1.0,0.9375
+tuning part,published 3,native,0.15,200,0.055,0.0,1.0,0.9968,1.0,0.9823
+tuning part,published 3,native,0.1,200,0.24,0.27,1.0,0.8613,1.0,0.8357
+hold-out part,published 3,native,0.15,200,0.01,0.005,1.0,0.9984,1.0,0.9951
+hold-out part,published 3,native,0.1,200,0.045,0.36,1.0,0.8904,1.0,0.9342
+all,published 4,degraded,0.15,200,0.02,0.655,1.0,0.61,1.0,0.668
+all,published 4,degraded,0.1,200,0.24,0.255,1.0,0.4493,0.98,0.4405
+tuning part,published 4,degraded,0.15,200,0.0,0.635,1.0,0.6054,1.0,0.6688
+tuning part,published 4,degraded,0.1,200,0.335,0.235,1.0,0.4269,0.83,0.3125
+hold-out part,published 4,degraded,0.15,200,0.035,0.73,1.0,0.5992,1.0,0.6641
+hold-out part,published 4,degraded,0.1,200,0.33,0.115,1.0,0.4451,1.0,0.425
+all,published 4,native,0.15,200,0.06,0.465,1.0,0.7801,1.0,0.8169
+all,published 4,native,0.1,200,0.2,0.21,1.0,0.5872,0.965,0.5518
+tuning part,published 4,native,0.15,200,0.24,0.405,1.0,0.7068,1.0,0.7163
+tuning part,published 4,native,0.1,200,0.44,0.135,1.0,0.447,0.96,0.3524
+hold-out part,published 4,native,0.15,200,0.045,0.44,1.0,0.7779,1.0,0.8107
+hold-out part,published 4,native,0.1,200,0.17,0.22,1.0,0.609,0.975,0.5937
+all,published 5,degraded,0.15,200,0.04,0.06,1.0,0.5781,0.995,0.5705
+all,published 5,degraded,0.1,200,0.145,0.1,1.0,0.5197,0.995,0.5117
+tuning part,published 5,degraded,0.15,200,0.135,0.035,1.0,0.5599,1.0,0.5433
+tuning part,published 5,degraded,0.1,200,0.25,0.03,1.0,0.505,0.905,0.4415
+hold-out part,published 5,degraded,0.15,200,0.055,0.035,1.0,0.5781,1.0,0.573
+hold-out part,published 5,degraded,0.1,200,0.2,0.085,1.0,0.5226,1.0,0.5128
+all,published 5,native,0.15,200,0.06,0.09,1.0,0.9863,1.0,0.9854
+all,published 5,native,0.1,200,0.16,0.57,1.0,0.6469,0.965,0.6865
+tuning part,published 5,native,0.15,200,0.06,0.075,1.0,0.9898,1.0,0.9866
+tuning part,published 5,native,0.1,200,0.005,0.57,0.99,0.6479,0.995,0.7192
+hold-out part,published 5,native,0.15,200,0.065,0.095,1.0,0.9855,1.0,0.9864
+hold-out part,published 5,native,0.1,200,0.225,0.62,1.0,0.6419,0.945,0.6583
+all,added,degraded,0.15,200,0.03,0.42,1.0,0.6528,0.91,0.6517
+all,added,degraded,0.1,200,0.075,0.195,1.0,0.5791,0.995,0.5731
+tuning part,added,degraded,0.15,200,0.15,0.14,1.0,0.6181,0.415,0.249
+tuning part,added,degraded,0.1,200,0.225,0.38,1.0,0.5096,0.96,0.4805
+hold-out part,added,degraded,0.15,200,0.04,0.45,1.0,0.6577,0.99,0.7175
+hold-out part,added,degraded,0.1,200,0.085,0.095,1.0,0.588,0.995,0.5747
+all,added,native,0.15,200,0.26,0.09,1.0,0.9815,1.0,0.9171
+all,added,native,0.1,200,0.465,0.205,1.0,0.7252,0.995,0.6319
+tuning part,added,native,0.15,200,0.105,0.065,1.0,0.9862,1.0,0.9554
+tuning part,added,native,0.1,200,0.775,0.06,1.0,0.6854,0.995,0.5459
+hold-out part,added,native,0.15,200,0.35,0.095,1.0,0.9826,1.0,0.9126
+hold-out part,added,native,0.1,200,0.385,0.215,1.0,0.7161,0.985,0.6311

@@ -1,0 +1,49 @@
+{
+ "suites": {
+  "guard_tests": {
+   "tests": 566,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "by_file": {
+    "test_access": 62,
+    "test_evidence": 46,
+    "test_grouping": 60,
+    "test_isolation": 40,
+    "test_journal": 61,
+    "test_native_and_stages": 100,
+    "test_origins": 52,
+    "test_real_policy": 26,
+    "test_roles_and_state": 119
+   }
+  },
+  "suite_project": {
+   "tests": 26,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "suite_upgrade": {
+   "tests": 19,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0
+  }
+ },
+ "frozen_files_listed": 790,
+ "frozen_files_matching_excluding_test_cache": 785,
+ "frozen_test_cache_files_matching": 5,
+ "frozen_test_cache_digests": {
+  ".\\.pytest_cache\\.gitignore": "e7c6bb30148cf667606dcd63e7ca77acaa3cfb0c8303bf09e6419e1e1669dc6d",
+  ".\\.pytest_cache\\CACHEDIR.TAG": "37dc88ef9a0abeddbe81053a6dd8fdfb13afb613045ea1eb4a5c815a74a3bde4",
+  ".\\.pytest_cache\\README.md": "420e808d79a6c25d3cda0af33bc4782314a14949866682c68ce8149e89b66b70",
+  ".\\.pytest_cache\\v\\cache\\lastfailed": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  ".\\.pytest_cache\\v\\cache\\nodeids": "912f5626b7aeee16ea4df2512ccffd8208951763693dcb4bc673396346c23a7b"
+ },
+ "frozen_files_unreadable": [],
+ "frozen_files_changed": [],
+ "bundle_files_checked": 76,
+ "bundle_files_changed": [],
+ "files_created_or_changed_since_task_start": [],
+ "study_state": "sealed"
+}

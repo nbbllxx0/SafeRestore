@@ -1,0 +1,69 @@
+population,group_sizes,groups,observations,incident_probability,variance_or_pair_covariance,population_excess,reference,mean_excess,exact_expectation,monte_carlo_se,within_4_se,interval_covers_population_excess,interval_excludes_zero
+"one probability, independent",hold-out at 0.95,5,135,0.1,0.0,0.0,common probability,-0.0086,-0.00806,0.001028,yes,0.975,0.025
+"one probability, independent",hold-out at 0.95,5,135,0.1,0.0,0.0,class-preserving shuffle,-0.0002,0.0,0.002362,yes,0.896,0.104
+"one probability, independent",hold-out at 0.95,5,135,0.3,0.0,0.0,common probability,-0.01951,-0.0188,0.002471,yes,0.846,0.154
+"one probability, independent",hold-out at 0.95,5,135,0.3,0.0,0.0,class-preserving shuffle,-0.00213,0.0,0.003076,yes,0.826,0.174
+"one probability, independent",hold-out at 0.95,5,135,0.5,0.0,0.0,common probability,-0.02176,-0.02238,0.002894,yes,0.784,0.216
+"one probability, independent",hold-out at 0.95,5,135,0.5,0.0,0.0,class-preserving shuffle,0.00031,0.0,0.003143,yes,0.8,0.2
+"probabilities differ between groups, independent within",hold-out at 0.95,5,135,0.3,0.03,0.06,common probability,0.02895,0.03189,0.002636,yes,0.65,0.152
+"probabilities differ between groups, independent within",hold-out at 0.95,5,135,0.3,0.03,0.06,class-preserving shuffle,0.02805,0.02884,0.003373,yes,0.902,0.203
+"probabilities differ between groups, independent within",hold-out at 0.95,5,135,0.1,0.01,0.02,common probability,0.00912,0.00884,0.001337,yes,0.353,0.026
+"probabilities differ between groups, independent within",hold-out at 0.95,5,135,0.1,0.01,0.02,class-preserving shuffle,0.01246,0.00961,0.002791,yes,0.954,0.066
+"one probability, shared draw (correlation 1/7)",hold-out at 0.95,5,135,0.3,0.03,0.06,common probability,0.03206,0.03189,0.002631,yes,0.673,0.164
+"one probability, shared draw (correlation 1/7)",hold-out at 0.95,5,135,0.3,0.03,0.06,class-preserving shuffle,0.02861,0.02884,0.003298,yes,0.902,0.206
+"one probability, shared draw (correlation 0.4)",hold-out at 0.95,5,135,0.3,0.084,0.168,common probability,0.12514,0.12312,0.002957,yes,0.728,0.154
+"one probability, shared draw (correlation 0.4)",hold-out at 0.95,5,135,0.3,0.084,0.168,class-preserving shuffle,0.08207,0.08076,0.003368,yes,0.784,0.304
+"two mask classes, independent",hold-out at 0.95,5,135,0.4 / 0.05,0,0.02695,common probability,0.0102,0.01013,0.00253,yes,0.942,0.094
+"two mask classes, independent",hold-out at 0.95,5,135,0.4 / 0.05,0,0,class-preserving shuffle,-0.00095,0.0,0.00308,yes,0.864,0.136
+"two mask classes, shared draw among positives (correlation 0.4)",hold-out at 0.95,5,135,0.4 / 0.05,0.09600000000000002,0.1152,class-preserving shuffle,0.03636,0.03568,0.003368,yes,0.813,0.066
+"one probability, independent",test at 0.95,6,194,0.1,0.0,0.0,common probability,-0.00746,-0.00799,0.001141,yes,0.974,0.026
+"one probability, independent",test at 0.95,6,194,0.1,0.0,0.0,class-preserving shuffle,0.00044,0.0,0.002399,yes,0.796,0.204
+"one probability, independent",test at 0.95,6,194,0.3,0.0,0.0,common probability,-0.02193,-0.01865,0.002545,yes,0.814,0.186
+"one probability, independent",test at 0.95,6,194,0.3,0.0,0.0,class-preserving shuffle,-0.00585,0.0,0.003197,yes,0.784,0.216
+"one probability, independent",test at 0.95,6,194,0.5,0.0,0.0,common probability,-0.02452,-0.0222,0.00304,yes,0.76,0.24
+"one probability, independent",test at 0.95,6,194,0.5,0.0,0.0,class-preserving shuffle,-0.00312,0.0,0.003245,yes,0.76,0.24
+"probabilities differ between groups, independent within",test at 0.95,6,194,0.3,0.03,0.06,common probability,0.02888,0.03402,0.002707,yes,0.676,0.214
+"probabilities differ between groups, independent within",test at 0.95,6,194,0.3,0.03,0.06,class-preserving shuffle,0.02303,0.02784,0.003556,yes,0.888,0.202
+"probabilities differ between groups, independent within",test at 0.95,6,194,0.1,0.01,0.02,common probability,0.00915,0.00956,0.001402,yes,0.34,0.066
+"probabilities differ between groups, independent within",test at 0.95,6,194,0.1,0.01,0.02,class-preserving shuffle,0.0084,0.00928,0.002933,yes,0.92,0.096
+"one probability, shared draw (correlation 1/7)",test at 0.95,6,194,0.3,0.03,0.06,common probability,0.03468,0.03402,0.002662,yes,0.718,0.216
+"one probability, shared draw (correlation 1/7)",test at 0.95,6,194,0.3,0.03,0.06,class-preserving shuffle,0.03397,0.02784,0.003407,yes,0.91,0.236
+"one probability, shared draw (correlation 0.4)",test at 0.95,6,194,0.3,0.084,0.168,common probability,0.12877,0.12881,0.002959,yes,0.764,0.226
+"one probability, shared draw (correlation 0.4)",test at 0.95,6,194,0.3,0.084,0.168,class-preserving shuffle,0.07716,0.07796,0.003507,yes,0.79,0.313
+"two mask classes, independent",test at 0.95,6,194,0.4 / 0.05,0,0.03913,common probability,0.02573,0.02615,0.002291,yes,0.95,0.19
+"two mask classes, independent",test at 0.95,6,194,0.4 / 0.05,0,0,class-preserving shuffle,-0.00054,0.0,0.002843,yes,0.901,0.099
+"two mask classes, shared draw among positives (correlation 0.4)",test at 0.95,6,194,0.4 / 0.05,0.09600000000000002,0.096,class-preserving shuffle,0.02077,0.02107,0.00299,yes,0.838,0.168
+"one probability, independent",three roles at 0.95,16,402,0.1,0.0,0.0,common probability,-0.00423,-0.0046,0.000891,yes,0.806,0.194
+"one probability, independent",three roles at 0.95,16,402,0.1,0.0,0.0,class-preserving shuffle,0.00107,0.0,0.001829,yes,0.97,0.03
+"one probability, independent",three roles at 0.95,16,402,0.3,0.0,0.0,common probability,-0.01181,-0.01074,0.002072,yes,0.824,0.176
+"one probability, independent",three roles at 0.95,16,402,0.3,0.0,0.0,class-preserving shuffle,-0.00044,0.0,0.002439,yes,0.934,0.066
+"one probability, independent",three roles at 0.95,16,402,0.5,0.0,0.0,common probability,-0.01101,-0.01278,0.002559,yes,0.898,0.102
+"one probability, independent",three roles at 0.95,16,402,0.5,0.0,0.0,class-preserving shuffle,0.00122,0.0,0.0026,yes,0.899,0.101
+"probabilities differ between groups, independent within",three roles at 0.95,16,402,0.3,0.03,0.06,common probability,0.04822,0.04705,0.002204,yes,0.826,0.108
+"probabilities differ between groups, independent within",three roles at 0.95,16,402,0.3,0.03,0.06,class-preserving shuffle,0.03063,0.03091,0.003013,yes,0.921,0.079
+"probabilities differ between groups, independent within",three roles at 0.95,16,402,0.1,0.01,0.02,common probability,0.01511,0.01466,0.00115,yes,0.36,0.096
+"probabilities differ between groups, independent within",three roles at 0.95,16,402,0.1,0.01,0.02,class-preserving shuffle,0.01111,0.0103,0.002615,yes,0.926,0.059
+"one probability, shared draw (correlation 1/7)",three roles at 0.95,16,402,0.3,0.03,0.06,common probability,0.04573,0.04705,0.002156,yes,0.832,0.105
+"one probability, shared draw (correlation 1/7)",three roles at 0.95,16,402,0.3,0.03,0.06,class-preserving shuffle,0.0264,0.03091,0.002808,yes,0.92,0.072
+"one probability, shared draw (correlation 0.4)",three roles at 0.95,16,402,0.3,0.084,0.168,common probability,0.14852,0.15106,0.002294,yes,0.89,0.264
+"one probability, shared draw (correlation 0.4)",three roles at 0.95,16,402,0.3,0.084,0.168,class-preserving shuffle,0.08095,0.08655,0.003122,yes,0.828,0.113
+"two mask classes, independent",three roles at 0.95,16,402,0.4 / 0.05,0,0.0268,common probability,0.01597,0.01831,0.001932,yes,0.786,0.098
+"two mask classes, independent",three roles at 0.95,16,402,0.4 / 0.05,0,0,class-preserving shuffle,-0.00068,0.0,0.002263,yes,0.94,0.06
+"two mask classes, shared draw among positives (correlation 0.4)",three roles at 0.95,16,402,0.4 / 0.05,0.09600000000000002,0.096,class-preserving shuffle,0.0291,0.0285,0.002892,yes,0.894,0.072
+"one probability, independent",200 groups of 2 to 10,200,1199,0.1,0.0,0.0,common probability,-0.00024,-0.00019,0.000128,yes,0.883,0.117
+"one probability, independent",200 groups of 2 to 10,200,1199,0.1,0.0,0.0,class-preserving shuffle,-7e-05,0.0,0.000212,yes,0.939,0.061
+"one probability, independent",200 groups of 2 to 10,200,1199,0.3,0.0,0.0,common probability,-0.00055,-0.00045,0.0003,yes,0.939,0.061
+"one probability, independent",200 groups of 2 to 10,200,1199,0.3,0.0,0.0,class-preserving shuffle,2e-05,0.0,0.000324,yes,0.95,0.05
+"one probability, independent",200 groups of 2 to 10,200,1199,0.5,0.0,0.0,common probability,0.00036,-0.00054,0.000356,yes,0.945,0.055
+"one probability, independent",200 groups of 2 to 10,200,1199,0.5,0.0,0.0,class-preserving shuffle,0.0009,0.0,0.000357,yes,0.948,0.052
+"probabilities differ between groups, independent within",200 groups of 2 to 10,200,1199,0.3,0.03,0.06,common probability,0.05915,0.05931,0.000369,yes,0.941,0.968
+"probabilities differ between groups, independent within",200 groups of 2 to 10,200,1199,0.3,0.03,0.06,class-preserving shuffle,0.05952,0.05969,0.000388,yes,0.942,0.936
+"probabilities differ between groups, independent within",200 groups of 2 to 10,200,1199,0.1,0.01,0.02,common probability,0.01961,0.01973,0.000199,yes,0.872,0.818
+"probabilities differ between groups, independent within",200 groups of 2 to 10,200,1199,0.1,0.01,0.02,class-preserving shuffle,0.01998,0.0199,0.000266,yes,0.936,0.42
+"one probability, shared draw (correlation 1/7)",200 groups of 2 to 10,200,1199,0.3,0.03,0.06,common probability,0.05913,0.05931,0.000364,yes,0.939,0.966
+"one probability, shared draw (correlation 1/7)",200 groups of 2 to 10,200,1199,0.3,0.03,0.06,class-preserving shuffle,0.0595,0.05969,0.000386,yes,0.942,0.924
+"one probability, shared draw (correlation 0.4)",200 groups of 2 to 10,200,1199,0.3,0.084,0.168,common probability,0.16607,0.16689,0.000448,yes,0.947,1.0
+"one probability, shared draw (correlation 0.4)",200 groups of 2 to 10,200,1199,0.3,0.084,0.168,class-preserving shuffle,0.16619,0.16714,0.000474,yes,0.95,1.0
+"two mask classes, independent",200 groups of 2 to 10,200,1199,0.4 / 0.05,0,0.03716,common probability,0.03672,0.0368,0.000316,yes,0.931,0.774
+"two mask classes, independent",200 groups of 2 to 10,200,1199,0.4 / 0.05,0,0,class-preserving shuffle,-0.00015,0.0,0.000313,yes,0.933,0.067
+"two mask classes, shared draw among positives (correlation 0.4)",200 groups of 2 to 10,200,1199,0.4 / 0.05,0.09600000000000002,0.10646,class-preserving shuffle,0.10581,0.10569,0.000384,yes,0.96,1.0

@@ -1,0 +1,17 @@
+kind,domain,repetition,role,sample_id,action,label_now,label_stored,pixels_now,pixels_stored,denominator
+activation,carinthia_s,201,detector_val,57fea4d9cb9946c1820e36a0065da2d2,learned,0,1,128,129,64351
+activation,carinthia_s,201,test,04dd6418b2e244cbbbb7df797bae4459,learned,1,0,130,129,64790
+evidence_loss,carinthia_s,211,calibration,5f8da9288a5f4e908806f0fe0c72875e,learned,1,0,56,57,225
+activation,carinthia_s,223,calibration,584e889594ef450cbec79afb3784984b,learned,1,0,108,107,53711
+activation,kolektor_sdd2,201,detector_val,train/11492,bilinear,0,1,327,328,163840
+activation,kolektor_sdd2,201,calibration,train/10031,smooth_bicubic,1,0,328,320,163840
+evidence_loss,kolektor_sdd2,201,calibration,train/10403,raw_nearest,0,1,151,144,594
+evidence_loss,kolektor_sdd2,201,calibration,train/10403,smooth_bicubic,0,1,154,145,594
+evidence_loss,kolektor_sdd2,201,test,test/20095,bicubic,1,0,1227,1234,4916
+activation,kolektor_sdd2,201,test,test/20458,raw_nearest,0,1,327,338,163840
+activation,kolektor_sdd2,201,test,test/20999,raw_nearest,0,1,323,328,163840
+activation,kolektor_sdd2,207,detector_val,train/11477,unsharp_bicubic,1,0,318,316,158437
+activation,kolektor_sdd2,207,calibration,train/12213,bilinear,0,1,325,334,163840
+activation,kolektor_sdd2,207,test,test/20103,learned,0,1,327,328,163840
+activation,kolektor_sdd2,223,test,test/20271,raw_nearest,1,0,329,322,163840
+activation,kolektor_sdd2,223,test,test/20405,learned,1,0,328,326,163840

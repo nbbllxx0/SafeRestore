@@ -1,0 +1,33 @@
+{
+ "kolektor_rows_where_the_two_stored_files_differ": 0,
+ "rule_checked_on_rebuilt_rows": 31905,
+ "rule_wrong_on_rebuilt_rows": 0,
+ "carinthia_s": {
+  "rows": 26040,
+  "rows_with_all_stored_counts_reproduced": 22860,
+  "rows_with_retention_settled_by_stored_counts": 25827,
+  "settled_rows_where_rebuilt_retention_differs": 1,
+  "largest_gap_true_positive": 6,
+  "largest_gap_strict_calls": 9
+ },
+ "kolektor_sdd2": {
+  "rows": 6570,
+  "rows_with_all_stored_counts_reproduced": 4763,
+  "rows_with_retention_settled_by_stored_counts": 6077,
+  "settled_rows_where_rebuilt_retention_differs": 1,
+  "largest_gap_true_positive": 45,
+  "largest_gap_strict_calls": 23
+ },
+ "groups_certainly_at_or_above_0.95": {
+  "carinthia_s": 6,
+  "kolektor_sdd2": 0
+ },
+ "groups_certainly_below_0.95": {
+  "carinthia_s": 0,
+  "kolektor_sdd2": 6
+ },
+ "groups_certainly_below_0.95_from_pixel_counts_only": {
+  "carinthia_s": 0,
+  "kolektor_sdd2": 0
+ }
+}

@@ -1,0 +1,6 @@
+radius,labels,repetition,policy,allocation,tuning_selected_policy,gate,position,feasible,loss_e,loss_n,loss_bound,activation_e,activation_n,activation_bound,holdout_acceptance,test_acceptance,test_loss_e,test_loss_n,test_activation_e,test_activation_n
+12,tolerant,1,Smoothed bicubic,"single policy, full delta",1,first failure,1,0,16,65,0.34955109733782674,21,157,0.18687394243878436,0.37740384615384615,0.39641434262948205,25,97,60,398
+12,tolerant,1,Smoothed bicubic,"single policy, full delta",1,"later, feasible in hindsight",105,1,0,21,0.13294591102652337,0,22,0.1273054316548387,0.052884615384615384,0.036852589641434265,0,35,2,37
+16,tolerant,1,Smoothed bicubic,"single policy, full delta",1,first failure,1,0,4,40,0.21439763851614463,3,45,0.16338838109952247,0.10817307692307693,0.07370517928286853,4,58,17,74
+16,tolerant,1,Smoothed bicubic,"single policy, full delta",1,"later, feasible in hindsight",101,1,0,26,0.10883035576078481,0,27,0.10501923017634426,0.06490384615384616,0.043824701195219126,0,41,2,44
+16,tolerant,1,Smoothed bicubic,"single policy, full delta",1,"later, feasible in hindsight",113,1,0,21,0.13294591102652337,0,22,0.1273054316548387,0.052884615384615384,0.04083665338645418,0,39,2,41

@@ -1,0 +1,71 @@
+domain,population,action,predicted_components,count,q05,q10,q25,q50,q75,q90,mean,count_zero_inside,count_at_least_half_inside,share_at_least_half_inside,pixel_weighted_share_inside
+carinthia_s,detector validation,raw_nearest,all on positive images,5014,0.697358,0.934796,0.998966,1,1,1,0.947795,170,4821,0.961508,0.968792
+carinthia_s,detector validation,raw_nearest,touching the mask,4844,0.894772,0.964851,1,1,1,1,0.981058,0,4821,0.995252,0.96981
+carinthia_s,detector validation,bilinear,all on positive images,4469,0.805782,0.940299,0.995098,1,1,1,0.961117,83,4368,0.9774,0.968507
+carinthia_s,detector validation,bilinear,touching the mask,4386,0.884979,0.954545,0.997178,1,1,1,0.979305,0,4368,0.995896,0.969134
+carinthia_s,detector validation,bicubic,all on positive images,5281,0.660714,0.928571,0.998261,1,1,1,0.946041,184,5075,0.960992,0.968713
+carinthia_s,detector validation,bicubic,touching the mask,5097,0.891262,0.962411,1,1,1,1,0.980192,0,5075,0.995684,0.969848
+carinthia_s,detector validation,smooth_bicubic,all on positive images,4741,0.792982,0.934368,0.995043,1,1,1,0.957942,102,4617,0.973845,0.967995
+carinthia_s,detector validation,smooth_bicubic,touching the mask,4639,0.882454,0.953488,0.99779,1,1,1,0.979005,0,4617,0.995258,0.968811
+carinthia_s,detector validation,unsharp_bicubic,all on positive images,6056,0,0.866667,0.998481,1,1,1,0.92269,356,5662,0.934941,0.967297
+carinthia_s,detector validation,unsharp_bicubic,touching the mask,5700,0.888846,0.965202,1,1,1,1,0.980318,0,5662,0.993333,0.969104
+carinthia_s,detector validation,learned,all on positive images,2298,0.521555,0.64519,0.77389,0.869607,0.945185,0.997271,0.825523,69,2192,0.953873,0.84186
+carinthia_s,detector validation,learned,touching the mask,2229,0.605528,0.678417,0.785047,0.87553,0.948092,0.998373,0.851077,0,2192,0.983401,0.84282
+carinthia_s,detector validation,all six,all on positive images,27859,0.619667,0.844349,0.98548,1,1,1,0.935783,964,26735,0.959654,0.926333
+carinthia_s,detector validation,all six,touching the mask,26895,0.796604,0.903017,0.992236,1,1,1,0.969325,0,26735,0.994051,0.927368
+carinthia_s,qualification+test,raw_nearest,all on positive images,10487,0.569323,0.886569,0.993667,1,1,1,0.937419,403,10008,0.954324,0.962963
+carinthia_s,qualification+test,raw_nearest,touching the mask,10084,0.846154,0.93982,0.998235,1,1,1,0.974883,0,10008,0.992463,0.96494
+carinthia_s,qualification+test,bilinear,all on positive images,9386,0.735563,0.906759,0.988905,1,1,1,0.950935,210,9108,0.970381,0.962943
+carinthia_s,qualification+test,bilinear,touching the mask,9176,0.837137,0.930029,0.992158,1,1,1,0.972698,0,9108,0.992589,0.964556
+carinthia_s,qualification+test,bicubic,all on positive images,11063,0.5,0.874631,0.992238,1,1,1,0.933694,460,10521,0.951008,0.963052
+carinthia_s,qualification+test,bicubic,touching the mask,10603,0.839816,0.938026,0.997774,1,1,1,0.974201,0,10521,0.992266,0.965196
+carinthia_s,qualification+test,smooth_bicubic,all on positive images,9947,0.689656,0.896882,0.98873,1,1,1,0.945773,279,9603,0.965417,0.962569
+carinthia_s,qualification+test,smooth_bicubic,touching the mask,9668,0.834849,0.929929,0.992537,1,1,1,0.973066,0,9603,0.993277,0.96435
+carinthia_s,qualification+test,unsharp_bicubic,all on positive images,12637,0,0.785606,0.992662,1,1,1,0.911489,823,11713,0.926881,0.961374
+carinthia_s,qualification+test,unsharp_bicubic,touching the mask,11814,0.842105,0.944324,1,1,1,1,0.974986,0,11713,0.991451,0.964263
+carinthia_s,qualification+test,learned,all on positive images,4770,0.507924,0.617016,0.755878,0.860446,0.937579,0.99143,0.814459,138,4546,0.95304,0.836696
+carinthia_s,qualification+test,learned,touching the mask,4632,0.578402,0.653558,0.766212,0.864642,0.939629,0.992276,0.838723,0,4546,0.981434,0.837839
+carinthia_s,qualification+test,all six,all on positive images,58290,0.516566,0.8,0.975248,1,1,1,0.92463,2313,55499,0.952119,0.922408
+carinthia_s,qualification+test,all six,touching the mask,55977,0.760357,0.873473,0.985294,1,1,1,0.962837,0,55499,0.991461,0.924162
+carinthia_s,rare-class shift,raw_nearest,all on positive images,758,0.87931,0.966577,1,1,1,1,0.965786,17,739,0.974934,0.981282
+carinthia_s,rare-class shift,raw_nearest,touching the mask,741,0.926606,0.983213,1,1,1,1,0.987943,0,739,0.997301,0.985764
+carinthia_s,rare-class shift,bilinear,all on positive images,666,0.850286,0.956832,1,1,1,1,0.963143,17,648,0.972973,0.979048
+carinthia_s,rare-class shift,bilinear,touching the mask,649,0.913793,0.9791,1,1,1,1,0.988371,0,648,0.998459,0.983655
+carinthia_s,rare-class shift,bicubic,all on positive images,808,0.843611,0.958892,1,1,1,1,0.964103,19,787,0.97401,0.978914
+carinthia_s,rare-class shift,bicubic,touching the mask,789,0.918351,0.98271,1,1,1,1,0.98732,0,787,0.997465,0.983725
+carinthia_s,rare-class shift,smooth_bicubic,all on positive images,733,0.830709,0.957143,1,1,1,1,0.9619,19,713,0.972715,0.977397
+carinthia_s,rare-class shift,smooth_bicubic,touching the mask,714,0.913392,0.978289,1,1,1,1,0.987497,0,713,0.998599,0.982383
+carinthia_s,rare-class shift,unsharp_bicubic,all on positive images,921,0.858268,0.969697,1,1,1,1,0.963801,24,895,0.97177,0.978896
+carinthia_s,rare-class shift,unsharp_bicubic,touching the mask,897,0.935484,0.992349,1,1,1,1,0.989588,0,895,0.99777,0.983886
+carinthia_s,rare-class shift,learned,all on positive images,387,0.817263,0.915755,0.997942,1,1,1,0.971174,2,384,0.992248,0.975597
+carinthia_s,rare-class shift,learned,touching the mask,385,0.83558,0.920394,0.998853,1,1,1,0.976219,0,384,0.997403,0.9762
+carinthia_s,rare-class shift,all six,all on positive images,4273,0.84751,0.958573,1,1,1,1,0.964449,98,4166,0.974959,0.97823
+carinthia_s,rare-class shift,all six,touching the mask,4175,0.914478,0.977573,1,1,1,1,0.987088,0,4166,0.997844,0.982011
+kolektor_sdd2,detector validation,raw_nearest,all on positive images,927,0,0,0,0.836966,1,1,0.578138,334,564,0.608414,0.798425
+kolektor_sdd2,detector validation,raw_nearest,touching the mask,593,0.525269,0.664805,0.860778,1,1,1,0.903768,0,564,0.951096,0.813563
+kolektor_sdd2,detector validation,bilinear,all on positive images,952,0,0,0,0.783084,1,1,0.552068,365,558,0.586134,0.796617
+kolektor_sdd2,detector validation,bilinear,touching the mask,587,0.50258,0.634504,0.851637,1,1,1,0.895347,0,558,0.950596,0.812928
+kolektor_sdd2,detector validation,bicubic,all on positive images,938,0,0,0,0.767927,1,1,0.535164,376,530,0.565032,0.795393
+kolektor_sdd2,detector validation,bicubic,touching the mask,562,0.47265,0.62694,0.851258,1,1,1,0.893209,0,530,0.94306,0.811338
+kolektor_sdd2,detector validation,smooth_bicubic,all on positive images,947,0,0,0,0.788967,1,1,0.55765,354,558,0.589229,0.795705
+kolektor_sdd2,detector validation,smooth_bicubic,touching the mask,593,0.420223,0.616298,0.85036,1,1,1,0.890547,0,558,0.940978,0.812034
+kolektor_sdd2,detector validation,unsharp_bicubic,all on positive images,946,0,0,0,0.780382,1,1,0.541465,379,539,0.569767,0.794348
+kolektor_sdd2,detector validation,unsharp_bicubic,touching the mask,567,0.507547,0.660809,0.871698,1,1,1,0.903397,0,539,0.950617,0.810821
+kolektor_sdd2,detector validation,learned,all on positive images,995,0,0,0,0.727586,1,1,0.529735,407,560,0.562814,0.793814
+kolektor_sdd2,detector validation,learned,touching the mask,588,0.509261,0.65388,0.840426,1,1,1,0.896405,0,560,0.952381,0.815984
+kolektor_sdd2,detector validation,all six,all on positive images,5705,0,0,0,0.782824,1,1,0.548798,2215,3309,0.580018,0.795694
+kolektor_sdd2,detector validation,all six,touching the mask,3490,0.489737,0.644684,0.853132,1,1,1,0.897104,0,3309,0.948138,0.812834
+kolektor_sdd2,qualification+test,raw_nearest,all on positive images,3876,0,0,0,0.793696,1,1,0.565917,1418,2322,0.599071,0.78979
+kolektor_sdd2,qualification+test,raw_nearest,touching the mask,2458,0.483669,0.602413,0.845614,1,1,1,0.89239,0,2322,0.94467,0.796016
+kolektor_sdd2,qualification+test,bilinear,all on positive images,3919,0,0,0,0.71118,1,1,0.531305,1563,2212,0.56443,0.785332
+kolektor_sdd2,qualification+test,bilinear,touching the mask,2356,0.457718,0.57798,0.825902,1,1,1,0.88378,0,2212,0.938879,0.793775
+kolektor_sdd2,qualification+test,bicubic,all on positive images,3812,0,0,0,0.732486,1,1,0.541002,1483,2188,0.573977,0.786834
+kolektor_sdd2,qualification+test,bicubic,touching the mask,2329,0.463406,0.58119,0.825569,1,1,1,0.885487,0,2188,0.939459,0.792798
+kolektor_sdd2,qualification+test,smooth_bicubic,all on positive images,3894,0,0,0,0.73249,1,1,0.540552,1517,2232,0.57319,0.785469
+kolektor_sdd2,qualification+test,smooth_bicubic,touching the mask,2377,0.458717,0.58597,0.828718,1,1,1,0.885533,0,2232,0.938999,0.792795
+kolektor_sdd2,qualification+test,unsharp_bicubic,all on positive images,3721,0,0,0,0.681159,1,1,0.522968,1514,2073,0.557108,0.788223
+kolektor_sdd2,qualification+test,unsharp_bicubic,touching the mask,2207,0.461116,0.579431,0.819401,1,1,1,0.881724,0,2073,0.939284,0.793622
+kolektor_sdd2,qualification+test,learned,all on positive images,4286,0,0,0,0.63739,1,1,0.505413,1845,2297,0.535931,0.773285
+kolektor_sdd2,qualification+test,learned,touching the mask,2441,0.466951,0.582915,0.839238,1,1,1,0.887423,0,2297,0.941008,0.795342
+kolektor_sdd2,qualification+test,all six,all on positive images,23508,0,0,0,0.715089,1,1,0.534076,9340,13324,0.566786,0.784685
+kolektor_sdd2,qualification+test,all six,touching the mask,14168,0.46243,0.583976,0.82876,1,1,1,0.886156,0,13324,0.940429,0.794062

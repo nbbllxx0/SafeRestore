@@ -1,0 +1,41 @@
+threshold,images_of,linked_to,images,with_direct_neighbour,in_shared_component,linked_only_through_others,components,shared_components
+0.95,tuning,training,132,61,64,3,78,10
+0.95,tuning,detector validation,132,38,58,20,78,4
+0.95,tuning,hold-out,132,22,59,37,78,5
+0.95,tuning,test,132,38,59,21,78,5
+0.95,hold-out,training,329,137,149,12,199,21
+0.95,hold-out,detector validation,329,63,132,69,199,4
+0.95,hold-out,tuning,329,39,133,94,199,5
+0.95,hold-out,test,329,73,135,62,199,7
+0.95,hold-out,"training, detector validation or tuning",329,142,149,7,199,21
+0.95,test,training,446,203,209,6,258,23
+0.95,test,detector validation,446,105,195,90,258,9
+0.95,test,tuning,446,69,190,121,258,5
+0.95,test,hold-out,446,87,192,105,258,7
+0.95,test,"training, detector validation or tuning",446,208,212,4,258,26
+0.95,hold-out + test,training,775,340,358,18,450,38
+0.95,hold-out + test,detector validation,775,168,327,159,450,10
+0.95,hold-out + test,tuning,775,108,323,215,450,7
+0.95,hold-out + test,"training, detector validation or tuning",775,350,361,11,450,41
+0.95,tuning + hold-out + test,training,907,401,422,21,521,42
+0.95,tuning + hold-out + test,detector validation,907,206,385,179,521,10
+0.98,tuning,training,132,5,5,0,129,2
+0.98,tuning,detector validation,132,2,4,2,129,1
+0.98,tuning,hold-out,132,2,4,2,129,1
+0.98,tuning,test,132,4,4,0,129,1
+0.98,hold-out,training,329,20,20,0,311,2
+0.98,hold-out,detector validation,329,20,20,0,311,2
+0.98,hold-out,tuning,329,15,19,4,311,1
+0.98,hold-out,test,329,20,20,0,311,2
+0.98,hold-out,"training, detector validation or tuning",329,21,21,0,311,3
+0.98,test,training,446,22,22,0,430,6
+0.98,test,detector validation,446,13,14,1,430,1
+0.98,test,tuning,446,9,14,5,430,1
+0.98,test,hold-out,446,14,18,4,430,2
+0.98,test,"training, detector validation or tuning",446,22,22,0,430,6
+0.98,hold-out + test,training,775,42,42,0,739,6
+0.98,hold-out + test,detector validation,775,33,34,1,739,2
+0.98,hold-out + test,tuning,775,24,33,9,739,1
+0.98,hold-out + test,"training, detector validation or tuning",775,43,43,0,739,7
+0.98,tuning + hold-out + test,training,907,47,47,0,867,7
+0.98,tuning + hold-out + test,detector validation,907,35,38,3,867,2

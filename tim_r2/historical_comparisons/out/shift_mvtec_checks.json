@@ -1,0 +1,26 @@
+{
+ "shift": {
+  "count_differences": 0,
+  "largest_operator_gap": 0.0,
+  "jpeg_cases": 15,
+  "jpeg_below_5_percent": 10,
+  "jpeg_accepting_any": 13,
+  "jpeg_accepting_none": 2,
+  "jpeg_activation_above_0.15": 9,
+  "jpeg_with_at_least_30_accepted": 5,
+  "jpeg_activation_above_0.15_with_at_least_30_accepted": 5,
+  "jpeg_loss_above_0.15": 0
+ },
+ "mvtec_article": {
+  "preview_rerun_identical": true,
+  "rerun_portfolio": 0.0,
+  "rerun_tuning_selected": 0.0,
+  "largest_ungated_gap": 0.0
+ },
+ "mvtec_u4": {
+  "preview_rerun_identical": true,
+  "rerun_portfolio": 0.0,
+  "rerun_tuning_selected": 0.015,
+  "largest_ungated_gap": 0.0
+ }
+}

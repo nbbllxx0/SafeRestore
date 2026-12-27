@@ -1,0 +1,10 @@
+threshold,status,images,images_with_a_neighbour,median_neighbours,largest_number
+0.95,development,3271,1510,0,187
+0.95,eligible,1228,681,1,165
+0.95,quarantined,92,92,166,191
+0.98,development,3271,175,0,136
+0.98,eligible,1228,4,0,1
+0.98,quarantined,92,92,48,135
+0.99,development,3271,102,0,45
+0.99,eligible,1228,0,0,0
+0.99,quarantined,92,50,5,46

@@ -1,0 +1,81 @@
+{
+ "primary": {
+  "0": {
+   "total": 0,
+   "files": {}
+  },
+  "2": {
+   "total": 0,
+   "files": {}
+  },
+  "4": {
+   "total": 0,
+   "files": {}
+  },
+  "6": {
+   "total": 0,
+   "files": {}
+  },
+  "8": {
+   "total": 0,
+   "files": {}
+  },
+  "12": {
+   "total": 0,
+   "files": {}
+  },
+  "16": {
+   "total": 0,
+   "files": {}
+  }
+ },
+ "regenerated": {
+  "0": {
+   "total": 0,
+   "files": {}
+  },
+  "2": {
+   "total": 0,
+   "files": {}
+  },
+  "4": {
+   "total": 0,
+   "files": {}
+  },
+  "6": {
+   "total": 0,
+   "files": {}
+  },
+  "8": {
+   "total": 0,
+   "files": {}
+  },
+  "12": {
+   "total": 0,
+   "files": {}
+  },
+  "16": {
+   "total": 0,
+   "files": {}
+  }
+ },
+ "superseded_mixed": {
+  "0": {
+   "total": 28,
+   "files": {
+    "201_detector_val": 3,
+    "201_calibration": 2,
+    "201_test": 2,
+    "203_detector_val": 1,
+    "203_test": 3,
+    "207_calibration": 3,
+    "207_test": 3,
+    "211_calibration": 2,
+    "211_test": 3,
+    "223_detector_val": 1,
+    "223_calibration": 3,
+    "223_test": 2
+   }
+  }
+ }
+}

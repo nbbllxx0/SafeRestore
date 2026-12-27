@@ -1,0 +1,34 @@
+question,case,accepted,quantity,value,share
+qualification at 0.15,portfolio of 8,836,most incidents that pass,99,0.11842105263157894
+qualification at 0.15,portfolio of 8,600,most incidents that pass,68,0.11333333333333333
+qualification at 0.15,portfolio of 8,400,most incidents that pass,42,0.105
+qualification at 0.15,portfolio of 8,200,most incidents that pass,17,0.085
+qualification at 0.15,"one policy, full level",836,most incidents that pass,108,0.1291866028708134
+qualification at 0.15,"one policy, full level",600,most incidents that pass,75,0.125
+qualification at 0.15,"one policy, full level",400,most incidents that pass,47,0.1175
+qualification at 0.15,"one policy, full level",200,most incidents that pass,21,0.105
+Q1 on test at 0.15,,380,most incidents for support,45,
+Q1 on test at 0.15,,380,fewest incidents for contradiction,70,
+Q1 on test at 0.15,true risk 0.08,380,chance that one endpoint meets the condition,0.996533389507672,
+Q1 on test at 0.15,true risk 0.1,380,chance that one endpoint meets the condition,0.8979306693257125,
+Q1 on test at 0.15,true risk 0.12,380,chance that one endpoint meets the condition,0.501704345366254,
+Q1 on test at 0.15,,300,most incidents for support,34,
+Q1 on test at 0.15,,300,fewest incidents for contradiction,56,
+Q1 on test at 0.15,true risk 0.08,300,chance that one endpoint meets the condition,0.983660769565611,
+Q1 on test at 0.15,true risk 0.1,300,chance that one endpoint meets the condition,0.8086472217692318,
+Q1 on test at 0.15,true risk 0.12,300,chance that one endpoint meets the condition,0.40310233407643725,
+Q1 on test at 0.15,,200,most incidents for support,21,
+Q1 on test at 0.15,,200,fewest incidents for contradiction,39,
+Q1 on test at 0.15,true risk 0.08,200,chance that one endpoint meets the condition,0.9195924473934863,
+Q1 on test at 0.15,true risk 0.1,200,chance that one endpoint meets the condition,0.6483522217292549,
+Q1 on test at 0.15,true risk 0.12,200,chance that one endpoint meets the condition,0.3000906791203002,
+Q1 on test at 0.15,,100,most incidents for support,8,
+Q1 on test at 0.15,,100,fewest incidents for contradiction,22,
+Q1 on test at 0.15,true risk 0.08,100,chance that one endpoint meets the condition,0.5926282257199733,
+Q1 on test at 0.15,true risk 0.1,100,chance that one endpoint meets the condition,0.3208738883628403,
+Q1 on test at 0.15,true risk 0.12,100,chance that one endpoint meets the condition,0.13859206412719724,
+Q2,0 adverse pairs,,favourable pairs needed for a gain,11,
+Q2,5 adverse pairs,,favourable pairs needed for a gain,22,
+Q2,10 adverse pairs,,favourable pairs needed for a gain,31,
+Q2,simpler rule rejects a share of 0.01,,chance that it rejects 11 or more,0.0022122991617160256,
+Q2,simpler rule rejects a share of 0.02,,chance that it rejects 11 or more,0.16266948141461254,

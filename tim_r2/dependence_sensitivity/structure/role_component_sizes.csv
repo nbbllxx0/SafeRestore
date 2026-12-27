@@ -1,0 +1,7 @@
+threshold,role,images,components,components_with_two_or_more,images_in_them,sizes
+0.95,tuning,132,78,3,57,38 15 4
+0.95,hold-out,329,199,5,135,94 19 18 2 2
+0.95,test,446,258,6,194,137 35 16 2 2 2
+0.98,tuning,132,129,1,4,4
+0.98,hold-out,329,311,1,19,19
+0.98,test,446,430,2,18,14 4

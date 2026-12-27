@@ -1,0 +1,266 @@
+{
+ "checks": [
+  {
+   "check": "repetition 1: every image is outside the reserved pool",
+   "ok": true,
+   "detail": "907 images"
+  },
+  {
+   "check": "repetition 1: one class-6 test image has a non-empty mask, 16 are clean",
+   "ok": true,
+   "detail": "{(6, False): 16, (6, True): 1, (4, True): 26, (3, True): 403}"
+  },
+  {
+   "check": "repetition 2: every image is outside the reserved pool",
+   "ok": true,
+   "detail": "907 images"
+  },
+  {
+   "check": "repetition 2: one class-6 test image has a non-empty mask, 16 are clean",
+   "ok": true,
+   "detail": "{(6, False): 16, (6, True): 1, (4, True): 26, (3, True): 403}"
+  },
+  {
+   "check": "repetition 3: every image is outside the reserved pool",
+   "ok": true,
+   "detail": "907 images"
+  },
+  {
+   "check": "repetition 3: one class-6 test image has a non-empty mask, 16 are clean",
+   "ok": true,
+   "detail": "{(6, False): 16, (6, True): 1, (4, True): 26, (3, True): 403}"
+  },
+  {
+   "check": "repetition 4: every image is outside the reserved pool",
+   "ok": true,
+   "detail": "907 images"
+  },
+  {
+   "check": "repetition 4: one class-6 test image has a non-empty mask, 16 are clean",
+   "ok": true,
+   "detail": "{(6, False): 16, (6, True): 1, (4, True): 26, (3, True): 403}"
+  },
+  {
+   "check": "repetition 5: every image is outside the reserved pool",
+   "ok": true,
+   "detail": "907 images"
+  },
+  {
+   "check": "repetition 5: one class-6 test image has a non-empty mask, 16 are clean",
+   "ok": true,
+   "detail": "{(6, False): 16, (6, True): 1, (4, True): 26, (3, True): 403}"
+  },
+  {
+   "check": "Carinthia-S: rebuilt analysis equals the stored results in every field (floats within 1e-12)",
+   "ok": true,
+   "detail": "5/5 repetitions"
+  },
+  {
+   "check": "KolektorSDD2: rebuilt analysis equals the stored results in every field (floats within 1e-12)",
+   "ok": true,
+   "detail": "5/5 repetitions"
+  },
+  {
+   "check": "Table III, repetition 1: submitted row reproduced",
+   "ok": true,
+   "detail": "('Sharpened bicubic', 4, 98, 2, 107, 32.5, 39.7, 7.8, 0.6)"
+  },
+  {
+   "check": "Table III, repetition 2: submitted row reproduced",
+   "ok": true,
+   "detail": "('Bilinear', 6, 98, 1, 106, 32.2, 43.5, 8.7, 1.0)"
+  },
+  {
+   "check": "Table III, repetition 3: submitted row reproduced",
+   "ok": true,
+   "detail": "('All-action policy', 6, 102, 4, 110, 33.4, 40.8, 5.8, 5.5)"
+  },
+  {
+   "check": "Table III, repetition 4: submitted row reproduced",
+   "ok": true,
+   "detail": "('All-action policy', 9, 136, 8, 147, 44.7, 52.9, 8.5, 1.7)"
+  },
+  {
+   "check": "Table III, repetition 5: submitted row reproduced",
+   "ok": true,
+   "detail": "('Sharpened bicubic', 7, 116, 3, 124, 37.7, 48.4, 5.8, 1.4)"
+  },
+  {
+   "check": "Table IV, acquired, ungated: submitted row reproduced",
+   "ok": true,
+   "detail": "(None, 100.0, 100.0, 100.0, 48.7, 3.5)"
+  },
+  {
+   "check": "Table IV, learned, ungated: submitted row reproduced",
+   "ok": true,
+   "detail": "(None, 100.0, 100.0, 100.0, 6.7, 51.3)"
+  },
+  {
+   "check": "Table IV, acquired, gated: submitted row reproduced",
+   "ok": true,
+   "detail": "(4, 27.7, 0.0, 46.4, 5.2, 0.8)"
+  },
+  {
+   "check": "Table IV, learned, gated: submitted row reproduced",
+   "ok": true,
+   "detail": "(1, 9.0, 0.0, 44.8, 8.9, 10.0)"
+  },
+  {
+   "check": "Table IV, restoration-only pool, gated: submitted row reproduced",
+   "ok": true,
+   "detail": "(3, 27.8, 0.0, 52.7, 5.5, 2.9)"
+  },
+  {
+   "check": "Table IV, portfolio: submitted row reproduced",
+   "ok": true,
+   "detail": "(5, 45.1, 39.7, 52.9, 7.3, 2.0)"
+  },
+  {
+   "check": "tuning-selected rule: 4/5 qualified, mean acceptance 36.7%",
+   "ok": true,
+   "detail": "{'qualified_repetitions': 4, 'acceptance_by_repetition': [0.3901345291479821, 0.4349775784753363, 0.0, 0.5269058295964125, 0.4820627802690583], 'acceptance_mean': 0.3668161434977578, 'loss_mean_qualified': 0.0878566520360076, 'activation_mean_qualified': 0.008269420345760437}"
+  },
+  {
+   "check": "KolektorSDD2: class counts and reweighted rates of the 67 qualified selections equal the stored ones",
+   "ok": true,
+   "detail": "67/67"
+  },
+  {
+   "check": "KolektorSDD2: pooled test activation 0.207 clean, 0.025 defective",
+   "ok": true,
+   "detail": "clean 878/4237; defective 110/4337"
+  },
+  {
+   "check": "KolektorSDD2: 9 of 67 exceed their target on test, none after reweighting",
+   "ok": true,
+   "detail": "9, 0"
+  },
+  {
+   "check": "portfolio, clean test images: counts as expected, no incident",
+   "ok": true,
+   "detail": "0/10 U=0.2589; 0/10 U=0.2589; 0/10 U=0.2589; 0/12 U=0.2209; 0/10 U=0.2589"
+  },
+  {
+   "check": "portfolio, clean hold-out images: counts as expected, no incident",
+   "ok": true,
+   "detail": "0/9 U=0.2831; 0/8 U=0.3123; 0/8 U=0.3123; 0/11 U=0.2384; 0/8 U=0.3123"
+  },
+  {
+   "check": "rates and bounds are undefined exactly where no image is accepted",
+   "ok": true,
+   "detail": "132 undefined of 280 rows"
+  }
+ ],
+ "tuning_selected": {
+  "qualified_repetitions": 4,
+  "acceptance_by_repetition": [
+   0.3901345291479821,
+   0.4349775784753363,
+   0.0,
+   0.5269058295964125,
+   0.4820627802690583
+  ],
+  "acceptance_mean": 0.3668161434977578,
+  "loss_mean_qualified": 0.0878566520360076,
+  "activation_mean_qualified": 0.008269420345760437
+ },
+ "ksdd2_clean_with_and_without_gate": {
+  "selections_with_accepted_clean_test_images": 66,
+  "clean_rate_higher_with_gate": 66,
+  "rate_factor_min": 2.6140350877192984,
+  "rate_factor_median": 8.509930187770822,
+  "rate_factor_max": 44.7,
+  "without_gate_min": 0.008948545861297539,
+  "without_gate_max": 0.12527964205816555,
+  "without_gate_mean": 0.04429196300377308,
+  "clean_test_acceptance_mean": 0.07073691942969715,
+  "clean_test_acceptance_max": 0.3825503355704698,
+  "defective_test_acceptance_mean": 0.5884667571234735,
+  "at_study_thresholds": [
+   {
+    "repetition": 1,
+    "target": 0.2,
+    "error_level": 0.2,
+    "policy": "Bicubic",
+    "test_defective_accepted": 60,
+    "test_defective_activation_incidents": 2,
+    "test_clean_accepted": 15,
+    "test_clean_activation_incidents": 13,
+    "test_clean_activation_rate_without_gate": 0.07158836689038031,
+    "distinct_selection": 9
+   },
+   {
+    "repetition": 1,
+    "target": 0.25,
+    "error_level": 0.05,
+    "policy": "Learned",
+    "test_defective_accepted": 61,
+    "test_defective_activation_incidents": 1,
+    "test_clean_accepted": 15,
+    "test_clean_activation_incidents": 14,
+    "test_clean_activation_rate_without_gate": 0.07046979865771812,
+    "distinct_selection": 10
+   },
+   {
+    "repetition": 1,
+    "target": 0.25,
+    "error_level": 0.1,
+    "policy": "Learned",
+    "test_defective_accepted": 74,
+    "test_defective_activation_incidents": 2,
+    "test_clean_accepted": 57,
+    "test_clean_activation_incidents": 33,
+    "test_clean_activation_rate_without_gate": 0.07046979865771812,
+    "distinct_selection": 11
+   },
+   {
+    "repetition": 1,
+    "target": 0.25,
+    "error_level": 0.2,
+    "policy": "Learned",
+    "test_defective_accepted": 74,
+    "test_defective_activation_incidents": 2,
+    "test_clean_accepted": 57,
+    "test_clean_activation_incidents": 33,
+    "test_clean_activation_rate_without_gate": 0.07046979865771812,
+    "distinct_selection": 11
+   },
+   {
+    "repetition": 2,
+    "target": 0.25,
+    "error_level": 0.2,
+    "policy": "Sharpened bicubic",
+    "test_defective_accepted": 54,
+    "test_defective_activation_incidents": 2,
+    "test_clean_accepted": 10,
+    "test_clean_activation_incidents": 5,
+    "test_clean_activation_rate_without_gate": 0.016778523489932886,
+    "distinct_selection": 20
+   },
+   {
+    "repetition": 5,
+    "target": 0.25,
+    "error_level": 0.1,
+    "policy": "Smoothed bicubic",
+    "test_defective_accepted": 64,
+    "test_defective_activation_incidents": 6,
+    "test_clean_accepted": 40,
+    "test_clean_activation_incidents": 22,
+    "test_clean_activation_rate_without_gate": 0.058165548098434,
+    "distinct_selection": 40
+   },
+   {
+    "repetition": 5,
+    "target": 0.25,
+    "error_level": 0.2,
+    "policy": "Smoothed bicubic",
+    "test_defective_accepted": 64,
+    "test_defective_activation_incidents": 6,
+    "test_clean_accepted": 40,
+    "test_clean_activation_incidents": 22,
+    "test_clean_activation_rate_without_gate": 0.058165548098434,
+    "distinct_selection": 40
+   }
+  ]
+ }
+}

@@ -1,0 +1,26 @@
+records,repetition,rows_replaced,minimum_level,portfolio,tuning_selected,single,marginal
+submitted,201,,0.33517757446370805,0,0,0,0
+"stored columns, corrected secondary peak only",201,0,0.33218160072386255,0,0,0,0
+inconsistent rows replaced,201,7,0.33218160072386255,0,0,0,0
+"inconsistent rows replaced, tuning split only",201,3,0.33218160072386255,0,0,0,0
+fully regenerated (primary),201,all,0.33218160072386255,0,0,0,0
+submitted,203,,0.3785060548196592,0,0,0,0
+"stored columns, corrected secondary peak only",203,0,0.36520102713081454,0,0,0,0
+inconsistent rows replaced,203,4,0.36993959685648287,0,0,0,0
+"inconsistent rows replaced, tuning split only",203,1,0.36993959685648287,0,0,0,0
+fully regenerated (primary),203,all,0.36993959685648287,0,0,0,0
+submitted,207,,0.38776992102297275,0,0,0,0
+"stored columns, corrected secondary peak only",207,0,0.38776992102297275,0,0,0,0
+inconsistent rows replaced,207,6,0.38776992102297275,0,0,0,0
+"inconsistent rows replaced, tuning split only",207,0,0.38776992102297275,0,0,0,0
+fully regenerated (primary),207,all,0.38776992102297275,0,0,0,0
+submitted,211,,0.33718202290129434,0,0,0,0
+"stored columns, corrected secondary peak only",211,0,0.34633381834144306,0,0,0,0
+inconsistent rows replaced,211,5,0.34633381834144306,0,0,0,0
+"inconsistent rows replaced, tuning split only",211,0,0.34633381834144306,0,0,0,0
+fully regenerated (primary),211,all,0.34633381834144306,0,0,0,0
+submitted,223,,0.3570305591669195,0,0,0,0
+"stored columns, corrected secondary peak only",223,0,0.366088796822517,0,0,0,0
+inconsistent rows replaced,223,6,0.366088796822517,0,0,0,0
+"inconsistent rows replaced, tuning split only",223,1,0.366088796822517,0,0,0,0
+fully regenerated (primary),223,all,0.366088796822517,0,0,0,0

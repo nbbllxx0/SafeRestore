@@ -1,0 +1,26 @@
+{
+ "test_images": 390,
+ "grid_points": 144,
+ "smallest_coverage": 0.983944,
+ "largest_false_gain_probability": 0.008028,
+ "largest_false_loss_probability": 0.008028,
+ "favourable_pairs_needed_for_a_gain": {
+  "with 0 adverse": 11,
+  "with 5 adverse": 22,
+  "with 10 adverse": 31
+ },
+ "p_value_for_4_favourable_0_adverse": 0.125,
+ "smallest_incident_free_sample": {
+  "target 0.15, eight policies": 32,
+  "target 0.15, six policies": 30,
+  "target 0.15, one policy": 19,
+  "target 0.10, eight policies": 49,
+  "target 0.10, six policies": 46,
+  "target 0.10, one policy": 29
+ },
+ "with_150_accepted_at_0.15": {
+  "most_incidents_for_support": 15,
+  "fewest_incidents_for_contradiction": 31
+ },
+ "upper_95_limit_with_4_clean_images_without_incident": 0.527
+}

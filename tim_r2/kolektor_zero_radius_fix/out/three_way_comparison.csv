@@ -1,0 +1,4 @@
+comparison,portfolio,tuning_selected,single_of_40,marginal_of_40,alpha_201,alpha_203,alpha_207,alpha_211,alpha_223
+"0-px features, strict labels (corrected zero radius)",0,0,0,0,0.3322,0.3699,0.3878,0.3463,0.3661
+"8-px features, strict labels",0,0,0,0,0.3352,0.3884,0.3878,0.3457,0.3661
+"8-px features, tolerant labels",0,0,0,0,0.1285,0.1441,0.2776,0.1761,0.1647

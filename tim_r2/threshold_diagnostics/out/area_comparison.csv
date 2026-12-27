@@ -1,0 +1,11 @@
+domain,population,clean_region,clean_images,count_on_clean_images_min,count_on_clean_images_max,positive_images,count_on_positive_images_min,count_on_positive_images_median,count_on_positive_images_max,annotated_components,component_area_min,component_area_q05,component_area_q10,component_area_q25,component_area_q50,components_smaller_than_count,share_smaller,images_whose_whole_mask_is_smaller
+carinthia_s,qualification+test,strict,39,132,132,868,73,129,132,1101,1,1,6,150,933,262,0.237965,38
+carinthia_s,detector validation,strict,15,132,132,416,41,129,131,465,1,1,67.6,639,1066,62,0.133333,14
+carinthia_s,rare-class shift,strict,0,,,67,83,123,131,240,1,1,1,11,55,140,0.583333,0
+carinthia_s,all evaluated,strict,54,132,132,1351,41,129,132,1806,1,1,6,119,927.5,464,0.256921,52
+kolektor_sdd2,qualification+test,strict,1389,328,328,219,229,323,328,240,2,247.85,426.3,986.5,2184,17,0.0708333,14
+kolektor_sdd2,qualification+test,tolerant (8 px),1389,328,328,219,219,319,327,240,2,247.85,426.3,986.5,2184,17,0.0708333,14
+kolektor_sdd2,detector validation,strict,300,328,328,49,257,322,328,57,11,156.6,410.2,1090,2010,5,0.0877193,3
+kolektor_sdd2,detector validation,tolerant (8 px),300,328,328,49,240,317,327,57,11,156.6,410.2,1090,2010,5,0.0877193,3
+kolektor_sdd2,all evaluated,strict,1689,328,328,268,229,323,328,297,2,224,421.2,1004,2109,22,0.0740741,17
+kolektor_sdd2,all evaluated,tolerant (8 px),1689,328,328,268,219,318,327,297,2,224,421.2,1004,2109,22,0.0740741,17

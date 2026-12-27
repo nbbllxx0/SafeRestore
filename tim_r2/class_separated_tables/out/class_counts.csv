@@ -1,0 +1,281 @@
+dataset,rule,repetition,policy,qualified,role,class,images,accepted,accepted_fraction,activation_incidents,activation_rate,activation_upper95,loss_incidents,loss_rate
+Carinthia-S,"acquired, ungated",1,Acquired image,not applicable,hold-out,defective,310,310,1.0,5,0.016129032258064516,0.03361217549626783,202,0.6516129032258065
+Carinthia-S,"acquired, ungated",1,Acquired image,not applicable,hold-out,clean,19,19,1.0,0,0.0,0.14586850331224344,undefined,undefined
+Carinthia-S,"acquired, ungated",1,Acquired image,not applicable,test,defective,430,430,1.0,5,0.011627906976744186,0.02429245646683563,250,0.5813953488372093
+Carinthia-S,"acquired, ungated",1,Acquired image,not applicable,test,clean,16,16,1.0,0,0.0,0.17074972298248087,undefined,undefined
+Carinthia-S,"learned, ungated",1,Learned,not applicable,hold-out,defective,310,310,1.0,128,0.4129032258064516,0.46099123416282944,12,0.03870967741935484
+Carinthia-S,"learned, ungated",1,Learned,not applicable,hold-out,clean,19,19,1.0,0,0.0,0.14586850331224344,undefined,undefined
+Carinthia-S,"learned, ungated",1,Learned,not applicable,test,defective,430,430,1.0,173,0.40232558139534885,0.44279988562032274,23,0.053488372093023255
+Carinthia-S,"learned, ungated",1,Learned,not applicable,test,clean,16,16,1.0,0,0.0,0.17074972298248087,undefined,undefined
+Carinthia-S,"acquired, gated",1,Acquired image,yes,hold-out,defective,310,86,0.27741935483870966,2,0.023255813953488372,0.07139977152716362,4,0.046511627906976744
+Carinthia-S,"acquired, gated",1,Acquired image,yes,hold-out,clean,19,8,0.42105263157894735,0,0.0,0.3123439780663678,undefined,undefined
+Carinthia-S,"acquired, gated",1,Acquired image,yes,test,defective,430,158,0.3674418604651163,1,0.006329113924050633,0.02967107448794095,12,0.0759493670886076
+Carinthia-S,"acquired, gated",1,Acquired image,yes,test,clean,16,10,0.625,0,0.0,0.2588655508930522,undefined,undefined
+Carinthia-S,"learned, gated",1,Learned,no,hold-out,defective,310,0,0.0,0,undefined,undefined,0,undefined
+Carinthia-S,"learned, gated",1,Learned,no,hold-out,clean,19,0,0.0,0,undefined,undefined,undefined,undefined
+Carinthia-S,"learned, gated",1,Learned,no,test,defective,430,0,0.0,0,undefined,undefined,0,undefined
+Carinthia-S,"learned, gated",1,Learned,no,test,clean,16,0,0.0,0,undefined,undefined,undefined,undefined
+Carinthia-S,"restoration-only pool, gated",1,Restoration-only pool,no,hold-out,defective,310,0,0.0,0,undefined,undefined,0,undefined
+Carinthia-S,"restoration-only pool, gated",1,Restoration-only pool,no,hold-out,clean,19,0,0.0,0,undefined,undefined,undefined,undefined
+Carinthia-S,"restoration-only pool, gated",1,Restoration-only pool,no,test,defective,430,0,0.0,0,undefined,undefined,0,undefined
+Carinthia-S,"restoration-only pool, gated",1,Restoration-only pool,no,test,clean,16,0,0.0,0,undefined,undefined,undefined,undefined
+Carinthia-S,portfolio,1,Sharpened bicubic,yes,hold-out,defective,310,98,0.3161290322580645,2,0.02040816326530612,0.06284914151527836,4,0.04081632653061224
+Carinthia-S,portfolio,1,Sharpened bicubic,yes,hold-out,clean,19,9,0.47368421052631576,0,0.0,0.2831288355631134,undefined,undefined
+Carinthia-S,portfolio,1,Sharpened bicubic,yes,test,defective,430,167,0.3883720930232558,1,0.005988023952095809,0.028089940720843958,13,0.07784431137724551
+Carinthia-S,portfolio,1,Sharpened bicubic,yes,test,clean,16,10,0.625,0,0.0,0.2588655508930522,undefined,undefined
+Carinthia-S,tuning-selected,1,Bilinear,yes,hold-out,defective,310,92,0.2967741935483871,2,0.021739130434782608,0.06685223491363022,6,0.06521739130434782
+Carinthia-S,tuning-selected,1,Bilinear,yes,hold-out,clean,19,8,0.42105263157894735,0,0.0,0.3123439780663678,undefined,undefined
+Carinthia-S,tuning-selected,1,Bilinear,yes,test,defective,430,164,0.3813953488372093,1,0.006097560975609756,0.028597924142000103,15,0.09146341463414634
+Carinthia-S,tuning-selected,1,Bilinear,yes,test,clean,16,10,0.625,0,0.0,0.2588655508930522,undefined,undefined
+Carinthia-S,"acquired, ungated",2,Acquired image,not applicable,hold-out,defective,310,310,1.0,4,0.012903225806451613,0.029282712270080176,193,0.6225806451612903
+Carinthia-S,"acquired, ungated",2,Acquired image,not applicable,hold-out,clean,19,19,1.0,0,0.0,0.14586850331224344,undefined,undefined
+Carinthia-S,"acquired, ungated",2,Acquired image,not applicable,test,defective,430,430,1.0,9,0.020930232558139535,0.03623912357169646,230,0.5348837209302325
+Carinthia-S,"acquired, ungated",2,Acquired image,not applicable,test,clean,16,16,1.0,0,0.0,0.17074972298248087,undefined,undefined
+Carinthia-S,"learned, ungated",2,Learned,not applicable,hold-out,defective,310,310,1.0,256,0.8258064516129032,0.8604138287435843,7,0.02258064516129032
+Carinthia-S,"learned, ungated",2,Learned,not applicable,hold-out,clean,19,19,1.0,0,0.0,0.14586850331224344,undefined,undefined
+Carinthia-S,"learned, ungated",2,Learned,not applicable,test,defective,430,430,1.0,339,0.7883720930232558,0.8203852818647327,10,0.023255813953488372
+Carinthia-S,"learned, ungated",2,Learned,not applicable,test,clean,16,16,1.0,0,0.0,0.17074972298248087,undefined,undefined
+Carinthia-S,"acquired, gated",2,Acquired image,no,hold-out,defective,310,0,0.0,0,undefined,undefined,0,undefined
+Carinthia-S,"acquired, gated",2,Acquired image,no,hold-out,clean,19,0,0.0,0,undefined,undefined,undefined,undefined
+Carinthia-S,"acquired, gated",2,Acquired image,no,test,defective,430,0,0.0,0,undefined,undefined,0,undefined
+Carinthia-S,"acquired, gated",2,Acquired image,no,test,clean,16,0,0.0,0,undefined,undefined,undefined,undefined
+Carinthia-S,"learned, gated",2,Learned,no,hold-out,defective,310,0,0.0,0,undefined,undefined,0,undefined
+Carinthia-S,"learned, gated",2,Learned,no,hold-out,clean,19,0,0.0,0,undefined,undefined,undefined,undefined
+Carinthia-S,"learned, gated",2,Learned,no,test,defective,430,0,0.0,0,undefined,undefined,0,undefined
+Carinthia-S,"learned, gated",2,Learned,no,test,clean,16,0,0.0,0,undefined,undefined,undefined,undefined
+Carinthia-S,"restoration-only pool, gated",2,Restoration-only pool,no,hold-out,defective,310,0,0.0,0,undefined,undefined,0,undefined
+Carinthia-S,"restoration-only pool, gated",2,Restoration-only pool,no,hold-out,clean,19,0,0.0,0,undefined,undefined,undefined,undefined
+Carinthia-S,"restoration-only pool, gated",2,Restoration-only pool,no,test,defective,430,0,0.0,0,undefined,undefined,0,undefined
+Carinthia-S,"restoration-only pool, gated",2,Restoration-only pool,no,test,clean,16,0,0.0,0,undefined,undefined,undefined,undefined
+Carinthia-S,portfolio,2,Bilinear,yes,hold-out,defective,310,98,0.3161290322580645,1,0.01020408163265306,0.047491903920603436,6,0.061224489795918366
+Carinthia-S,portfolio,2,Bilinear,yes,hold-out,clean,19,8,0.42105263157894735,0,0.0,0.3123439780663678,undefined,undefined
+Carinthia-S,portfolio,2,Bilinear,yes,test,defective,430,184,0.42790697674418604,2,0.010869565217391304,0.033819032414871115,16,0.08695652173913043
+Carinthia-S,portfolio,2,Bilinear,yes,test,clean,16,10,0.625,0,0.0,0.2588655508930522,undefined,undefined
+Carinthia-S,tuning-selected,2,Bilinear,yes,hold-out,defective,310,98,0.3161290322580645,1,0.01020408163265306,0.047491903920603436,6,0.061224489795918366
+Carinthia-S,tuning-selected,2,Bilinear,yes,hold-out,clean,19,8,0.42105263157894735,0,0.0,0.3123439780663678,undefined,undefined
+Carinthia-S,tuning-selected,2,Bilinear,yes,test,defective,430,184,0.42790697674418604,2,0.010869565217391304,0.033819032414871115,16,0.08695652173913043
+Carinthia-S,tuning-selected,2,Bilinear,yes,test,clean,16,10,0.625,0,0.0,0.2588655508930522,undefined,undefined
+Carinthia-S,"acquired, ungated",3,Acquired image,not applicable,hold-out,defective,310,310,1.0,7,0.02258064516129032,0.041993339183380364,149,0.4806451612903226
+Carinthia-S,"acquired, ungated",3,Acquired image,not applicable,hold-out,clean,19,19,1.0,0,0.0,0.14586850331224344,undefined,undefined
+Carinthia-S,"acquired, ungated",3,Acquired image,not applicable,test,defective,430,430,1.0,16,0.037209302325581395,0.05596766936010837,165,0.38372093023255816
+Carinthia-S,"acquired, ungated",3,Acquired image,not applicable,test,clean,16,16,1.0,0,0.0,0.17074972298248087,undefined,undefined
+Carinthia-S,"learned, ungated",3,Learned,not applicable,hold-out,defective,310,310,1.0,163,0.5258064516129032,0.5737327852894345,13,0.041935483870967745
+Carinthia-S,"learned, ungated",3,Learned,not applicable,hold-out,clean,19,19,1.0,0,0.0,0.14586850331224344,undefined,undefined
+Carinthia-S,"learned, ungated",3,Learned,not applicable,test,defective,430,430,1.0,193,0.44883720930232557,0.4896255639737781,27,0.06279069767441861
+Carinthia-S,"learned, ungated",3,Learned,not applicable,test,clean,16,16,1.0,0,0.0,0.17074972298248087,undefined,undefined
+Carinthia-S,"acquired, gated",3,Acquired image,yes,hold-out,defective,310,51,0.16451612903225807,0,0.0,0.05704795236044276,3,0.058823529411764705
+Carinthia-S,"acquired, gated",3,Acquired image,yes,hold-out,clean,19,8,0.42105263157894735,0,0.0,0.3123439780663678,undefined,undefined
+Carinthia-S,"acquired, gated",3,Acquired image,yes,test,defective,430,100,0.23255813953488372,0,0.0,0.02951304960703993,6,0.06
+Carinthia-S,"acquired, gated",3,Acquired image,yes,test,clean,16,10,0.625,0,0.0,0.2588655508930522,undefined,undefined
+Carinthia-S,"learned, gated",3,Learned,no,hold-out,defective,310,0,0.0,0,undefined,undefined,0,undefined
+Carinthia-S,"learned, gated",3,Learned,no,hold-out,clean,19,0,0.0,0,undefined,undefined,undefined,undefined
+Carinthia-S,"learned, gated",3,Learned,no,test,defective,430,0,0.0,0,undefined,undefined,0,undefined
+Carinthia-S,"learned, gated",3,Learned,no,test,clean,16,0,0.0,0,undefined,undefined,undefined,undefined
+Carinthia-S,"restoration-only pool, gated",3,Restoration-only pool,yes,hold-out,defective,310,100,0.3225806451612903,4,0.04,0.08919625015887987,5,0.05
+Carinthia-S,"restoration-only pool, gated",3,Restoration-only pool,yes,hold-out,clean,19,8,0.42105263157894735,0,0.0,0.3123439780663678,undefined,undefined
+Carinthia-S,"restoration-only pool, gated",3,Restoration-only pool,yes,test,defective,430,170,0.3953488372093023,10,0.058823529411764705,0.0977349268155862,10,0.058823529411764705
+Carinthia-S,"restoration-only pool, gated",3,Restoration-only pool,yes,test,clean,16,10,0.625,0,0.0,0.2588655508930522,undefined,undefined
+Carinthia-S,portfolio,3,All-action policy,yes,hold-out,defective,310,102,0.32903225806451614,4,0.0392156862745098,0.0874919003081029,6,0.058823529411764705
+Carinthia-S,portfolio,3,All-action policy,yes,hold-out,clean,19,8,0.42105263157894735,0,0.0,0.3123439780663678,undefined,undefined
+Carinthia-S,portfolio,3,All-action policy,yes,test,defective,430,172,0.4,10,0.05813953488372093,0.09662195272008299,10,0.05813953488372093
+Carinthia-S,portfolio,3,All-action policy,yes,test,clean,16,10,0.625,0,0.0,0.2588655508930522,undefined,undefined
+Carinthia-S,tuning-selected,3,Smoothed bicubic,no,hold-out,defective,310,0,0.0,0,undefined,undefined,0,undefined
+Carinthia-S,tuning-selected,3,Smoothed bicubic,no,hold-out,clean,19,0,0.0,0,undefined,undefined,undefined,undefined
+Carinthia-S,tuning-selected,3,Smoothed bicubic,no,test,defective,430,0,0.0,0,undefined,undefined,0,undefined
+Carinthia-S,tuning-selected,3,Smoothed bicubic,no,test,clean,16,0,0.0,0,undefined,undefined,undefined,undefined
+Carinthia-S,"acquired, ungated",4,Acquired image,not applicable,hold-out,defective,310,310,1.0,21,0.06774193548387097,0.0960870752479302,183,0.5903225806451613
+Carinthia-S,"acquired, ungated",4,Acquired image,not applicable,hold-out,clean,19,19,1.0,0,0.0,0.14586850331224344,undefined,undefined
+Carinthia-S,"acquired, ungated",4,Acquired image,not applicable,test,defective,430,430,1.0,30,0.06976744186046512,0.0934428375880857,207,0.4813953488372093
+Carinthia-S,"acquired, ungated",4,Acquired image,not applicable,test,clean,16,16,1.0,0,0.0,0.17074972298248087,undefined,undefined
+Carinthia-S,"learned, ungated",4,Learned,not applicable,hold-out,defective,310,310,1.0,93,0.3,0.34573718968645234,37,0.11935483870967742
+Carinthia-S,"learned, ungated",4,Learned,not applicable,hold-out,clean,19,19,1.0,0,0.0,0.14586850331224344,undefined,undefined
+Carinthia-S,"learned, ungated",4,Learned,not applicable,test,defective,430,430,1.0,134,0.3116279069767442,0.3504225855676637,57,0.1325581395348837
+Carinthia-S,"learned, ungated",4,Learned,not applicable,test,clean,16,16,1.0,0,0.0,0.17074972298248087,undefined,undefined
+Carinthia-S,"acquired, gated",4,Acquired image,yes,hold-out,defective,310,67,0.2161290322580645,1,0.014925373134328358,0.06885616063393374,0,0.0
+Carinthia-S,"acquired, gated",4,Acquired image,yes,hold-out,clean,19,3,0.15789473684210525,0,0.0,0.6315968501359612,undefined,undefined
+Carinthia-S,"acquired, gated",4,Acquired image,yes,test,defective,430,130,0.3023255813953488,3,0.023076923076923078,0.05856085194811996,0,0.0
+Carinthia-S,"acquired, gated",4,Acquired image,yes,test,clean,16,2,0.125,0,0.0,0.776393202250021,undefined,undefined
+Carinthia-S,"learned, gated",4,Learned,yes,hold-out,defective,310,115,0.3709677419354839,12,0.10434782608695652,0.16357952361313238,5,0.043478260869565216
+Carinthia-S,"learned, gated",4,Learned,yes,hold-out,clean,19,11,0.5789473684210527,0,0.0,0.23840419038085256,undefined,undefined
+Carinthia-S,"learned, gated",4,Learned,yes,test,defective,430,190,0.4418604651162791,20,0.10526315789473684,0.14927655619908595,17,0.08947368421052632
+Carinthia-S,"learned, gated",4,Learned,yes,test,clean,16,10,0.625,0,0.0,0.2588655508930522,undefined,undefined
+Carinthia-S,"restoration-only pool, gated",4,Restoration-only pool,yes,hold-out,defective,310,134,0.432258064516129,9,0.06716417910447761,0.11427458745621878,8,0.05970149253731343
+Carinthia-S,"restoration-only pool, gated",4,Restoration-only pool,yes,hold-out,clean,19,11,0.5789473684210527,0,0.0,0.23840419038085256,undefined,undefined
+Carinthia-S,"restoration-only pool, gated",4,Restoration-only pool,yes,test,defective,430,223,0.5186046511627908,4,0.017937219730941704,0.040574662062929284,19,0.08520179372197309
+Carinthia-S,"restoration-only pool, gated",4,Restoration-only pool,yes,test,clean,16,12,0.75,0,0.0,0.22092219194555585,undefined,undefined
+Carinthia-S,portfolio,4,All-action policy,yes,hold-out,defective,310,136,0.43870967741935485,8,0.058823529411764705,0.10363229359118933,9,0.0661764705882353
+Carinthia-S,portfolio,4,All-action policy,yes,hold-out,clean,19,11,0.5789473684210527,0,0.0,0.23840419038085256,undefined,undefined
+Carinthia-S,portfolio,4,All-action policy,yes,test,defective,430,224,0.5209302325581395,4,0.017857142857142856,0.04039561730198763,19,0.08482142857142858
+Carinthia-S,portfolio,4,All-action policy,yes,test,clean,16,12,0.75,0,0.0,0.22092219194555585,undefined,undefined
+Carinthia-S,tuning-selected,4,Restoration-only pool,yes,hold-out,defective,310,134,0.432258064516129,9,0.06716417910447761,0.11427458745621878,8,0.05970149253731343
+Carinthia-S,tuning-selected,4,Restoration-only pool,yes,hold-out,clean,19,11,0.5789473684210527,0,0.0,0.23840419038085256,undefined,undefined
+Carinthia-S,tuning-selected,4,Restoration-only pool,yes,test,defective,430,223,0.5186046511627908,4,0.017937219730941704,0.040574662062929284,19,0.08520179372197309
+Carinthia-S,tuning-selected,4,Restoration-only pool,yes,test,clean,16,12,0.75,0,0.0,0.22092219194555585,undefined,undefined
+Carinthia-S,"acquired, ungated",5,Acquired image,not applicable,hold-out,defective,310,310,1.0,10,0.03225806451612903,0.05410248375064052,174,0.5612903225806452
+Carinthia-S,"acquired, ungated",5,Acquired image,not applicable,hold-out,clean,19,19,1.0,0,0.0,0.14586850331224344,undefined,undefined
+Carinthia-S,"acquired, ungated",5,Acquired image,not applicable,test,defective,430,430,1.0,18,0.04186046511627907,0.061444615086003795,196,0.4558139534883721
+Carinthia-S,"acquired, ungated",5,Acquired image,not applicable,test,clean,16,16,1.0,0,0.0,0.17074972298248087,undefined,undefined
+Carinthia-S,"learned, ungated",5,Learned,not applicable,hold-out,defective,310,310,1.0,230,0.7419354838709677,0.7825708810997156,12,0.03870967741935484
+Carinthia-S,"learned, ungated",5,Learned,not applicable,hold-out,clean,19,19,1.0,0,0.0,0.14586850331224344,undefined,undefined
+Carinthia-S,"learned, ungated",5,Learned,not applicable,test,defective,430,430,1.0,305,0.7093023255813954,0.7453304510272973,26,0.06046511627906977
+Carinthia-S,"learned, ungated",5,Learned,not applicable,test,clean,16,16,1.0,0,0.0,0.17074972298248087,undefined,undefined
+Carinthia-S,"acquired, gated",5,Acquired image,yes,hold-out,defective,310,112,0.36129032258064514,1,0.008928571428571428,0.04165455320087756,9,0.08035714285714286
+Carinthia-S,"acquired, gated",5,Acquired image,yes,hold-out,clean,19,8,0.42105263157894735,0,0.0,0.3123439780663678,undefined,undefined
+Carinthia-S,"acquired, gated",5,Acquired image,yes,test,defective,430,197,0.45813953488372094,1,0.005076142131979695,0.02385291873539055,14,0.07106598984771574
+Carinthia-S,"acquired, gated",5,Acquired image,yes,test,clean,16,10,0.625,0,0.0,0.2588655508930522,undefined,undefined
+Carinthia-S,"learned, gated",5,Learned,no,hold-out,defective,310,0,0.0,0,undefined,undefined,0,undefined
+Carinthia-S,"learned, gated",5,Learned,no,hold-out,clean,19,0,0.0,0,undefined,undefined,undefined,undefined
+Carinthia-S,"learned, gated",5,Learned,no,test,defective,430,0,0.0,0,undefined,undefined,0,undefined
+Carinthia-S,"learned, gated",5,Learned,no,test,clean,16,0,0.0,0,undefined,undefined,undefined,undefined
+Carinthia-S,"restoration-only pool, gated",5,Restoration-only pool,yes,hold-out,defective,310,111,0.3580645161290323,7,0.06306306306306306,0.11518479775462839,0,0.0
+Carinthia-S,"restoration-only pool, gated",5,Restoration-only pool,yes,hold-out,clean,19,10,0.5263157894736842,0,0.0,0.2588655508930522,undefined,undefined
+Carinthia-S,"restoration-only pool, gated",5,Restoration-only pool,yes,test,defective,430,192,0.44651162790697674,3,0.015625,0.039886139801582635,4,0.020833333333333332
+Carinthia-S,"restoration-only pool, gated",5,Restoration-only pool,yes,test,clean,16,12,0.75,0,0.0,0.22092219194555585,undefined,undefined
+Carinthia-S,portfolio,5,Sharpened bicubic,yes,hold-out,defective,310,116,0.3741935483870968,3,0.02586206896551724,0.06548327985535148,7,0.0603448275862069
+Carinthia-S,portfolio,5,Sharpened bicubic,yes,hold-out,clean,19,8,0.42105263157894735,0,0.0,0.3123439780663678,undefined,undefined
+Carinthia-S,portfolio,5,Sharpened bicubic,yes,test,defective,430,206,0.4790697674418605,3,0.014563106796116505,0.03720680042196049,12,0.05825242718446602
+Carinthia-S,portfolio,5,Sharpened bicubic,yes,test,clean,16,10,0.625,0,0.0,0.2588655508930522,undefined,undefined
+Carinthia-S,tuning-selected,5,Smoothed bicubic,yes,hold-out,defective,310,115,0.3709677419354839,4,0.034782608695652174,0.07782532393185938,9,0.0782608695652174
+Carinthia-S,tuning-selected,5,Smoothed bicubic,yes,hold-out,clean,19,8,0.42105263157894735,0,0.0,0.3123439780663678,undefined,undefined
+Carinthia-S,tuning-selected,5,Smoothed bicubic,yes,test,defective,430,205,0.47674418604651164,0,0.0,0.01450707170021577,18,0.08780487804878048
+Carinthia-S,tuning-selected,5,Smoothed bicubic,yes,test,clean,16,10,0.625,0,0.0,0.2588655508930522,undefined,undefined
+KolektorSDD2,"acquired, ungated",1,Acquired image,not applicable,hold-out,defective,73,73,1.0,1,0.0136986301369863,0.0633415999309451,23,0.3150684931506849
+KolektorSDD2,"acquired, ungated",1,Acquired image,not applicable,hold-out,clean,343,343,1.0,22,0.0641399416909621,0.09032379723185019,undefined,undefined
+KolektorSDD2,"acquired, ungated",1,Acquired image,not applicable,test,defective,110,110,1.0,2,0.01818181818181818,0.05612708514646994,38,0.34545454545454546
+KolektorSDD2,"acquired, ungated",1,Acquired image,not applicable,test,clean,894,894,1.0,69,0.07718120805369127,0.09348451242188725,undefined,undefined
+KolektorSDD2,"learned, ungated",1,Learned,not applicable,hold-out,defective,73,73,1.0,1,0.0136986301369863,0.0633415999309451,25,0.3424657534246575
+KolektorSDD2,"learned, ungated",1,Learned,not applicable,hold-out,clean,343,343,1.0,21,0.061224489795918366,0.08697046782258117,undefined,undefined
+KolektorSDD2,"learned, ungated",1,Learned,not applicable,test,defective,110,110,1.0,3,0.02727272727272727,0.06897760901476477,37,0.33636363636363636
+KolektorSDD2,"learned, ungated",1,Learned,not applicable,test,clean,894,894,1.0,63,0.07046979865771812,0.08619227661222467,undefined,undefined
+KolektorSDD2,"acquired, gated",1,Acquired image,no,hold-out,defective,73,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,"acquired, gated",1,Acquired image,no,hold-out,clean,343,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,"acquired, gated",1,Acquired image,no,test,defective,110,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,"acquired, gated",1,Acquired image,no,test,clean,894,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,"learned, gated",1,Learned,no,hold-out,defective,73,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,"learned, gated",1,Learned,no,hold-out,clean,343,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,"learned, gated",1,Learned,no,test,defective,110,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,"learned, gated",1,Learned,no,test,clean,894,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,"restoration-only pool, gated",1,Restoration-only pool,no,hold-out,defective,73,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,"restoration-only pool, gated",1,Restoration-only pool,no,hold-out,clean,343,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,"restoration-only pool, gated",1,Restoration-only pool,no,test,defective,110,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,"restoration-only pool, gated",1,Restoration-only pool,no,test,clean,894,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,portfolio,1,none,no,hold-out,defective,73,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,portfolio,1,none,no,hold-out,clean,343,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,portfolio,1,none,no,test,defective,110,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,portfolio,1,none,no,test,clean,894,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,tuning-selected,1,Smoothed bicubic,no,hold-out,defective,73,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,tuning-selected,1,Smoothed bicubic,no,hold-out,clean,343,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,tuning-selected,1,Smoothed bicubic,no,test,defective,110,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,tuning-selected,1,Smoothed bicubic,no,test,clean,894,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,"acquired, ungated",2,Acquired image,not applicable,hold-out,defective,73,73,1.0,1,0.0136986301369863,0.0633415999309451,27,0.3698630136986301
+KolektorSDD2,"acquired, ungated",2,Acquired image,not applicable,hold-out,clean,343,343,1.0,9,0.026239067055393587,0.04534051194080626,undefined,undefined
+KolektorSDD2,"acquired, ungated",2,Acquired image,not applicable,test,defective,110,110,1.0,4,0.03636363636363636,0.08127934002808741,43,0.39090909090909093
+KolektorSDD2,"acquired, ungated",2,Acquired image,not applicable,test,clean,894,894,1.0,17,0.01901565995525727,0.028386879426612846,undefined,undefined
+KolektorSDD2,"learned, ungated",2,Learned,not applicable,hold-out,defective,73,73,1.0,2,0.0273972602739726,0.08374086267128898,25,0.3424657534246575
+KolektorSDD2,"learned, ungated",2,Learned,not applicable,hold-out,clean,343,343,1.0,17,0.04956268221574344,0.07341766197929514,undefined,undefined
+KolektorSDD2,"learned, ungated",2,Learned,not applicable,test,defective,110,110,1.0,4,0.03636363636363636,0.08127934002808741,38,0.34545454545454546
+KolektorSDD2,"learned, ungated",2,Learned,not applicable,test,clean,894,894,1.0,39,0.0436241610738255,0.056596795800150375,undefined,undefined
+KolektorSDD2,"acquired, gated",2,Acquired image,no,hold-out,defective,73,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,"acquired, gated",2,Acquired image,no,hold-out,clean,343,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,"acquired, gated",2,Acquired image,no,test,defective,110,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,"acquired, gated",2,Acquired image,no,test,clean,894,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,"learned, gated",2,Learned,no,hold-out,defective,73,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,"learned, gated",2,Learned,no,hold-out,clean,343,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,"learned, gated",2,Learned,no,test,defective,110,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,"learned, gated",2,Learned,no,test,clean,894,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,"restoration-only pool, gated",2,Restoration-only pool,no,hold-out,defective,73,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,"restoration-only pool, gated",2,Restoration-only pool,no,hold-out,clean,343,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,"restoration-only pool, gated",2,Restoration-only pool,no,test,defective,110,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,"restoration-only pool, gated",2,Restoration-only pool,no,test,clean,894,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,portfolio,2,none,no,hold-out,defective,73,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,portfolio,2,none,no,hold-out,clean,343,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,portfolio,2,none,no,test,defective,110,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,portfolio,2,none,no,test,clean,894,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,tuning-selected,2,Bicubic,no,hold-out,defective,73,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,tuning-selected,2,Bicubic,no,hold-out,clean,343,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,tuning-selected,2,Bicubic,no,test,defective,110,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,tuning-selected,2,Bicubic,no,test,clean,894,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,"acquired, ungated",3,Acquired image,not applicable,hold-out,defective,73,73,1.0,7,0.0958904109589041,0.17257354413753742,27,0.3698630136986301
+KolektorSDD2,"acquired, ungated",3,Acquired image,not applicable,hold-out,clean,343,343,1.0,19,0.05539358600583091,0.08022391336103585,undefined,undefined
+KolektorSDD2,"acquired, ungated",3,Acquired image,not applicable,test,defective,110,110,1.0,5,0.045454545454545456,0.09319383798168077,43,0.39090909090909093
+KolektorSDD2,"acquired, ungated",3,Acquired image,not applicable,test,clean,894,894,1.0,47,0.052572706935123045,0.06655306938573742,undefined,undefined
+KolektorSDD2,"learned, ungated",3,Learned,not applicable,hold-out,defective,73,73,1.0,7,0.0958904109589041,0.17257354413753742,30,0.410958904109589
+KolektorSDD2,"learned, ungated",3,Learned,not applicable,hold-out,clean,343,343,1.0,27,0.07871720116618076,0.10692048209287786,undefined,undefined
+KolektorSDD2,"learned, ungated",3,Learned,not applicable,test,defective,110,110,1.0,13,0.11818181818181818,0.18131639312943548,41,0.37272727272727274
+KolektorSDD2,"learned, ungated",3,Learned,not applicable,test,clean,894,894,1.0,87,0.09731543624161074,0.11518157281658413,undefined,undefined
+KolektorSDD2,"acquired, gated",3,Acquired image,no,hold-out,defective,73,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,"acquired, gated",3,Acquired image,no,hold-out,clean,343,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,"acquired, gated",3,Acquired image,no,test,defective,110,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,"acquired, gated",3,Acquired image,no,test,clean,894,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,"learned, gated",3,Learned,no,hold-out,defective,73,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,"learned, gated",3,Learned,no,hold-out,clean,343,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,"learned, gated",3,Learned,no,test,defective,110,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,"learned, gated",3,Learned,no,test,clean,894,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,"restoration-only pool, gated",3,Restoration-only pool,no,hold-out,defective,73,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,"restoration-only pool, gated",3,Restoration-only pool,no,hold-out,clean,343,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,"restoration-only pool, gated",3,Restoration-only pool,no,test,defective,110,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,"restoration-only pool, gated",3,Restoration-only pool,no,test,clean,894,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,portfolio,3,none,no,hold-out,defective,73,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,portfolio,3,none,no,hold-out,clean,343,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,portfolio,3,none,no,test,defective,110,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,portfolio,3,none,no,test,clean,894,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,tuning-selected,3,Sharpened bicubic,no,hold-out,defective,73,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,tuning-selected,3,Sharpened bicubic,no,hold-out,clean,343,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,tuning-selected,3,Sharpened bicubic,no,test,defective,110,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,tuning-selected,3,Sharpened bicubic,no,test,clean,894,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,"acquired, ungated",4,Acquired image,not applicable,hold-out,defective,73,73,1.0,1,0.0136986301369863,0.0633415999309451,29,0.3972602739726027
+KolektorSDD2,"acquired, ungated",4,Acquired image,not applicable,hold-out,clean,343,343,1.0,13,0.037900874635568516,0.05958374724453875,undefined,undefined
+KolektorSDD2,"acquired, ungated",4,Acquired image,not applicable,test,defective,110,110,1.0,4,0.03636363636363636,0.08127934002808741,43,0.39090909090909093
+KolektorSDD2,"acquired, ungated",4,Acquired image,not applicable,test,clean,894,894,1.0,35,0.039149888143176735,0.0515734427116533,undefined,undefined
+KolektorSDD2,"learned, ungated",4,Learned,not applicable,hold-out,defective,73,73,1.0,6,0.0821917808219178,0.1557854648560501,21,0.2876712328767123
+KolektorSDD2,"learned, ungated",4,Learned,not applicable,hold-out,clean,343,343,1.0,46,0.13411078717201166,0.16820412842497476,undefined,undefined
+KolektorSDD2,"learned, ungated",4,Learned,not applicable,test,defective,110,110,1.0,11,0.1,0.16009232211548435,32,0.2909090909090909
+KolektorSDD2,"learned, ungated",4,Learned,not applicable,test,clean,894,894,1.0,159,0.17785234899328858,0.20022798971631514,undefined,undefined
+KolektorSDD2,"acquired, gated",4,Acquired image,no,hold-out,defective,73,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,"acquired, gated",4,Acquired image,no,hold-out,clean,343,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,"acquired, gated",4,Acquired image,no,test,defective,110,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,"acquired, gated",4,Acquired image,no,test,clean,894,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,"learned, gated",4,Learned,no,hold-out,defective,73,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,"learned, gated",4,Learned,no,hold-out,clean,343,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,"learned, gated",4,Learned,no,test,defective,110,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,"learned, gated",4,Learned,no,test,clean,894,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,"restoration-only pool, gated",4,Restoration-only pool,no,hold-out,defective,73,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,"restoration-only pool, gated",4,Restoration-only pool,no,hold-out,clean,343,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,"restoration-only pool, gated",4,Restoration-only pool,no,test,defective,110,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,"restoration-only pool, gated",4,Restoration-only pool,no,test,clean,894,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,portfolio,4,none,no,hold-out,defective,73,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,portfolio,4,none,no,hold-out,clean,343,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,portfolio,4,none,no,test,defective,110,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,portfolio,4,none,no,test,clean,894,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,tuning-selected,4,Smoothed bicubic,no,hold-out,defective,73,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,tuning-selected,4,Smoothed bicubic,no,hold-out,clean,343,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,tuning-selected,4,Smoothed bicubic,no,test,defective,110,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,tuning-selected,4,Smoothed bicubic,no,test,clean,894,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,"acquired, ungated",5,Acquired image,not applicable,hold-out,defective,73,73,1.0,1,0.0136986301369863,0.0633415999309451,27,0.3698630136986301
+KolektorSDD2,"acquired, ungated",5,Acquired image,not applicable,hold-out,clean,343,343,1.0,15,0.043731778425655975,0.06654193306290958,undefined,undefined
+KolektorSDD2,"acquired, ungated",5,Acquired image,not applicable,test,defective,110,110,1.0,5,0.045454545454545456,0.09319383798168077,38,0.34545454545454546
+KolektorSDD2,"acquired, ungated",5,Acquired image,not applicable,test,clean,894,894,1.0,51,0.05704697986577181,0.0714932464481007,undefined,undefined
+KolektorSDD2,"learned, ungated",5,Learned,not applicable,hold-out,defective,73,73,1.0,5,0.0684931506849315,0.1386295877388401,27,0.3698630136986301
+KolektorSDD2,"learned, ungated",5,Learned,not applicable,hold-out,clean,343,343,1.0,27,0.07871720116618076,0.10692048209287786,undefined,undefined
+KolektorSDD2,"learned, ungated",5,Learned,not applicable,test,defective,110,110,1.0,17,0.15454545454545454,0.2227526180244694,35,0.3181818181818182
+KolektorSDD2,"learned, ungated",5,Learned,not applicable,test,clean,894,894,1.0,87,0.09731543624161074,0.11518157281658413,undefined,undefined
+KolektorSDD2,"acquired, gated",5,Acquired image,no,hold-out,defective,73,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,"acquired, gated",5,Acquired image,no,hold-out,clean,343,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,"acquired, gated",5,Acquired image,no,test,defective,110,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,"acquired, gated",5,Acquired image,no,test,clean,894,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,"learned, gated",5,Learned,no,hold-out,defective,73,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,"learned, gated",5,Learned,no,hold-out,clean,343,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,"learned, gated",5,Learned,no,test,defective,110,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,"learned, gated",5,Learned,no,test,clean,894,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,"restoration-only pool, gated",5,Restoration-only pool,no,hold-out,defective,73,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,"restoration-only pool, gated",5,Restoration-only pool,no,hold-out,clean,343,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,"restoration-only pool, gated",5,Restoration-only pool,no,test,defective,110,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,"restoration-only pool, gated",5,Restoration-only pool,no,test,clean,894,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,portfolio,5,none,no,hold-out,defective,73,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,portfolio,5,none,no,hold-out,clean,343,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,portfolio,5,none,no,test,defective,110,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,portfolio,5,none,no,test,clean,894,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,tuning-selected,5,Sharpened bicubic,no,hold-out,defective,73,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,tuning-selected,5,Sharpened bicubic,no,hold-out,clean,343,0,0.0,0,undefined,undefined,undefined,undefined
+KolektorSDD2,tuning-selected,5,Sharpened bicubic,no,test,defective,110,0,0.0,0,undefined,undefined,0,undefined
+KolektorSDD2,tuning-selected,5,Sharpened bicubic,no,test,clean,894,0,0.0,0,undefined,undefined,undefined,undefined

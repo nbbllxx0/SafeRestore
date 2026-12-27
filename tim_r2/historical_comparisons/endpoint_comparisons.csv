@@ -1,0 +1,16 @@
+comparison,repetition,minimum_level_full_delta,minimum_level_policies,minimum_level_delta_over_8,portfolio_qualified,sgr_portfolio_qualified,fallback_portfolio_qualified,tuning_selected_qualified,tuning_selected_policy,tuning_selected_later_feasible_gates,single_policy_qualified_of_8,marginal_qualified_of_8,sgr_single_policy_of_8,fallback_single_policy_of_8,single_policy_ordering_misses_of_8,portfolio_policies_with_a_later_feasible_gate,raw_activation_defective_e,raw_activation_defective_n,raw_activation_clean_e,raw_activation_clean_n
+"0-px features, strict labels",1,0.33218160072386255,Bicubic,0.37468899165434283,0,0,0,0,Sharpened bicubic,0,0,0,0,0,0,0,58,109,32,495
+"0-px features, strict labels",2,0.36993959685648287,All-action policy,0.4258792047393956,0,0,0,0,Bicubic,0,0,0,0,0,0,0,48,109,13,495
+"0-px features, strict labels",3,0.38776992102297275,Bilinear,0.4372489833638999,0,0,0,0,Sharpened bicubic,0,0,0,0,0,0,0,56,109,29,495
+"0-px features, strict labels",4,0.34633381834144306,Learned,0.3904225882221266,0,0,0,0,Sharpened bicubic,0,0,0,0,0,0,0,50,109,19,495
+"0-px features, strict labels",5,0.366088796822517,Bilinear,0.41879438493649745,0,0,0,0,Sharpened bicubic,0,0,0,0,0,0,0,52,109,24,495
+"8-px features, strict labels",1,0.33517757446370805,Bicubic,0.37468899165434283,0,0,0,0,Sharpened bicubic,0,0,0,0,0,0,0,58,109,32,495
+"8-px features, strict labels",2,0.38836328266321707,Bicubic,0.44613191925630613,0,0,0,0,Bicubic,0,0,0,0,0,0,0,48,109,13,495
+"8-px features, strict labels",3,0.38776992102297275,Bilinear,0.4399101587850507,0,0,0,0,Sharpened bicubic,0,0,0,0,0,0,0,56,109,29,495
+"8-px features, strict labels",4,0.3456521092293119,Learned,0.38613479658400174,0,0,0,0,Sharpened bicubic,0,0,0,0,0,0,0,50,109,19,495
+"8-px features, strict labels",5,0.366088796822517,Bilinear,0.41879438493649745,0,0,0,0,Sharpened bicubic,0,0,0,0,0,0,0,52,109,24,495
+"8-px features, tolerant labels",1,0.12850103634130067,Restoration-only pool / All-action policy,0.18786326460169797,0,0,0,0,Smoothed bicubic,0,0,0,0,0,5,0,1,109,32,495
+"8-px features, tolerant labels",2,0.14409039131834475,Learned,0.2097453440284674,0,0,0,0,Bicubic,0,0,0,0,0,1,0,1,109,13,495
+"8-px features, tolerant labels",3,0.2776224010774938,Sharpened bicubic,0.33393901117621805,0,0,0,0,Sharpened bicubic,0,0,0,0,0,0,0,9,109,29,495
+"8-px features, tolerant labels",4,0.176120710604518,Smoothed bicubic,0.2521368564036059,0,0,0,0,Smoothed bicubic,0,0,0,0,0,0,0,1,109,19,495
+"8-px features, tolerant labels",5,0.16473473302405445,Bilinear,0.22683955065444814,0,0,0,0,Sharpened bicubic,0,0,0,0,0,0,0,1,109,24,495

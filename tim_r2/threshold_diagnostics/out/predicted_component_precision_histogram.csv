@@ -1,0 +1,281 @@
+domain,action,predicted_components,bin_low,bin_high,count
+carinthia_s,raw_nearest,all on positive images,0,0.1,405
+carinthia_s,raw_nearest,all on positive images,0.1,0.2,8
+carinthia_s,raw_nearest,all on positive images,0.2,0.3,13
+carinthia_s,raw_nearest,all on positive images,0.3,0.4,25
+carinthia_s,raw_nearest,all on positive images,0.4,0.5,28
+carinthia_s,raw_nearest,all on positive images,0.5,0.6,69
+carinthia_s,raw_nearest,all on positive images,0.6,0.7,106
+carinthia_s,raw_nearest,all on positive images,0.7,0.8,142
+carinthia_s,raw_nearest,all on positive images,0.8,0.9,306
+carinthia_s,raw_nearest,all on positive images,0.9,1,9385
+carinthia_s,raw_nearest,touching the mask,0,0.1,2
+carinthia_s,raw_nearest,touching the mask,0.1,0.2,8
+carinthia_s,raw_nearest,touching the mask,0.2,0.3,13
+carinthia_s,raw_nearest,touching the mask,0.3,0.4,25
+carinthia_s,raw_nearest,touching the mask,0.4,0.5,28
+carinthia_s,raw_nearest,touching the mask,0.5,0.6,69
+carinthia_s,raw_nearest,touching the mask,0.6,0.7,106
+carinthia_s,raw_nearest,touching the mask,0.7,0.8,142
+carinthia_s,raw_nearest,touching the mask,0.8,0.9,306
+carinthia_s,raw_nearest,touching the mask,0.9,1,9385
+carinthia_s,bilinear,all on positive images,0,0.1,213
+carinthia_s,bilinear,all on positive images,0.1,0.2,12
+carinthia_s,bilinear,all on positive images,0.2,0.3,16
+carinthia_s,bilinear,all on positive images,0.3,0.4,11
+carinthia_s,bilinear,all on positive images,0.4,0.5,26
+carinthia_s,bilinear,all on positive images,0.5,0.6,65
+carinthia_s,bilinear,all on positive images,0.6,0.7,85
+carinthia_s,bilinear,all on positive images,0.7,0.8,153
+carinthia_s,bilinear,all on positive images,0.8,0.9,322
+carinthia_s,bilinear,all on positive images,0.9,1,8483
+carinthia_s,bilinear,touching the mask,0,0.1,3
+carinthia_s,bilinear,touching the mask,0.1,0.2,12
+carinthia_s,bilinear,touching the mask,0.2,0.3,16
+carinthia_s,bilinear,touching the mask,0.3,0.4,11
+carinthia_s,bilinear,touching the mask,0.4,0.5,26
+carinthia_s,bilinear,touching the mask,0.5,0.6,65
+carinthia_s,bilinear,touching the mask,0.6,0.7,85
+carinthia_s,bilinear,touching the mask,0.7,0.8,153
+carinthia_s,bilinear,touching the mask,0.8,0.9,322
+carinthia_s,bilinear,touching the mask,0.9,1,8483
+carinthia_s,bicubic,all on positive images,0,0.1,464
+carinthia_s,bicubic,all on positive images,0.1,0.2,11
+carinthia_s,bicubic,all on positive images,0.2,0.3,12
+carinthia_s,bicubic,all on positive images,0.3,0.4,27
+carinthia_s,bicubic,all on positive images,0.4,0.5,28
+carinthia_s,bicubic,all on positive images,0.5,0.6,79
+carinthia_s,bicubic,all on positive images,0.6,0.7,100
+carinthia_s,bicubic,all on positive images,0.7,0.8,155
+carinthia_s,bicubic,all on positive images,0.8,0.9,336
+carinthia_s,bicubic,all on positive images,0.9,1,9851
+carinthia_s,bicubic,touching the mask,0,0.1,4
+carinthia_s,bicubic,touching the mask,0.1,0.2,11
+carinthia_s,bicubic,touching the mask,0.2,0.3,12
+carinthia_s,bicubic,touching the mask,0.3,0.4,27
+carinthia_s,bicubic,touching the mask,0.4,0.5,28
+carinthia_s,bicubic,touching the mask,0.5,0.6,79
+carinthia_s,bicubic,touching the mask,0.6,0.7,100
+carinthia_s,bicubic,touching the mask,0.7,0.8,155
+carinthia_s,bicubic,touching the mask,0.8,0.9,336
+carinthia_s,bicubic,touching the mask,0.9,1,9851
+carinthia_s,smooth_bicubic,all on positive images,0,0.1,281
+carinthia_s,smooth_bicubic,all on positive images,0.1,0.2,12
+carinthia_s,smooth_bicubic,all on positive images,0.2,0.3,12
+carinthia_s,smooth_bicubic,all on positive images,0.3,0.4,12
+carinthia_s,smooth_bicubic,all on positive images,0.4,0.5,27
+carinthia_s,smooth_bicubic,all on positive images,0.5,0.6,76
+carinthia_s,smooth_bicubic,all on positive images,0.6,0.7,86
+carinthia_s,smooth_bicubic,all on positive images,0.7,0.8,151
+carinthia_s,smooth_bicubic,all on positive images,0.8,0.9,352
+carinthia_s,smooth_bicubic,all on positive images,0.9,1,8938
+carinthia_s,smooth_bicubic,touching the mask,0,0.1,2
+carinthia_s,smooth_bicubic,touching the mask,0.1,0.2,12
+carinthia_s,smooth_bicubic,touching the mask,0.2,0.3,12
+carinthia_s,smooth_bicubic,touching the mask,0.3,0.4,12
+carinthia_s,smooth_bicubic,touching the mask,0.4,0.5,27
+carinthia_s,smooth_bicubic,touching the mask,0.5,0.6,76
+carinthia_s,smooth_bicubic,touching the mask,0.6,0.7,86
+carinthia_s,smooth_bicubic,touching the mask,0.7,0.8,151
+carinthia_s,smooth_bicubic,touching the mask,0.8,0.9,352
+carinthia_s,smooth_bicubic,touching the mask,0.9,1,8938
+carinthia_s,unsharp_bicubic,all on positive images,0,0.1,826
+carinthia_s,unsharp_bicubic,all on positive images,0.1,0.2,14
+carinthia_s,unsharp_bicubic,all on positive images,0.2,0.3,20
+carinthia_s,unsharp_bicubic,all on positive images,0.3,0.4,29
+carinthia_s,unsharp_bicubic,all on positive images,0.4,0.5,35
+carinthia_s,unsharp_bicubic,all on positive images,0.5,0.6,79
+carinthia_s,unsharp_bicubic,all on positive images,0.6,0.7,118
+carinthia_s,unsharp_bicubic,all on positive images,0.7,0.8,166
+carinthia_s,unsharp_bicubic,all on positive images,0.8,0.9,356
+carinthia_s,unsharp_bicubic,all on positive images,0.9,1,10994
+carinthia_s,unsharp_bicubic,touching the mask,0,0.1,3
+carinthia_s,unsharp_bicubic,touching the mask,0.1,0.2,14
+carinthia_s,unsharp_bicubic,touching the mask,0.2,0.3,20
+carinthia_s,unsharp_bicubic,touching the mask,0.3,0.4,29
+carinthia_s,unsharp_bicubic,touching the mask,0.4,0.5,35
+carinthia_s,unsharp_bicubic,touching the mask,0.5,0.6,79
+carinthia_s,unsharp_bicubic,touching the mask,0.6,0.7,118
+carinthia_s,unsharp_bicubic,touching the mask,0.7,0.8,166
+carinthia_s,unsharp_bicubic,touching the mask,0.8,0.9,356
+carinthia_s,unsharp_bicubic,touching the mask,0.9,1,10994
+carinthia_s,learned,all on positive images,0,0.1,138
+carinthia_s,learned,all on positive images,0.1,0.2,5
+carinthia_s,learned,all on positive images,0.2,0.3,3
+carinthia_s,learned,all on positive images,0.3,0.4,19
+carinthia_s,learned,all on positive images,0.4,0.5,59
+carinthia_s,learned,all on positive images,0.5,0.6,210
+carinthia_s,learned,all on positive images,0.6,0.7,396
+carinthia_s,learned,all on positive images,0.7,0.8,783
+carinthia_s,learned,all on positive images,0.8,0.9,1377
+carinthia_s,learned,all on positive images,0.9,1,1780
+carinthia_s,learned,touching the mask,0,0.1,0
+carinthia_s,learned,touching the mask,0.1,0.2,5
+carinthia_s,learned,touching the mask,0.2,0.3,3
+carinthia_s,learned,touching the mask,0.3,0.4,19
+carinthia_s,learned,touching the mask,0.4,0.5,59
+carinthia_s,learned,touching the mask,0.5,0.6,210
+carinthia_s,learned,touching the mask,0.6,0.7,396
+carinthia_s,learned,touching the mask,0.7,0.8,783
+carinthia_s,learned,touching the mask,0.8,0.9,1377
+carinthia_s,learned,touching the mask,0.9,1,1780
+carinthia_s,all six,all on positive images,0,0.1,2327
+carinthia_s,all six,all on positive images,0.1,0.2,62
+carinthia_s,all six,all on positive images,0.2,0.3,76
+carinthia_s,all six,all on positive images,0.3,0.4,123
+carinthia_s,all six,all on positive images,0.4,0.5,203
+carinthia_s,all six,all on positive images,0.5,0.6,578
+carinthia_s,all six,all on positive images,0.6,0.7,891
+carinthia_s,all six,all on positive images,0.7,0.8,1550
+carinthia_s,all six,all on positive images,0.8,0.9,3049
+carinthia_s,all six,all on positive images,0.9,1,49431
+carinthia_s,all six,touching the mask,0,0.1,14
+carinthia_s,all six,touching the mask,0.1,0.2,62
+carinthia_s,all six,touching the mask,0.2,0.3,76
+carinthia_s,all six,touching the mask,0.3,0.4,123
+carinthia_s,all six,touching the mask,0.4,0.5,203
+carinthia_s,all six,touching the mask,0.5,0.6,578
+carinthia_s,all six,touching the mask,0.6,0.7,891
+carinthia_s,all six,touching the mask,0.7,0.8,1550
+carinthia_s,all six,touching the mask,0.8,0.9,3049
+carinthia_s,all six,touching the mask,0.9,1,49431
+kolektor_sdd2,raw_nearest,all on positive images,0,0.1,1428
+kolektor_sdd2,raw_nearest,all on positive images,0.1,0.2,9
+kolektor_sdd2,raw_nearest,all on positive images,0.2,0.3,27
+kolektor_sdd2,raw_nearest,all on positive images,0.3,0.4,32
+kolektor_sdd2,raw_nearest,all on positive images,0.4,0.5,58
+kolektor_sdd2,raw_nearest,all on positive images,0.5,0.6,106
+kolektor_sdd2,raw_nearest,all on positive images,0.6,0.7,124
+kolektor_sdd2,raw_nearest,all on positive images,0.7,0.8,165
+kolektor_sdd2,raw_nearest,all on positive images,0.8,0.9,197
+kolektor_sdd2,raw_nearest,all on positive images,0.9,1,1730
+kolektor_sdd2,raw_nearest,touching the mask,0,0.1,10
+kolektor_sdd2,raw_nearest,touching the mask,0.1,0.2,9
+kolektor_sdd2,raw_nearest,touching the mask,0.2,0.3,27
+kolektor_sdd2,raw_nearest,touching the mask,0.3,0.4,32
+kolektor_sdd2,raw_nearest,touching the mask,0.4,0.5,58
+kolektor_sdd2,raw_nearest,touching the mask,0.5,0.6,106
+kolektor_sdd2,raw_nearest,touching the mask,0.6,0.7,124
+kolektor_sdd2,raw_nearest,touching the mask,0.7,0.8,165
+kolektor_sdd2,raw_nearest,touching the mask,0.8,0.9,197
+kolektor_sdd2,raw_nearest,touching the mask,0.9,1,1730
+kolektor_sdd2,bilinear,all on positive images,0,0.1,1570
+kolektor_sdd2,bilinear,all on positive images,0.1,0.2,11
+kolektor_sdd2,bilinear,all on positive images,0.2,0.3,32
+kolektor_sdd2,bilinear,all on positive images,0.3,0.4,37
+kolektor_sdd2,bilinear,all on positive images,0.4,0.5,57
+kolektor_sdd2,bilinear,all on positive images,0.5,0.6,114
+kolektor_sdd2,bilinear,all on positive images,0.6,0.7,128
+kolektor_sdd2,bilinear,all on positive images,0.7,0.8,155
+kolektor_sdd2,bilinear,all on positive images,0.8,0.9,209
+kolektor_sdd2,bilinear,all on positive images,0.9,1,1606
+kolektor_sdd2,bilinear,touching the mask,0,0.1,7
+kolektor_sdd2,bilinear,touching the mask,0.1,0.2,11
+kolektor_sdd2,bilinear,touching the mask,0.2,0.3,32
+kolektor_sdd2,bilinear,touching the mask,0.3,0.4,37
+kolektor_sdd2,bilinear,touching the mask,0.4,0.5,57
+kolektor_sdd2,bilinear,touching the mask,0.5,0.6,114
+kolektor_sdd2,bilinear,touching the mask,0.6,0.7,128
+kolektor_sdd2,bilinear,touching the mask,0.7,0.8,155
+kolektor_sdd2,bilinear,touching the mask,0.8,0.9,209
+kolektor_sdd2,bilinear,touching the mask,0.9,1,1606
+kolektor_sdd2,bicubic,all on positive images,0,0.1,1488
+kolektor_sdd2,bicubic,all on positive images,0.1,0.2,11
+kolektor_sdd2,bicubic,all on positive images,0.2,0.3,29
+kolektor_sdd2,bicubic,all on positive images,0.3,0.4,42
+kolektor_sdd2,bicubic,all on positive images,0.4,0.5,54
+kolektor_sdd2,bicubic,all on positive images,0.5,0.6,111
+kolektor_sdd2,bicubic,all on positive images,0.6,0.7,123
+kolektor_sdd2,bicubic,all on positive images,0.7,0.8,158
+kolektor_sdd2,bicubic,all on positive images,0.8,0.9,203
+kolektor_sdd2,bicubic,all on positive images,0.9,1,1593
+kolektor_sdd2,bicubic,touching the mask,0,0.1,5
+kolektor_sdd2,bicubic,touching the mask,0.1,0.2,11
+kolektor_sdd2,bicubic,touching the mask,0.2,0.3,29
+kolektor_sdd2,bicubic,touching the mask,0.3,0.4,42
+kolektor_sdd2,bicubic,touching the mask,0.4,0.5,54
+kolektor_sdd2,bicubic,touching the mask,0.5,0.6,111
+kolektor_sdd2,bicubic,touching the mask,0.6,0.7,123
+kolektor_sdd2,bicubic,touching the mask,0.7,0.8,158
+kolektor_sdd2,bicubic,touching the mask,0.8,0.9,203
+kolektor_sdd2,bicubic,touching the mask,0.9,1,1593
+kolektor_sdd2,smooth_bicubic,all on positive images,0,0.1,1525
+kolektor_sdd2,smooth_bicubic,all on positive images,0.1,0.2,13
+kolektor_sdd2,smooth_bicubic,all on positive images,0.2,0.3,32
+kolektor_sdd2,smooth_bicubic,all on positive images,0.3,0.4,35
+kolektor_sdd2,smooth_bicubic,all on positive images,0.4,0.5,57
+kolektor_sdd2,smooth_bicubic,all on positive images,0.5,0.6,109
+kolektor_sdd2,smooth_bicubic,all on positive images,0.6,0.7,128
+kolektor_sdd2,smooth_bicubic,all on positive images,0.7,0.8,162
+kolektor_sdd2,smooth_bicubic,all on positive images,0.8,0.9,201
+kolektor_sdd2,smooth_bicubic,all on positive images,0.9,1,1632
+kolektor_sdd2,smooth_bicubic,touching the mask,0,0.1,8
+kolektor_sdd2,smooth_bicubic,touching the mask,0.1,0.2,13
+kolektor_sdd2,smooth_bicubic,touching the mask,0.2,0.3,32
+kolektor_sdd2,smooth_bicubic,touching the mask,0.3,0.4,35
+kolektor_sdd2,smooth_bicubic,touching the mask,0.4,0.5,57
+kolektor_sdd2,smooth_bicubic,touching the mask,0.5,0.6,109
+kolektor_sdd2,smooth_bicubic,touching the mask,0.6,0.7,128
+kolektor_sdd2,smooth_bicubic,touching the mask,0.7,0.8,162
+kolektor_sdd2,smooth_bicubic,touching the mask,0.8,0.9,201
+kolektor_sdd2,smooth_bicubic,touching the mask,0.9,1,1632
+kolektor_sdd2,unsharp_bicubic,all on positive images,0,0.1,1518
+kolektor_sdd2,unsharp_bicubic,all on positive images,0.1,0.2,14
+kolektor_sdd2,unsharp_bicubic,all on positive images,0.2,0.3,26
+kolektor_sdd2,unsharp_bicubic,all on positive images,0.3,0.4,34
+kolektor_sdd2,unsharp_bicubic,all on positive images,0.4,0.5,56
+kolektor_sdd2,unsharp_bicubic,all on positive images,0.5,0.6,117
+kolektor_sdd2,unsharp_bicubic,all on positive images,0.6,0.7,122
+kolektor_sdd2,unsharp_bicubic,all on positive images,0.7,0.8,145
+kolektor_sdd2,unsharp_bicubic,all on positive images,0.8,0.9,205
+kolektor_sdd2,unsharp_bicubic,all on positive images,0.9,1,1484
+kolektor_sdd2,unsharp_bicubic,touching the mask,0,0.1,4
+kolektor_sdd2,unsharp_bicubic,touching the mask,0.1,0.2,14
+kolektor_sdd2,unsharp_bicubic,touching the mask,0.2,0.3,26
+kolektor_sdd2,unsharp_bicubic,touching the mask,0.3,0.4,34
+kolektor_sdd2,unsharp_bicubic,touching the mask,0.4,0.5,56
+kolektor_sdd2,unsharp_bicubic,touching the mask,0.5,0.6,117
+kolektor_sdd2,unsharp_bicubic,touching the mask,0.6,0.7,122
+kolektor_sdd2,unsharp_bicubic,touching the mask,0.7,0.8,145
+kolektor_sdd2,unsharp_bicubic,touching the mask,0.8,0.9,205
+kolektor_sdd2,unsharp_bicubic,touching the mask,0.9,1,1484
+kolektor_sdd2,learned,all on positive images,0,0.1,1855
+kolektor_sdd2,learned,all on positive images,0.1,0.2,16
+kolektor_sdd2,learned,all on positive images,0.2,0.3,30
+kolektor_sdd2,learned,all on positive images,0.3,0.4,31
+kolektor_sdd2,learned,all on positive images,0.4,0.5,57
+kolektor_sdd2,learned,all on positive images,0.5,0.6,123
+kolektor_sdd2,learned,all on positive images,0.6,0.7,125
+kolektor_sdd2,learned,all on positive images,0.7,0.8,145
+kolektor_sdd2,learned,all on positive images,0.8,0.9,216
+kolektor_sdd2,learned,all on positive images,0.9,1,1688
+kolektor_sdd2,learned,touching the mask,0,0.1,10
+kolektor_sdd2,learned,touching the mask,0.1,0.2,16
+kolektor_sdd2,learned,touching the mask,0.2,0.3,30
+kolektor_sdd2,learned,touching the mask,0.3,0.4,31
+kolektor_sdd2,learned,touching the mask,0.4,0.5,57
+kolektor_sdd2,learned,touching the mask,0.5,0.6,123
+kolektor_sdd2,learned,touching the mask,0.6,0.7,125
+kolektor_sdd2,learned,touching the mask,0.7,0.8,145
+kolektor_sdd2,learned,touching the mask,0.8,0.9,216
+kolektor_sdd2,learned,touching the mask,0.9,1,1688
+kolektor_sdd2,all six,all on positive images,0,0.1,9384
+kolektor_sdd2,all six,all on positive images,0.1,0.2,74
+kolektor_sdd2,all six,all on positive images,0.2,0.3,176
+kolektor_sdd2,all six,all on positive images,0.3,0.4,211
+kolektor_sdd2,all six,all on positive images,0.4,0.5,339
+kolektor_sdd2,all six,all on positive images,0.5,0.6,680
+kolektor_sdd2,all six,all on positive images,0.6,0.7,750
+kolektor_sdd2,all six,all on positive images,0.7,0.8,930
+kolektor_sdd2,all six,all on positive images,0.8,0.9,1231
+kolektor_sdd2,all six,all on positive images,0.9,1,9733
+kolektor_sdd2,all six,touching the mask,0,0.1,44
+kolektor_sdd2,all six,touching the mask,0.1,0.2,74
+kolektor_sdd2,all six,touching the mask,0.2,0.3,176
+kolektor_sdd2,all six,touching the mask,0.3,0.4,211
+kolektor_sdd2,all six,touching the mask,0.4,0.5,339
+kolektor_sdd2,all six,touching the mask,0.5,0.6,680
+kolektor_sdd2,all six,touching the mask,0.6,0.7,750
+kolektor_sdd2,all six,touching the mask,0.7,0.8,930
+kolektor_sdd2,all six,touching the mask,0.8,0.9,1231
+kolektor_sdd2,all six,touching the mask,0.9,1,9733

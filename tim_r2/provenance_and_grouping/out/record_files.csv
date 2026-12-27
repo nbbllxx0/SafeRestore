@@ -1,0 +1,75 @@
+file,kind,images,reported_role,reserved_images,images_of_the_reported_training_role
+experiments/v4_carinthia_primary_trainseed201/calibration_records.csv,"published models, degraded inputs",461,calibration,0,0
+experiments/v4_carinthia_primary_trainseed201/detector_val_records.csv,"published models, degraded inputs",431,detector_val,0,0
+experiments/v4_carinthia_primary_trainseed201/shift_test_records.csv,"published models, degraded inputs",67,shift_test,0,0
+experiments/v4_carinthia_primary_trainseed201/test_records.csv,"published models, degraded inputs",446,test,0,0
+experiments/v4_carinthia_primary_trainseed203/calibration_records.csv,"published models, degraded inputs",461,calibration,0,0
+experiments/v4_carinthia_primary_trainseed203/detector_val_records.csv,"published models, degraded inputs",431,detector_val,0,0
+experiments/v4_carinthia_primary_trainseed203/shift_test_records.csv,"published models, degraded inputs",67,shift_test,0,0
+experiments/v4_carinthia_primary_trainseed203/test_records.csv,"published models, degraded inputs",446,test,0,0
+experiments/v4_carinthia_primary_trainseed207/calibration_records.csv,"published models, degraded inputs",461,calibration,0,0
+experiments/v4_carinthia_primary_trainseed207/detector_val_records.csv,"published models, degraded inputs",431,detector_val,0,0
+experiments/v4_carinthia_primary_trainseed207/shift_test_records.csv,"published models, degraded inputs",67,shift_test,0,0
+experiments/v4_carinthia_primary_trainseed207/test_records.csv,"published models, degraded inputs",446,test,0,0
+experiments/v4_carinthia_primary_trainseed211/calibration_records.csv,"published models, degraded inputs",461,calibration,0,0
+experiments/v4_carinthia_primary_trainseed211/detector_val_records.csv,"published models, degraded inputs",431,detector_val,0,0
+experiments/v4_carinthia_primary_trainseed211/shift_test_records.csv,"published models, degraded inputs",67,shift_test,0,0
+experiments/v4_carinthia_primary_trainseed211/test_records.csv,"published models, degraded inputs",446,test,0,0
+experiments/v4_carinthia_primary_trainseed223/calibration_records.csv,"published models, degraded inputs",461,calibration,0,0
+experiments/v4_carinthia_primary_trainseed223/detector_val_records.csv,"published models, degraded inputs",431,detector_val,0,0
+experiments/v4_carinthia_primary_trainseed223/shift_test_records.csv,"published models, degraded inputs",67,shift_test,0,0
+experiments/v4_carinthia_primary_trainseed223/test_records.csv,"published models, degraded inputs",446,test,0,0
+tim_rr/wp5/native_carinthia_s_seed201/calibration_records.csv,"published models, inputs without added degradation",461,calibration,0,0
+tim_rr/wp5/native_carinthia_s_seed201/detector_val_records.csv,"published models, inputs without added degradation",431,detector_val,0,0
+tim_rr/wp5/native_carinthia_s_seed201/test_records.csv,"published models, inputs without added degradation",446,test,0,0
+tim_rr/wp5/native_carinthia_s_seed203/calibration_records.csv,"published models, inputs without added degradation",461,calibration,0,0
+tim_rr/wp5/native_carinthia_s_seed203/detector_val_records.csv,"published models, inputs without added degradation",431,detector_val,0,0
+tim_rr/wp5/native_carinthia_s_seed203/test_records.csv,"published models, inputs without added degradation",446,test,0,0
+tim_rr/wp5/native_carinthia_s_seed207/calibration_records.csv,"published models, inputs without added degradation",461,calibration,0,0
+tim_rr/wp5/native_carinthia_s_seed207/detector_val_records.csv,"published models, inputs without added degradation",431,detector_val,0,0
+tim_rr/wp5/native_carinthia_s_seed207/test_records.csv,"published models, inputs without added degradation",446,test,0,0
+tim_rr/wp5/native_carinthia_s_seed211/calibration_records.csv,"published models, inputs without added degradation",461,calibration,0,0
+tim_rr/wp5/native_carinthia_s_seed211/detector_val_records.csv,"published models, inputs without added degradation",431,detector_val,0,0
+tim_rr/wp5/native_carinthia_s_seed211/test_records.csv,"published models, inputs without added degradation",446,test,0,0
+tim_rr/wp5/native_carinthia_s_seed223/calibration_records.csv,"published models, inputs without added degradation",461,calibration,0,0
+tim_rr/wp5/native_carinthia_s_seed223/detector_val_records.csv,"published models, inputs without added degradation",431,detector_val,0,0
+tim_rr/wp5/native_carinthia_s_seed223/test_records.csv,"published models, inputs without added degradation",446,test,0,0
+tim_rr/wp5/family_shift/carinthia_seed201_defocus_test_records.csv,"published models, other degradations",446,test,0,0
+tim_rr/wp5/family_shift/carinthia_seed201_jpeg30_test_records.csv,"published models, other degradations",446,test,0,0
+tim_rr/wp5/family_shift/carinthia_seed201_jpeg50_test_records.csv,"published models, other degradations",446,test,0,0
+tim_rr/wp5/family_shift/carinthia_seed201_jpeg70_test_records.csv,"published models, other degradations",446,test,0,0
+tim_rr/wp5/family_shift/carinthia_seed201_motion_test_records.csv,"published models, other degradations",446,test,0,0
+tim_rr/wp5/family_shift/carinthia_seed201_nominal_test_records.csv,"published models, other degradations",446,test,0,0
+tim_rr/wp5/family_shift/carinthia_seed201_poisson_gaussian_test_records.csv,"published models, other degradations",446,test,0,0
+tim_rr/wp5/family_shift/carinthia_seed203_defocus_test_records.csv,"published models, other degradations",446,test,0,0
+tim_rr/wp5/family_shift/carinthia_seed203_jpeg30_test_records.csv,"published models, other degradations",446,test,0,0
+tim_rr/wp5/family_shift/carinthia_seed203_jpeg50_test_records.csv,"published models, other degradations",446,test,0,0
+tim_rr/wp5/family_shift/carinthia_seed203_jpeg70_test_records.csv,"published models, other degradations",446,test,0,0
+tim_rr/wp5/family_shift/carinthia_seed203_motion_test_records.csv,"published models, other degradations",446,test,0,0
+tim_rr/wp5/family_shift/carinthia_seed203_nominal_test_records.csv,"published models, other degradations",446,test,0,0
+tim_rr/wp5/family_shift/carinthia_seed203_poisson_gaussian_test_records.csv,"published models, other degradations",446,test,0,0
+tim_rr/wp5/family_shift/carinthia_seed207_defocus_test_records.csv,"published models, other degradations",446,test,0,0
+tim_rr/wp5/family_shift/carinthia_seed207_jpeg30_test_records.csv,"published models, other degradations",446,test,0,0
+tim_rr/wp5/family_shift/carinthia_seed207_jpeg50_test_records.csv,"published models, other degradations",446,test,0,0
+tim_rr/wp5/family_shift/carinthia_seed207_jpeg70_test_records.csv,"published models, other degradations",446,test,0,0
+tim_rr/wp5/family_shift/carinthia_seed207_motion_test_records.csv,"published models, other degradations",446,test,0,0
+tim_rr/wp5/family_shift/carinthia_seed207_nominal_test_records.csv,"published models, other degradations",446,test,0,0
+tim_rr/wp5/family_shift/carinthia_seed207_poisson_gaussian_test_records.csv,"published models, other degradations",446,test,0,0
+tim_rr/wp5/family_shift/carinthia_seed211_defocus_test_records.csv,"published models, other degradations",446,test,0,0
+tim_rr/wp5/family_shift/carinthia_seed211_jpeg30_test_records.csv,"published models, other degradations",446,test,0,0
+tim_rr/wp5/family_shift/carinthia_seed211_jpeg50_test_records.csv,"published models, other degradations",446,test,0,0
+tim_rr/wp5/family_shift/carinthia_seed211_jpeg70_test_records.csv,"published models, other degradations",446,test,0,0
+tim_rr/wp5/family_shift/carinthia_seed211_motion_test_records.csv,"published models, other degradations",446,test,0,0
+tim_rr/wp5/family_shift/carinthia_seed211_nominal_test_records.csv,"published models, other degradations",446,test,0,0
+tim_rr/wp5/family_shift/carinthia_seed211_poisson_gaussian_test_records.csv,"published models, other degradations",446,test,0,0
+tim_rr/wp5/family_shift/carinthia_seed223_defocus_test_records.csv,"published models, other degradations",446,test,0,0
+tim_rr/wp5/family_shift/carinthia_seed223_jpeg30_test_records.csv,"published models, other degradations",446,test,0,0
+tim_rr/wp5/family_shift/carinthia_seed223_jpeg50_test_records.csv,"published models, other degradations",446,test,0,0
+tim_rr/wp5/family_shift/carinthia_seed223_jpeg70_test_records.csv,"published models, other degradations",446,test,0,0
+tim_rr/wp5/family_shift/carinthia_seed223_motion_test_records.csv,"published models, other degradations",446,test,0,0
+tim_rr/wp5/family_shift/carinthia_seed223_nominal_test_records.csv,"published models, other degradations",446,test,0,0
+tim_rr/wp5/family_shift/carinthia_seed223_poisson_gaussian_test_records.csv,"published models, other degradations",446,test,0,0
+experiments/v4_clean_proxy_sensitivity_seed211/proxy_clean_decisions.csv,inpainted clean copies,80,part of test,0,0
+paper/figure_sources/fig_severity_behavior_source.csv,figure source,446,test,0,0
+paper/figure_sources/fig_domain_shift_source.csv,figure source,2,part of test + shift_test,0,0
+paper/figure_sources/fig_qualitative_cases_source.csv,figure source,3,part of test,0,0

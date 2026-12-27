@@ -1,0 +1,9 @@
+{
+ "frozen_utc": "2026-12-26T18:58:13.522615+00:00",
+ "sha256": {
+  "SPECIFICATION.md": "d13e3fa78f7c5be5ea30f0faefaed872072fa19eb1d147d0c59ac85d0af138df",
+  "components.py": "817edb0c5614a66649ec93b0e89fcdd869dc041bb5259294b20194cead83f13a",
+  "bounds.py": "3bf4137feb417ee05b5dfd14d8bd3a62d1fa495e980350fecfd7468749f071e2",
+  "test_components.py": "6908ddcec50220a9cb45f6f3dbc45f98eef9fd916f398e84c0ee18908fc39294"
+ }
+}

@@ -1,0 +1,21 @@
+threshold,repetition,variant,other_representatives_portfolio_share,other_representatives_published_pair_share
+0.98,1,representatives,1.0,1.0
+0.98,1,"without either, representatives",1.0,1.0
+0.95,1,representatives,0.011,0.0
+0.95,1,"without either, representatives",0.0,0.0
+0.98,2,representatives,1.0,1.0
+0.98,2,"without either, representatives",1.0,1.0
+0.95,2,representatives,0.0,0.0
+0.95,2,"without either, representatives",0.0,0.0
+0.98,3,representatives,1.0,1.0
+0.98,3,"without either, representatives",1.0,1.0
+0.95,3,representatives,1.0,0.9345
+0.95,3,"without either, representatives",0.0,0.0
+0.98,4,representatives,1.0,1.0
+0.98,4,"without either, representatives",1.0,1.0
+0.95,4,representatives,0.0,0.0
+0.95,4,"without either, representatives",0.0,0.0
+0.98,5,representatives,1.0,1.0
+0.98,5,"without either, representatives",1.0,1.0
+0.95,5,representatives,1.0,0.0
+0.95,5,"without either, representatives",1.0,0.0

@@ -1,0 +1,18 @@
+{
+ "carinthia_s": {
+  "evaluations": 40530,
+  "with_competing_pairs": 2,
+  "frozen_total_iou_not_the_exact_maximum": 0,
+  "frozen_tie_rule_not_the_exact_maximum": 0,
+  "calls_or_components_different_from_main_run": 0,
+  "pairs_at_limits_different_from_main_run": 0
+ },
+ "kolektor_sdd2": {
+  "evaluations": 8040,
+  "with_competing_pairs": 2,
+  "frozen_total_iou_not_the_exact_maximum": 0,
+  "frozen_tie_rule_not_the_exact_maximum": 0,
+  "calls_or_components_different_from_main_run": 0,
+  "pairs_at_limits_different_from_main_run": 0
+ }
+}

@@ -1,0 +1,88 @@
+quarantine_rule,counted_at,status,class,images,components
+0.98 (study),0.95,development,all,3271,1876
+0.98 (study),0.95,development,1,55,49
+0.98 (study),0.95,development,2,8,7
+0.98 (study),0.95,development,3,2762,1534
+0.98 (study),0.95,development,4,289,280
+0.98 (study),0.95,development,5,4,4
+0.98 (study),0.95,development,6,153,4
+0.98 (study),0.95,eligible,all,1228,618
+0.98 (study),0.95,eligible,3,1224,616
+0.98 (study),0.95,eligible,6,4,2
+0.98 (study),0.95,quarantined,all,92,4
+0.98 (study),0.95,quarantined,3,22,2
+0.98 (study),0.95,quarantined,6,70,2
+0.98 (study),0.95,eligible_qualification,all,837,433
+0.98 (study),0.95,eligible_qualification,3,833,431
+0.98 (study),0.95,eligible_qualification,6,4,2
+0.98 (study),0.95,"eligible_qualification, representatives",all,836,433
+0.98 (study),0.95,"eligible_qualification, representatives",3,832,431
+0.98 (study),0.95,"eligible_qualification, representatives",6,4,2
+0.98 (study),0.95,eligible_test,all,391,195
+0.98 (study),0.95,eligible_test,3,391,195
+0.98 (study),0.95,eligible_test,6,0,0
+0.98 (study),0.95,"eligible_test, representatives",all,390,195
+0.98 (study),0.95,"eligible_test, representatives",3,390,195
+0.98 (study),0.95,"eligible_test, representatives",6,0,0
+0.98 (study),0.98,development,all,3271,3116
+0.98 (study),0.98,development,1,55,55
+0.98 (study),0.98,development,2,8,8
+0.98 (study),0.98,development,3,2762,2738
+0.98 (study),0.98,development,4,289,288
+0.98 (study),0.98,development,5,4,4
+0.98 (study),0.98,development,6,153,23
+0.98 (study),0.98,eligible,all,1228,1226
+0.98 (study),0.98,eligible,3,1224,1222
+0.98 (study),0.98,eligible,6,4,4
+0.98 (study),0.98,quarantined,all,92,13
+0.98 (study),0.98,quarantined,3,22,10
+0.98 (study),0.98,quarantined,6,70,3
+0.98 (study),0.98,eligible_qualification,all,837,836
+0.98 (study),0.98,eligible_qualification,3,833,832
+0.98 (study),0.98,eligible_qualification,6,4,4
+0.98 (study),0.98,"eligible_qualification, representatives",all,836,836
+0.98 (study),0.98,"eligible_qualification, representatives",3,832,832
+0.98 (study),0.98,"eligible_qualification, representatives",6,4,4
+0.98 (study),0.98,eligible_test,all,391,390
+0.98 (study),0.98,eligible_test,3,391,390
+0.98 (study),0.98,eligible_test,6,0,0
+0.98 (study),0.98,"eligible_test, representatives",all,390,390
+0.98 (study),0.98,"eligible_test, representatives",3,390,390
+0.98 (study),0.98,"eligible_test, representatives",6,0,0
+0.98 (study),0.99,development,all,3271,3170
+0.98 (study),0.99,development,1,55,55
+0.98 (study),0.99,development,2,8,8
+0.98 (study),0.99,development,3,2762,2762
+0.98 (study),0.99,development,4,289,289
+0.98 (study),0.99,development,5,4,4
+0.98 (study),0.99,development,6,153,52
+0.98 (study),0.99,eligible,all,1228,1228
+0.98 (study),0.99,eligible,3,1224,1224
+0.98 (study),0.99,eligible,6,4,4
+0.98 (study),0.99,quarantined,all,92,43
+0.98 (study),0.99,quarantined,3,22,22
+0.98 (study),0.99,quarantined,6,70,21
+0.98 (study),0.99,eligible_qualification,all,837,837
+0.98 (study),0.99,eligible_qualification,3,833,833
+0.98 (study),0.99,eligible_qualification,6,4,4
+0.98 (study),0.99,"eligible_qualification, representatives",all,836,836
+0.98 (study),0.99,"eligible_qualification, representatives",3,832,832
+0.98 (study),0.99,"eligible_qualification, representatives",6,4,4
+0.98 (study),0.99,eligible_test,all,391,391
+0.98 (study),0.99,eligible_test,3,391,391
+0.98 (study),0.99,eligible_test,6,0,0
+0.98 (study),0.99,"eligible_test, representatives",all,390,390
+0.98 (study),0.99,"eligible_test, representatives",3,390,390
+0.98 (study),0.99,"eligible_test, representatives",6,0,0
+0.95 (comparison),0.95,eligible,all,564,555
+0.95 (comparison),0.95,eligible,3,564,555
+0.95 (comparison),0.95,eligible,6,0,0
+0.95 (comparison),0.95,quarantined,all,756,63
+0.95 (comparison),0.95,quarantined,3,682,61
+0.95 (comparison),0.95,quarantined,6,74,2
+0.99 (comparison),0.99,eligible,all,1270,1270
+0.99 (comparison),0.99,eligible,3,1246,1246
+0.99 (comparison),0.99,eligible,6,24,24
+0.99 (comparison),0.99,quarantined,all,50,1
+0.99 (comparison),0.99,quarantined,3,0,0
+0.99 (comparison),0.99,quarantined,6,50,1

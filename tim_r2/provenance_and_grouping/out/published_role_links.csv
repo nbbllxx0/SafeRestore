@@ -1,0 +1,61 @@
+threshold,images_of,linked_to,images,with_direct_neighbour,in_a_shared_component
+0.95,hold-out,training,329,137,149
+0.95,hold-out,detector validation,329,63,132
+0.95,hold-out,tuning,329,39,133
+0.95,hold-out,test,329,73,135
+0.95,hold-out,"training, detector validation or tuning",329,142,149
+0.95,test,training,446,203,209
+0.95,test,detector validation,446,105,195
+0.95,test,tuning,446,69,190
+0.95,test,hold-out,446,87,192
+0.95,test,"training, detector validation or tuning",446,208,212
+0.95,hold-out + test,training,775,340,358
+0.95,hold-out + test,detector validation,775,168,327
+0.95,hold-out + test,tuning,775,108,323
+0.95,hold-out + test,"training, detector validation or tuning",775,350,361
+0.95,tuning,training,132,61,64
+0.95,tuning,detector validation,132,38,58
+0.95,tuning,hold-out,132,22,59
+0.95,tuning,test,132,38,59
+0.95,tuning + hold-out + test,training,907,401,422
+0.95,tuning + hold-out + test,detector validation,907,206,385
+0.98,hold-out,training,329,20,20
+0.98,hold-out,detector validation,329,20,20
+0.98,hold-out,tuning,329,15,19
+0.98,hold-out,test,329,20,20
+0.98,hold-out,"training, detector validation or tuning",329,21,21
+0.98,test,training,446,22,22
+0.98,test,detector validation,446,13,14
+0.98,test,tuning,446,9,14
+0.98,test,hold-out,446,14,18
+0.98,test,"training, detector validation or tuning",446,22,22
+0.98,hold-out + test,training,775,42,42
+0.98,hold-out + test,detector validation,775,33,34
+0.98,hold-out + test,tuning,775,24,33
+0.98,hold-out + test,"training, detector validation or tuning",775,43,43
+0.98,tuning,training,132,5,5
+0.98,tuning,detector validation,132,2,4
+0.98,tuning,hold-out,132,2,4
+0.98,tuning,test,132,4,4
+0.98,tuning + hold-out + test,training,907,47,47
+0.98,tuning + hold-out + test,detector validation,907,35,38
+0.99,hold-out,training,329,18,18
+0.99,hold-out,detector validation,329,11,18
+0.99,hold-out,tuning,329,3,18
+0.99,hold-out,test,329,12,18
+0.99,hold-out,"training, detector validation or tuning",329,18,18
+0.99,test,training,446,11,11
+0.99,test,detector validation,446,7,11
+0.99,test,tuning,446,1,11
+0.99,test,hold-out,446,9,11
+0.99,test,"training, detector validation or tuning",446,11,11
+0.99,hold-out + test,training,775,29,29
+0.99,hold-out + test,detector validation,775,18,29
+0.99,hold-out + test,tuning,775,4,29
+0.99,hold-out + test,"training, detector validation or tuning",775,29,29
+0.99,tuning,training,132,2,2
+0.99,tuning,detector validation,132,0,2
+0.99,tuning,hold-out,132,1,2
+0.99,tuning,test,132,1,2
+0.99,tuning + hold-out + test,training,907,31,31
+0.99,tuning + hold-out + test,detector validation,907,18,31

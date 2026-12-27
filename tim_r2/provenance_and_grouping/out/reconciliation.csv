@@ -1,0 +1,4 @@
+threshold,links,links_between_reserved_and_other_images,reserved,directly_linked,without_direct_link,linked_only_through_others,all_excluded,eligible_images,eligible_components,eligible_images_minus_components,components_of_excluded
+0.95,31148,13984,1320,706,614,50,756,564,555,9,63
+0.98,9204,4124,1320,89,1231,3,92,1228,1226,2,13
+0.99,1363,644,1320,50,1270,0,50,1270,1270,0,1

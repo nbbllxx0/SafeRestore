@@ -1,0 +1,12 @@
+{
+ "images": 32,
+ "rows": 192,
+ "incident_label_differences": 0,
+ "largest_absolute_difference": {
+  "pixel_recall": 0.0005541443824768066,
+  "clean_fpr": 0.0,
+  "entropy": 8.99704173207283e-06,
+  "detector_disagreement": 9.842216968536377e-06,
+  "psnr": 0.003513336181640625
+ }
+}

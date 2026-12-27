@@ -1,0 +1,69 @@
+{
+ "designated": "degraded|1|0.15|portfolio_fixed_sequence",
+ "qualified": true,
+ "verdict": "support",
+ "reason": "both exact upper limits are at most the target",
+ "test": {
+  "images": 390,
+  "accepted": 347,
+  "loss": {
+   "incidents": 17,
+   "of": 347,
+   "rate": 0.04899135446685879,
+   "upper_95": 0.0725819148103667,
+   "lower_95": 0.03145328460354015
+  },
+  "activation": {
+   "incidents": 37,
+   "of": 347,
+   "rate": 0.10662824207492795,
+   "upper_95": 0.137880162577178,
+   "lower_95": 0.08052330728847706
+  },
+  "defective": 390,
+  "clean": 0,
+  "accepted_defective": 347,
+  "accepted_clean": 0,
+  "activation_defective": {
+   "incidents": 37,
+   "of": 347,
+   "rate": 0.10662824207492795,
+   "upper_95": 0.137880162577178,
+   "lower_95": 0.08052330728847706
+  },
+  "activation_clean": {
+   "incidents": 0,
+   "of": 0,
+   "rate": null,
+   "upper_95": 1.0,
+   "lower_95": 0.0
+  }
+ },
+ "contrast_with_tuning_selected": {
+  "first_qualified": true,
+  "second_qualified": true,
+  "n11": 347,
+  "n10": 0,
+  "n01": 31,
+  "n00": 12,
+  "images": 390,
+  "difference": -0.07948717948717948,
+  "verdict": "loss",
+  "interval_95": [
+   -0.11565484409161828,
+   -0.04048176877137959
+  ],
+  "p_value": 9.313225746154785e-10
+ },
+ "contrast_with_acquired_image": {
+  "first_qualified": true,
+  "second_qualified": true,
+  "n11": 317,
+  "n10": 30,
+  "n01": 9,
+  "n00": 34,
+  "images": 390,
+  "difference": 0.05384615384615385,
+  "verdict": "descriptive only"
+ }
+}

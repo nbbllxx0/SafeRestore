@@ -1,0 +1,38 @@
+dataset,rule,repetition,test_prevalence,clean_share_of_accepted,exceeds_0.15_below_prevalence_observed_rates,exceeds_0.15_below_prevalence_clean_at_upper95,note
+Carinthia-S,"acquired, ungated",1,0.9641255605381166,0.03587443946188341,undefined,0.13040149681130336,undefined: no prevalence below which 0.15 is exceeded and above which it is met
+Carinthia-S,"learned, ungated",1,0.9641255605381166,0.03587443946188341,undefined,undefined,undefined: no prevalence below which 0.15 is exceeded and above which it is met
+Carinthia-S,"acquired, gated",1,0.9641255605381166,0.05952380952380952,undefined,0.5631054425324534,undefined: no prevalence below which 0.15 is exceeded and above which it is met
+Carinthia-S,portfolio,1,0.9641255605381166,0.05649717514124294,undefined,0.5488449598281684,undefined: no prevalence below which 0.15 is exceeded and above which it is met
+Carinthia-S,tuning-selected,1,0.9641255605381166,0.05747126436781609,undefined,0.5535175169138477,undefined: no prevalence below which 0.15 is exceeded and above which it is met
+Carinthia-S,"acquired, ungated",2,0.9641255605381166,0.03587443946188341,undefined,0.13849815483760078,undefined: no prevalence below which 0.15 is exceeded and above which it is met
+Carinthia-S,"learned, ungated",2,0.9641255605381166,0.03587443946188341,undefined,undefined,undefined: no prevalence below which 0.15 is exceeded and above which it is met
+Carinthia-S,portfolio,2,0.9641255605381166,0.05154639175257732,undefined,0.5333373651253892,undefined: no prevalence below which 0.15 is exceeded and above which it is met
+Carinthia-S,tuning-selected,2,0.9641255605381166,0.05154639175257732,undefined,0.5333373651253892,undefined: no prevalence below which 0.15 is exceeded and above which it is met
+Carinthia-S,"acquired, ungated",3,0.9641255605381166,0.03587443946188341,undefined,0.15538159068550772,undefined: no prevalence below which 0.15 is exceeded and above which it is met
+Carinthia-S,"learned, ungated",3,0.9641255605381166,0.03587443946188341,undefined,undefined,undefined: no prevalence below which 0.15 is exceeded and above which it is met
+Carinthia-S,"acquired, gated",3,0.9641255605381166,0.09090909090909091,undefined,0.661075288646133,undefined: no prevalence below which 0.15 is exceeded and above which it is met
+Carinthia-S,"restoration-only pool, gated",3,0.9641255605381166,0.05555555555555555,undefined,0.6536902295671039,undefined: no prevalence below which 0.15 is exceeded and above which it is met
+Carinthia-S,portfolio,3,0.9641255605381166,0.054945054945054944,undefined,0.6493378673520829,undefined: no prevalence below which 0.15 is exceeded and above which it is met
+Carinthia-S,"acquired, ungated",4,0.9641255605381166,0.03587443946188341,undefined,0.20547884987277337,undefined: no prevalence below which 0.15 is exceeded and above which it is met
+Carinthia-S,"learned, ungated",4,0.9641255605381166,0.03587443946188341,undefined,undefined,undefined: no prevalence below which 0.15 is exceeded and above which it is met
+Carinthia-S,"acquired, gated",4,0.9641255605381166,0.015151515151515152,undefined,0.6711092473480735,undefined: no prevalence below which 0.15 is exceeded and above which it is met
+Carinthia-S,"learned, gated",4,0.9641255605381166,0.05,undefined,0.7748798594874386,undefined: no prevalence below which 0.15 is exceeded and above which it is met
+Carinthia-S,"restoration-only pool, gated",4,0.9641255605381166,0.05106382978723404,undefined,0.43714363035876247,undefined: no prevalence below which 0.15 is exceeded and above which it is met
+Carinthia-S,portfolio,4,0.9641255605381166,0.05084745762711865,undefined,0.43589399176917526,undefined: no prevalence below which 0.15 is exceeded and above which it is met
+Carinthia-S,tuning-selected,4,0.9641255605381166,0.05106382978723404,undefined,0.43714363035876247,undefined: no prevalence below which 0.15 is exceeded and above which it is met
+Carinthia-S,"acquired, ungated",5,0.9641255605381166,0.03587443946188341,undefined,0.1609887691650834,undefined: no prevalence below which 0.15 is exceeded and above which it is met
+Carinthia-S,"learned, ungated",5,0.9641255605381166,0.03587443946188341,undefined,undefined,undefined: no prevalence below which 0.15 is exceeded and above which it is met
+Carinthia-S,"acquired, gated",5,0.9641255605381166,0.04830917874396135,undefined,0.5061204460730949,undefined: no prevalence below which 0.15 is exceeded and above which it is met
+Carinthia-S,"restoration-only pool, gated",5,0.9641255605381166,0.058823529411764705,undefined,0.4699255360082535,undefined: no prevalence below which 0.15 is exceeded and above which it is met
+Carinthia-S,portfolio,5,0.9641255605381166,0.046296296296296294,undefined,0.5118760795013431,undefined: no prevalence below which 0.15 is exceeded and above which it is met
+Carinthia-S,tuning-selected,5,0.9641255605381166,0.046511627906976744,undefined,0.48756505192995886,undefined: no prevalence below which 0.15 is exceeded and above which it is met
+KolektorSDD2,"acquired, ungated",1,0.10956175298804781,0.8904382470119522,undefined,undefined,undefined: no prevalence below which 0.15 is exceeded and above which it is met
+KolektorSDD2,"learned, ungated",1,0.10956175298804781,0.8904382470119522,undefined,undefined,undefined: no prevalence below which 0.15 is exceeded and above which it is met
+KolektorSDD2,"acquired, ungated",2,0.10956175298804781,0.8904382470119522,undefined,undefined,undefined: no prevalence below which 0.15 is exceeded and above which it is met
+KolektorSDD2,"learned, ungated",2,0.10956175298804781,0.8904382470119522,undefined,undefined,undefined: no prevalence below which 0.15 is exceeded and above which it is met
+KolektorSDD2,"acquired, ungated",3,0.10956175298804781,0.8904382470119522,undefined,undefined,undefined: no prevalence below which 0.15 is exceeded and above which it is met
+KolektorSDD2,"learned, ungated",3,0.10956175298804781,0.8904382470119522,undefined,undefined,undefined: no prevalence below which 0.15 is exceeded and above which it is met
+KolektorSDD2,"acquired, ungated",4,0.10956175298804781,0.8904382470119522,undefined,undefined,undefined: no prevalence below which 0.15 is exceeded and above which it is met
+KolektorSDD2,"learned, ungated",4,0.10956175298804781,0.8904382470119522,0.3577586206896552,0.5011373555279341,undefined: no prevalence below which 0.15 is exceeded and above which it is met
+KolektorSDD2,"acquired, ungated",5,0.10956175298804781,0.8904382470119522,undefined,undefined,undefined: no prevalence below which 0.15 is exceeded and above which it is met
+KolektorSDD2,"learned, ungated",5,0.10956175298804781,0.8904382470119522,undefined,undefined,undefined: no prevalence below which 0.15 is exceeded and above which it is met

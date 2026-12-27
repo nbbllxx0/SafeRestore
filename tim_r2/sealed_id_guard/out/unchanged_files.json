@@ -1,0 +1,10 @@
+{
+ "files_before": 16873,
+ "files_after": 16873,
+ "hashed_files": 1011,
+ "changed_added_or_removed": [],
+ "snapshots": {
+  "private/fingerprints/before.json": "ec8394fe82ad965229e79dcaa478529a30a1637e8aef6aeecb5bc18a340fd24e",
+  "private/fingerprints/after.json": "ec8394fe82ad965229e79dcaa478529a30a1637e8aef6aeecb5bc18a340fd24e"
+ }
+}

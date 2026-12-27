@@ -1,0 +1,219 @@
+{
+ "default": "deny",
+ "active_roles": [
+  "training",
+  "checkpoint_selection",
+  "score_fitting",
+  "tuning",
+  "preview_source",
+  "eligible_qualification",
+  "eligible_test"
+ ],
+ "separate_status": "quarantined",
+ "invariant": "no 0.98 component in two active roles; quarantined members may share one with development",
+ "states": [
+  "sealed",
+  "protocol_approved",
+  "qualification_open",
+  "test_open",
+  "test_locked",
+  "post_test"
+ ],
+ "each_step_binds": {
+  "protocol_approved": [
+   "t2_role_manifest",
+   "links",
+   "components",
+   "feasibility",
+   "role_manifest",
+   "protocol",
+   "analysis_plan",
+   "configuration"
+  ],
+  "qualification_open": [
+   "fitted_artifacts",
+   "go_decision"
+  ],
+  "test_open": [
+   "qualification_outputs",
+   "locked_decisions"
+  ],
+  "test_locked": [
+   "test_outputs"
+  ],
+  "post_test": [
+   "completion_record"
+  ]
+ },
+ "steps_needing_author_approval": [
+  "protocol_approved",
+  "qualification_open"
+ ],
+ "modes": {
+  "identifier": {
+   "images": "none",
+   "masks": "none",
+   "states": [
+    "sealed",
+    "protocol_approved",
+    "qualification_open",
+    "test_open",
+    "test_locked",
+    "post_test"
+   ]
+  },
+  "grouping": {
+   "images": "all 4,591",
+   "masks": "none",
+   "writes": "grouping folder only",
+   "states": [
+    "sealed",
+    "protocol_approved",
+    "qualification_open",
+    "test_open",
+    "test_locked",
+    "post_test"
+   ],
+   "program": "guard/grouping_program.py only, recognised by its digest"
+  },
+  "development historical": {
+   "images": "3,271 non-reserved",
+   "masks": "same",
+   "states": [
+    "sealed",
+    "protocol_approved",
+    "qualification_open",
+    "test_open",
+    "test_locked",
+    "post_test"
+   ]
+  },
+  "development prospective": {
+   "images": "five approved development roles",
+   "masks": "same",
+   "states": [
+    "protocol_approved",
+    "qualification_open",
+    "test_open",
+    "test_locked",
+    "post_test"
+   ]
+  },
+  "qualification": {
+   "images": "eligible qualification",
+   "masks": "same",
+   "states": [
+    "qualification_open"
+   ]
+  },
+  "test": {
+   "images": "eligible test",
+   "masks": "same",
+   "states": [
+    "test_open"
+   ]
+  },
+  "report": {
+   "images": "none",
+   "masks": "none",
+   "records": "qualification and test",
+   "states": [
+    "test_locked",
+    "post_test"
+   ]
+  },
+  "posttest": {
+   "images": "quarantined",
+   "masks": "same",
+   "writes": "descriptive folder only",
+   "states": [
+    "post_test"
+   ]
+  }
+ },
+ "other_files": {
+  "plain text of a listed type": "searched for reserved identifiers",
+  "plain text, provenance": "in the prospective study and in every later mode, and in historical work once qualification is open, a file needs a note, except program code and approved files",
+  "any other file, known type or not": "needs a provenance note bound to its hash",
+  "historical results": "historical study only, recognised by hash",
+  "fitted binaries from qualification on": "only those listed in the approved fitted_artifacts",
+  "grouping folder": "closed to every mode that can reach outcomes, whatever note a file carries",
+  "link and component tables": "rows of permitted images only, through links_for and components_for; the approved tables, or before approval those noted by a grouping process",
+  "text types": [
+   ".bib",
+   ".cfg",
+   ".csv",
+   ".ini",
+   ".json",
+   ".jsonl",
+   ".log",
+   ".md",
+   ".py",
+   ".tex",
+   ".toml",
+   ".trace",
+   ".tsv",
+   ".txt",
+   ".xml",
+   ".yaml",
+   ".yml"
+  ]
+ },
+ "enforced_by_windows": "reserved images and masks closed to the mode, and the dataset archive, are held without sharing, so native code and other programs cannot read them while the process runs",
+ "compiled_libraries": "loaded only if guard/compiled_libraries.json lists them with their digest; file functions of the listed ones are checked or refused; task code may not use ctypes",
+ "journal": "in qualification, test and posttest the guard hands over the contents of each image and mask and records their digest once all have been read; the next step compares the digests with the dataset files",
+ "evidence_required_when_a_step_is_recorded": {
+  "protocol_approved": "links.csv holds nothing but similar pairs, components.csv is exactly the partition they give, both noted by the fixed grouping program; the configuration states the evaluation plan",
+  "qualification_open": "fitted files noted by prospective development (program code excepted); no reserved image named",
+  "test_open": "every output and the locked decisions noted by a qualification process and naming eligible qualification images only; one observation per image and planned cell; journal shows the contents of exactly these images and masks read",
+  "test_locked": "the same for the test: test processes, eligible test images, every cell the decisions send to test",
+  "post_test": "the completion record equals the counts recomputed from the locked test observations"
+ },
+ "observation_columns": {
+  "fixed": [
+   "sample_id",
+   "cell"
+  ],
+  "qualification": [
+   "evidence_loss",
+   "activation"
+  ],
+  "test": [
+   "accepted",
+   "evidence_loss",
+   "activation"
+  ],
+  "further": "named in the configuration"
+ },
+ "feasibility_minimum_in_representatives": {
+  "eligible_components": 700,
+  "eligible_qualification": 500,
+  "eligible_test": 200
+ },
+ "paths": {
+  "full_root": "data/carinthia_s",
+  "view_root": "tim_r2\\T13\\private\\development_view",
+  "allowlists": "tim_r2\\T13\\allowlists",
+  "state_dir": "tim_r2\\T13\\state",
+  "descriptive_dir": "tim_r2\\T5\\linked_cases",
+  "grouping_dir": "tim_r2\\T2\\grouping",
+  "protected_roots": [
+   ".",
+   ".",
+   ".",
+   ".",
+   ".",
+   ".",
+   "."
+  ]
+ },
+ "guard_code_sha256": {
+  "carinthia_guard.py": "86f71569aa8ea0b0a60a7b220c2bc74d6194c45578dfdf3a18714fa90e727c8c",
+  "compiled_libraries.json": "2ac2c8f9732800211e58d6e983ccc6a2d99b104d6a340d585674079f1e249414",
+  "file_locks.py": "6af6f925db4df9141ed546a110403979e3adafcbd16b53a68d509cd545065c55",
+  "grouping_program.py": "5b3253dc9401c273019ead883bb73d323bf63ead30ffdd6f100c4fc016731386",
+  "guard_protocol.py": "1e55cd58bed7b73051e57a0ab4f814c8da88799214745346e272df57d1c8b17d",
+  "sitecustomize.py": "7bceb5d1af28d49f7dc04b4d91429e7c6f6a4348c847a0fa250755dc5192fb4b"
+ },
+ "reserved_list_sha256": "f89166e545c09bc45c707a99fea542d571634e3a275f0609516688de8333a8a1"
+}

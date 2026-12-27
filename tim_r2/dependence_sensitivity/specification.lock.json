@@ -1,0 +1,13 @@
+{
+ "frozen_utc": "2026-12-26T21:28:34.468909+00:00",
+ "sha256": {
+  "SPECIFICATION.md": "f03e5900cfbd0200b793d5269872b761e0b517214d39823f9f544a05aaffba29",
+  "scripts/structure.py": "194c44c13b08ca40ad99fce11392f6e196c94503e9ecf136f90e8a1a6053cbaa",
+  "scripts/agreement.py": "9cd69f45aaa878ec5a8b517af7e10b6b28a3db16f0d3d97611e47e0b1b0d9220",
+  "scripts/synthetic.py": "eb99c1d8ecbf4f757a098b5577f382d1afb1926b699c2b195253b3a35a919c58",
+  "scripts/published.py": "d5485b76ea45ff8a2240ad5f22bb9d8c3f45f03658f5764ed449fa4966dffb43",
+  "scripts/dependence.py": "511e963bca5b72a072b602c41f2f3d6b8e8a5f009ad5eb81b1a1343a5ede5557",
+  "scripts/survival.py": "ac57e6cd2733c7958474c42e5442f541999b4abec72391fc6cb4512756c02fbb",
+  "structure/role_links.csv": "6775e3eaf3d0d7ec2df2beccc5f19337dde636ab3fe7490921445b1e6f8c32b3"
+ }
+}

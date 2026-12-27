@@ -1,0 +1,13 @@
+filter,threshold,links,also_with_bilinear,new,lost,constant_thumbnails
+bilinear,0.95,13695,13695,0,0,0
+bilinear,0.98,4059,4059,0,0,0
+bilinear,0.99,582,582,0,0,0
+box,0.95,17167,12913,4254,782,0
+box,0.98,3749,3709,40,350,0
+box,0.99,168,168,0,414,0
+bicubic,0.95,11657,11609,48,2086,0
+bicubic,0.98,3810,3810,0,249,0
+bicubic,0.99,176,176,0,406,0
+lanczos,0.95,10620,10581,39,3114,0
+lanczos,0.98,3680,3680,0,379,0
+lanczos,0.99,158,158,0,424,0

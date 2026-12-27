@@ -1,0 +1,12 @@
+{
+ "passed": 112,
+ "failed": 0,
+ "skipped": 0,
+ "failures": [],
+ "by_file": {
+  "test_access": 13,
+  "test_real_files": 16,
+  "test_rules": 80,
+  "test_whole_study": 3
+ }
+}

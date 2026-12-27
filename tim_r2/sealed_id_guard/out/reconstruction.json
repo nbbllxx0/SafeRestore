@@ -1,0 +1,27 @@
+{
+ "assigned_to_training_in_all_three_partitions": 1545,
+ "exclusion_reference_by_class": {
+  "1": 55,
+  "2": 8,
+  "3": 2762,
+  "4": 289,
+  "5": 4,
+  "6": 153
+ },
+ "exclusion_reference_set": 3271,
+ "identifier_sets_equal": true,
+ "inventory_images": 4591,
+ "labels_equal": true,
+ "of_which_used_by_the_pilot": 225,
+ "pilot_images": 676,
+ "reserved": 1320,
+ "reserved_by_class": {
+  "3": 1246,
+  "6": 74
+ },
+ "reserved_rows_in_v4_training_default": 1320,
+ "sealed_records": 1320,
+ "symmetric_difference": 0,
+ "v4_test_images": 446,
+ "v4_test_images_assigned_to_training_in_v1_or_v3": 416
+}

@@ -1,0 +1,11 @@
+domain,setting,rows,rows_with_other_counts_than_main_run,largest_gap_true_positive,largest_gap_strict_calls,loss_labels_changed,any_retention_changed,all_retention_changed,largest_change_of_a_group_share,groups_at_or_above_0.95,rows_with_other_counts_than_stored,loss_labels_different_from_stored
+carinthia_s,repeat,26040,0,0,0,0,0,0,0,6,3180,1
+carinthia_s,deterministic,26040,0,0,0,0,0,0,0,6,3180,1
+carinthia_s,full_precision,26040,1767,4,3,2,2,2,0,6,3434,3
+carinthia_s,other_kernels,26040,1765,4,3,2,2,2,0,6,3430,3
+carinthia_s,batch_of_one,26040,1,0,1,0,0,0,0,6,3180,1
+kolektor_sdd2,repeat,6570,0,0,0,0,0,0,0,0,1790,3
+kolektor_sdd2,deterministic,6570,430,2,2,0,0,0,0,0,1746,3
+kolektor_sdd2,full_precision,6570,626,3,3,0,0,0,0,0,1862,3
+kolektor_sdd2,other_kernels,6570,626,3,3,0,0,0,0,0,1862,3
+kolektor_sdd2,batch_of_one,6570,685,3,2,0,0,0,0,0,1771,3

@@ -1,0 +1,232 @@
+{
+ "carinthia_s": {
+  "any_at_0.25_percent_over_actions": [
+   98.68,
+   100.0
+  ],
+  "any_floors_0.05_to_0.50_percent_over_actions": [
+   98.61,
+   100.0
+  ],
+  "all_at_0.25_percent_over_actions": [
+   93.86,
+   94.53
+  ],
+  "all_floors_0.05_to_0.50_percent_over_actions": [
+   93.21,
+   96.07
+  ],
+  "by_action_at_0.25": {
+   "raw_nearest": "2066/2066 = 100.00 [100.00, 100.00]; below 1706/2274 = 75.02",
+   "bilinear": "2177/2177 = 100.00 [100.00, 100.00]; below 1605/2163 = 74.20",
+   "bicubic": "2109/2109 = 100.00 [100.00, 100.00]; below 1724/2231 = 77.27",
+   "smooth_bicubic": "2197/2197 = 100.00 [100.00, 100.00]; below 1628/2143 = 75.97",
+   "unsharp_bicubic": "2089/2089 = 100.00 [100.00, 100.00]; below 1775/2251 = 78.85",
+   "learned": "4022/4076 = 98.68 [98.04, 99.17]; below 113/264 = 42.80"
+  },
+  "all_by_action_at_0.25": {
+   "raw_nearest": "1953/2066 = 94.53",
+   "bilinear": "2044/2177 = 93.89",
+   "bicubic": "1987/2109 = 94.22",
+   "smooth_bicubic": "2062/2197 = 93.86",
+   "unsharp_bicubic": "1973/2089 = 94.45",
+   "learned": "3832/4076 = 94.01"
+  },
+  "any_single_repetitions_percent": [
+   96.23,
+   100.0
+  ],
+  "single_repetition_groups_at_95": [
+   30,
+   30
+  ],
+  "any_at_0.25_all_actions_by_quartile": {
+   "all": "14660/14714 = 99.63; below 8551/11326",
+   "1": "740/741 = 99.87; below 232/849",
+   "2": "4643/4657 = 99.70; below 2238/3353",
+   "3": "4072/4098 = 99.37; below 3356/4122",
+   "4": "5205/5218 = 99.75; below 2725/3002"
+  },
+  "any_at_0.25_all_actions_by_criterion": {
+   "localised": "14660/14714 = 99.63",
+   "any_overlap": "14714/14714 = 100.00",
+   "iou_0.50": "10564/14714 = 71.80",
+   "iou_0.25": "13651/14714 = 92.78"
+  }
+ },
+ "kolektor_sdd2": {
+  "any_at_0.25_percent_over_actions": [
+   85.36,
+   86.71
+  ],
+  "any_floors_0.05_to_0.50_percent_over_actions": [
+   83.08,
+   88.55
+  ],
+  "all_at_0.25_percent_over_actions": [
+   83.99,
+   85.39
+  ],
+  "all_floors_0.05_to_0.50_percent_over_actions": [
+   82.42,
+   86.51
+  ],
+  "by_action_at_0.25": {
+   "raw_nearest": "620/715 = 86.71 [82.25, 90.92]; below 191/380 = 50.26",
+   "bilinear": "635/735 = 86.39 [81.83, 90.70]; below 175/360 = 48.61",
+   "bicubic": "618/721 = 85.71 [81.03, 90.01]; below 183/374 = 48.93",
+   "smooth_bicubic": "624/731 = 85.36 [80.62, 89.78]; below 182/364 = 50.00",
+   "unsharp_bicubic": "606/704 = 86.08 [81.33, 90.44]; below 189/391 = 48.34",
+   "learned": "640/739 = 86.60 [81.94, 90.97]; below 163/356 = 45.79"
+  },
+  "all_by_action_at_0.25": {
+   "raw_nearest": "610/715 = 85.31",
+   "bilinear": "625/735 = 85.03",
+   "bicubic": "608/721 = 84.33",
+   "smooth_bicubic": "614/731 = 83.99",
+   "unsharp_bicubic": "595/704 = 84.52",
+   "learned": "631/739 = 85.39"
+  },
+  "any_single_repetitions_percent": [
+   76.06,
+   91.84
+  ],
+  "single_repetition_groups_at_95": [
+   0,
+   30
+  ],
+  "any_at_0.25_all_actions_by_quartile": {
+   "all": "3743/4345 = 86.15; below 1083/2225",
+   "1": "341/741 = 46.02; below 179/729",
+   "2": "1115/1299 = 85.84; below 159/381",
+   "3": "1172/1190 = 98.49; below 271/490",
+   "4": "1115/1115 = 100.00; below 474/625"
+  },
+  "any_at_0.25_all_actions_by_criterion": {
+   "localised": "3743/4345 = 86.15",
+   "any_overlap": "4345/4345 = 100.00",
+   "iou_0.50": "2548/4345 = 58.64",
+   "iou_0.25": "4063/4345 = 93.51"
+  }
+ },
+ "submitted_records_alone_percent": {
+  "carinthia_s": {
+   "lowest_possible": [
+    98.6,
+    100.0
+   ],
+   "highest_possible": [
+    100.0,
+    100.0
+   ],
+   "highest_possible_from_pixel_counts_only": [
+    100.0,
+    100.0
+   ]
+  },
+  "kolektor_sdd2": {
+   "lowest_possible": [
+    83.22,
+    85.01
+   ],
+   "highest_possible": [
+    93.7,
+    94.86
+   ],
+   "highest_possible_from_pixel_counts_only": [
+    100.0,
+    100.0
+   ]
+  }
+ },
+ "validation_false_positive_rate": {
+  "carinthia_s/strict/bicubic": [
+   0.00012851252,
+   0.00042065245
+  ],
+  "carinthia_s/strict/bilinear": [
+   0.00015847093,
+   0.00040456569
+  ],
+  "carinthia_s/strict/learned": [
+   0.0017622447,
+   0.0053206507
+  ],
+  "carinthia_s/strict/raw_nearest": [
+   0.00011816325,
+   0.00042439271
+  ],
+  "carinthia_s/strict/smooth_bicubic": [
+   0.00016228382,
+   0.00041527809
+  ],
+  "carinthia_s/strict/undegraded image": [
+   0.00100003,
+   0.0010002479
+  ],
+  "carinthia_s/strict/unsharp_bicubic": [
+   0.00011173581,
+   0.00045446007
+  ],
+  "kolektor_sdd2/strict/bicubic": [
+   0.00062757445,
+   0.0009294119
+  ],
+  "kolektor_sdd2/strict/bilinear": [
+   0.00068057525,
+   0.0010951448
+  ],
+  "kolektor_sdd2/strict/learned": [
+   0.00080919357,
+   0.0020833918
+  ],
+  "kolektor_sdd2/strict/raw_nearest": [
+   0.00062056274,
+   0.00089292991
+  ],
+  "kolektor_sdd2/strict/smooth_bicubic": [
+   0.00066344137,
+   0.0010600511
+  ],
+  "kolektor_sdd2/strict/undegraded image": [
+   0.0010001968,
+   0.0010009876
+  ],
+  "kolektor_sdd2/strict/unsharp_bicubic": [
+   0.00057545231,
+   0.00080973834
+  ],
+  "kolektor_sdd2/tolerant/bicubic": [
+   0.00025422382,
+   0.00044633183
+  ],
+  "kolektor_sdd2/tolerant/bilinear": [
+   0.00029236356,
+   0.0006150275
+  ],
+  "kolektor_sdd2/tolerant/learned": [
+   0.00040720557,
+   0.0016304958
+  ],
+  "kolektor_sdd2/tolerant/raw_nearest": [
+   0.00025801137,
+   0.00050289844
+  ],
+  "kolektor_sdd2/tolerant/smooth_bicubic": [
+   0.00027587451,
+   0.00056707537
+  ],
+  "kolektor_sdd2/tolerant/undegraded image": [
+   0.00045961468,
+   0.00056700491
+  ],
+  "kolektor_sdd2/tolerant/unsharp_bicubic": [
+   0.00020368206,
+   0.00041862106
+  ]
+ },
+ "limit_0.002_over_ring_rate": [
+  3.527306315566121,
+  4.35147110618834
+ ]
+}

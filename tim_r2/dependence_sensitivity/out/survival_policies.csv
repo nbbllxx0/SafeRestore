@@ -1,0 +1,481 @@
+threshold,repetition,variant,policy,gates,qualified_gates,first_failure_position,failure_loss_incidents,failure_accepted_positive,failure_activation_incidents,failure_accepted
+0.98,1,original,All-action policy,116,0,1,1,70,11,78
+0.98,1,original,Bicubic,116,13,14,1,40,1,48
+0.98,1,original,Bilinear,116,1,2,6,92,2,100
+0.98,1,original,Learned,118,0,1,0,45,9,45
+0.98,1,original,Acquired image,116,17,18,1,36,1,44
+0.98,1,original,Restoration-only pool,116,0,1,1,70,11,78
+0.98,1,original,Smoothed bicubic,116,0,1,2,48,1,56
+0.98,1,original,Sharpened bicubic,116,17,18,2,53,1,61
+0.98,1,representatives,All-action policy,116,0,1,1,70,11,70
+0.98,1,representatives,Bicubic,116,13,14,1,40,1,40
+0.98,1,representatives,Bilinear,116,1,2,6,92,2,92
+0.98,1,representatives,Learned,118,0,1,0,45,9,45
+0.98,1,representatives,Acquired image,116,5,6,1,55,2,55
+0.98,1,representatives,Restoration-only pool,116,0,1,1,70,11,70
+0.98,1,representatives,Smoothed bicubic,116,0,1,2,48,1,48
+0.98,1,representatives,Sharpened bicubic,116,17,18,2,53,1,53
+0.98,1,without development links,All-action policy,116,0,1,1,70,11,70
+0.98,1,without development links,Bicubic,116,13,14,1,40,1,40
+0.98,1,without development links,Bilinear,116,1,2,6,92,2,92
+0.98,1,without development links,Learned,118,0,1,0,45,9,45
+0.98,1,without development links,Acquired image,116,5,6,1,55,2,55
+0.98,1,without development links,Restoration-only pool,116,0,1,1,70,11,70
+0.98,1,without development links,Smoothed bicubic,116,0,1,2,48,1,48
+0.98,1,without development links,Sharpened bicubic,116,17,18,2,53,1,53
+0.98,1,without groups in both roles,All-action policy,116,0,1,1,70,11,70
+0.98,1,without groups in both roles,Bicubic,116,13,14,1,40,1,40
+0.98,1,without groups in both roles,Bilinear,116,1,2,6,92,2,92
+0.98,1,without groups in both roles,Learned,118,0,1,0,45,9,45
+0.98,1,without groups in both roles,Acquired image,116,5,6,1,55,2,55
+0.98,1,without groups in both roles,Restoration-only pool,116,0,1,1,70,11,70
+0.98,1,without groups in both roles,Smoothed bicubic,116,0,1,2,48,1,48
+0.98,1,without groups in both roles,Sharpened bicubic,116,17,18,2,53,1,53
+0.98,1,without either,All-action policy,116,0,1,1,70,11,70
+0.98,1,without either,Bicubic,116,13,14,1,40,1,40
+0.98,1,without either,Bilinear,116,1,2,6,92,2,92
+0.98,1,without either,Learned,118,0,1,0,45,9,45
+0.98,1,without either,Acquired image,116,5,6,1,55,2,55
+0.98,1,without either,Restoration-only pool,116,0,1,1,70,11,70
+0.98,1,without either,Smoothed bicubic,116,0,1,2,48,1,48
+0.98,1,without either,Sharpened bicubic,116,17,18,2,53,1,53
+0.98,1,"without either, representatives",All-action policy,116,0,1,1,70,11,70
+0.98,1,"without either, representatives",Bicubic,116,13,14,1,40,1,40
+0.98,1,"without either, representatives",Bilinear,116,1,2,6,92,2,92
+0.98,1,"without either, representatives",Learned,118,0,1,0,45,9,45
+0.98,1,"without either, representatives",Acquired image,116,5,6,1,55,2,55
+0.98,1,"without either, representatives",Restoration-only pool,116,0,1,1,70,11,70
+0.98,1,"without either, representatives",Smoothed bicubic,116,0,1,2,48,1,48
+0.98,1,"without either, representatives",Sharpened bicubic,116,17,18,2,53,1,53
+0.95,1,original,All-action policy,116,0,1,1,70,11,78
+0.95,1,original,Bicubic,116,13,14,1,40,1,48
+0.95,1,original,Bilinear,116,1,2,6,92,2,100
+0.95,1,original,Learned,118,0,1,0,45,9,45
+0.95,1,original,Acquired image,116,17,18,1,36,1,44
+0.95,1,original,Restoration-only pool,116,0,1,1,70,11,78
+0.95,1,original,Smoothed bicubic,116,0,1,2,48,1,56
+0.95,1,original,Sharpened bicubic,116,17,18,2,53,1,61
+0.95,1,representatives,All-action policy,116,0,1,0,39,10,39
+0.95,1,representatives,Bicubic,116,0,1,2,53,3,53
+0.95,1,representatives,Bilinear,116,0,1,2,42,2,42
+0.95,1,representatives,Learned,118,0,1,0,23,8,23
+0.95,1,representatives,Acquired image,116,0,1,1,45,2,45
+0.95,1,representatives,Restoration-only pool,116,0,1,0,39,10,39
+0.95,1,representatives,Smoothed bicubic,116,0,1,1,24,1,24
+0.95,1,representatives,Sharpened bicubic,116,0,1,1,54,2,54
+0.95,1,without development links,All-action policy,116,0,1,0,36,10,36
+0.95,1,without development links,Bicubic,116,0,1,1,44,3,44
+0.95,1,without development links,Bilinear,116,0,1,2,36,2,36
+0.95,1,without development links,Learned,118,0,1,0,21,8,21
+0.95,1,without development links,Acquired image,116,0,1,1,38,2,38
+0.95,1,without development links,Restoration-only pool,116,0,1,0,36,10,36
+0.95,1,without development links,Smoothed bicubic,116,0,1,1,22,1,22
+0.95,1,without development links,Sharpened bicubic,116,0,1,1,46,2,46
+0.95,1,without groups in both roles,All-action policy,116,0,1,0,37,10,37
+0.95,1,without groups in both roles,Bicubic,116,0,1,2,51,3,51
+0.95,1,without groups in both roles,Bilinear,116,0,1,2,41,2,41
+0.95,1,without groups in both roles,Learned,118,0,1,0,21,8,21
+0.95,1,without groups in both roles,Acquired image,116,0,1,1,44,2,44
+0.95,1,without groups in both roles,Restoration-only pool,116,0,1,0,37,10,37
+0.95,1,without groups in both roles,Smoothed bicubic,116,0,1,1,23,1,23
+0.95,1,without groups in both roles,Sharpened bicubic,116,0,1,1,52,2,52
+0.95,1,without either,All-action policy,116,0,1,0,36,10,36
+0.95,1,without either,Bicubic,116,0,1,1,43,3,43
+0.95,1,without either,Bilinear,116,0,1,2,36,2,36
+0.95,1,without either,Learned,118,0,1,0,21,8,21
+0.95,1,without either,Acquired image,116,0,1,1,38,2,38
+0.95,1,without either,Restoration-only pool,116,0,1,0,36,10,36
+0.95,1,without either,Smoothed bicubic,116,0,1,1,22,1,22
+0.95,1,without either,Sharpened bicubic,116,0,1,1,45,2,45
+0.95,1,"without either, representatives",All-action policy,116,0,1,0,36,10,36
+0.95,1,"without either, representatives",Bicubic,116,0,1,1,43,3,43
+0.95,1,"without either, representatives",Bilinear,116,0,1,2,36,2,36
+0.95,1,"without either, representatives",Learned,118,0,1,0,21,8,21
+0.95,1,"without either, representatives",Acquired image,116,0,1,1,38,2,38
+0.95,1,"without either, representatives",Restoration-only pool,116,0,1,0,36,10,36
+0.95,1,"without either, representatives",Smoothed bicubic,116,0,1,1,22,1,22
+0.95,1,"without either, representatives",Sharpened bicubic,116,0,1,1,45,2,45
+0.98,2,original,All-action policy,116,0,1,0,36,6,44
+0.98,2,original,Bicubic,116,0,1,11,93,1,101
+0.98,2,original,Bilinear,116,22,23,17,122,2,130
+0.98,2,original,Learned,118,0,1,6,295,243,313
+0.98,2,original,Acquired image,116,0,1,11,88,1,96
+0.98,2,original,Restoration-only pool,116,0,1,0,36,6,44
+0.98,2,original,Smoothed bicubic,116,17,18,8,107,2,115
+0.98,2,original,Sharpened bicubic,116,0,1,12,105,2,113
+0.98,2,representatives,All-action policy,116,0,1,0,36,6,36
+0.98,2,representatives,Bicubic,116,0,1,11,93,1,93
+0.98,2,representatives,Bilinear,116,22,23,17,122,2,122
+0.98,2,representatives,Learned,118,0,1,6,295,243,296
+0.98,2,representatives,Acquired image,116,0,1,11,88,1,88
+0.98,2,representatives,Restoration-only pool,116,0,1,0,36,6,36
+0.98,2,representatives,Smoothed bicubic,116,17,18,8,107,2,107
+0.98,2,representatives,Sharpened bicubic,116,0,1,12,105,2,105
+0.98,2,without development links,All-action policy,116,0,1,0,36,6,36
+0.98,2,without development links,Bicubic,116,0,1,11,93,1,93
+0.98,2,without development links,Bilinear,116,22,23,17,122,2,122
+0.98,2,without development links,Learned,118,0,1,6,293,243,293
+0.98,2,without development links,Acquired image,116,0,1,11,88,1,88
+0.98,2,without development links,Restoration-only pool,116,0,1,0,36,6,36
+0.98,2,without development links,Smoothed bicubic,116,17,18,8,107,2,107
+0.98,2,without development links,Sharpened bicubic,116,0,1,12,105,2,105
+0.98,2,without groups in both roles,All-action policy,116,0,1,0,36,6,36
+0.98,2,without groups in both roles,Bicubic,116,0,1,11,93,1,93
+0.98,2,without groups in both roles,Bilinear,116,22,23,17,122,2,122
+0.98,2,without groups in both roles,Learned,118,0,1,6,294,243,294
+0.98,2,without groups in both roles,Acquired image,116,0,1,11,88,1,88
+0.98,2,without groups in both roles,Restoration-only pool,116,0,1,0,36,6,36
+0.98,2,without groups in both roles,Smoothed bicubic,116,17,18,8,107,2,107
+0.98,2,without groups in both roles,Sharpened bicubic,116,0,1,12,105,2,105
+0.98,2,without either,All-action policy,116,0,1,0,36,6,36
+0.98,2,without either,Bicubic,116,0,1,11,93,1,93
+0.98,2,without either,Bilinear,116,22,23,17,122,2,122
+0.98,2,without either,Learned,118,0,1,6,293,243,293
+0.98,2,without either,Acquired image,116,0,1,11,88,1,88
+0.98,2,without either,Restoration-only pool,116,0,1,0,36,6,36
+0.98,2,without either,Smoothed bicubic,116,17,18,8,107,2,107
+0.98,2,without either,Sharpened bicubic,116,0,1,12,105,2,105
+0.98,2,"without either, representatives",All-action policy,116,0,1,0,36,6,36
+0.98,2,"without either, representatives",Bicubic,116,0,1,11,93,1,93
+0.98,2,"without either, representatives",Bilinear,116,22,23,17,122,2,122
+0.98,2,"without either, representatives",Learned,118,0,1,6,293,243,293
+0.98,2,"without either, representatives",Acquired image,116,0,1,11,88,1,88
+0.98,2,"without either, representatives",Restoration-only pool,116,0,1,0,36,6,36
+0.98,2,"without either, representatives",Smoothed bicubic,116,17,18,8,107,2,107
+0.98,2,"without either, representatives",Sharpened bicubic,116,0,1,12,105,2,105
+0.95,2,original,All-action policy,116,0,1,0,36,6,44
+0.95,2,original,Bicubic,116,0,1,11,93,1,101
+0.95,2,original,Bilinear,116,22,23,17,122,2,130
+0.95,2,original,Learned,118,0,1,6,295,243,313
+0.95,2,original,Acquired image,116,0,1,11,88,1,96
+0.95,2,original,Restoration-only pool,116,0,1,0,36,6,44
+0.95,2,original,Smoothed bicubic,116,17,18,8,107,2,115
+0.95,2,original,Sharpened bicubic,116,0,1,12,105,2,113
+0.95,2,representatives,All-action policy,116,0,1,0,19,4,19
+0.95,2,representatives,Bicubic,116,0,1,10,61,1,61
+0.95,2,representatives,Bilinear,116,0,1,4,62,1,62
+0.95,2,representatives,Learned,118,0,1,1,184,167,185
+0.95,2,representatives,Acquired image,116,0,1,9,56,1,56
+0.95,2,representatives,Restoration-only pool,116,0,1,0,19,4,19
+0.95,2,representatives,Smoothed bicubic,116,0,1,3,53,1,53
+0.95,2,representatives,Sharpened bicubic,116,0,1,10,71,2,71
+0.95,2,without development links,All-action policy,116,0,1,0,16,2,16
+0.95,2,without development links,Bicubic,116,0,1,8,51,1,51
+0.95,2,without development links,Bilinear,116,0,1,3,52,1,52
+0.95,2,without development links,Learned,118,0,1,0,166,151,166
+0.95,2,without development links,Acquired image,116,0,1,7,48,1,48
+0.95,2,without development links,Restoration-only pool,116,0,1,0,16,2,16
+0.95,2,without development links,Smoothed bicubic,116,0,1,2,45,1,45
+0.95,2,without development links,Sharpened bicubic,116,0,1,9,61,2,61
+0.95,2,without groups in both roles,All-action policy,116,0,1,0,18,3,18
+0.95,2,without groups in both roles,Bicubic,116,0,1,9,59,1,59
+0.95,2,without groups in both roles,Bilinear,116,0,1,3,59,1,59
+0.95,2,without groups in both roles,Learned,118,0,1,0,180,164,180
+0.95,2,without groups in both roles,Acquired image,116,0,1,8,54,1,54
+0.95,2,without groups in both roles,Restoration-only pool,116,0,1,0,18,3,18
+0.95,2,without groups in both roles,Smoothed bicubic,116,0,1,2,51,1,51
+0.95,2,without groups in both roles,Sharpened bicubic,116,0,1,10,68,2,68
+0.95,2,without either,All-action policy,116,0,1,0,16,2,16
+0.95,2,without either,Bicubic,116,0,1,8,51,1,51
+0.95,2,without either,Bilinear,116,0,1,3,52,1,52
+0.95,2,without either,Learned,118,0,1,0,165,150,165
+0.95,2,without either,Acquired image,116,0,1,7,48,1,48
+0.95,2,without either,Restoration-only pool,116,0,1,0,16,2,16
+0.95,2,without either,Smoothed bicubic,116,0,1,2,45,1,45
+0.95,2,without either,Sharpened bicubic,116,0,1,9,60,2,60
+0.95,2,"without either, representatives",All-action policy,116,0,1,0,16,2,16
+0.95,2,"without either, representatives",Bicubic,116,0,1,8,51,1,51
+0.95,2,"without either, representatives",Bilinear,116,0,1,3,52,1,52
+0.95,2,"without either, representatives",Learned,118,0,1,0,163,148,163
+0.95,2,"without either, representatives",Acquired image,116,0,1,7,48,1,48
+0.95,2,"without either, representatives",Restoration-only pool,116,0,1,0,16,2,16
+0.95,2,"without either, representatives",Smoothed bicubic,116,0,1,2,45,1,45
+0.95,2,"without either, representatives",Sharpened bicubic,116,0,1,9,60,2,60
+0.98,3,original,All-action policy,116,1,2,18,145,10,156
+0.98,3,original,Bicubic,116,0,1,5,77,0,88
+0.98,3,original,Bilinear,116,0,1,10,90,0,99
+0.98,3,original,Learned,118,0,1,0,37,5,37
+0.98,3,original,Acquired image,116,0,1,3,51,0,59
+0.98,3,original,Restoration-only pool,116,1,2,16,144,10,155
+0.98,3,original,Smoothed bicubic,116,0,1,8,73,0,81
+0.98,3,original,Sharpened bicubic,116,19,20,7,102,1,112
+0.98,3,representatives,All-action policy,116,1,2,18,145,10,145
+0.98,3,representatives,Bicubic,116,0,1,5,77,0,77
+0.98,3,representatives,Bilinear,116,0,1,10,90,0,90
+0.98,3,representatives,Learned,118,0,1,0,37,5,37
+0.98,3,representatives,Acquired image,116,0,1,3,51,0,51
+0.98,3,representatives,Restoration-only pool,116,1,2,16,144,10,144
+0.98,3,representatives,Smoothed bicubic,116,0,1,8,73,0,73
+0.98,3,representatives,Sharpened bicubic,116,19,20,7,102,1,102
+0.98,3,without development links,All-action policy,116,1,2,18,144,10,144
+0.98,3,without development links,Bicubic,116,0,1,5,76,0,76
+0.98,3,without development links,Bilinear,116,0,1,10,90,0,90
+0.98,3,without development links,Learned,118,0,1,0,37,5,37
+0.98,3,without development links,Acquired image,116,0,1,3,51,0,51
+0.98,3,without development links,Restoration-only pool,116,1,2,16,143,10,143
+0.98,3,without development links,Smoothed bicubic,116,0,1,8,73,0,73
+0.98,3,without development links,Sharpened bicubic,116,19,20,7,101,1,101
+0.98,3,without groups in both roles,All-action policy,116,1,2,18,144,10,144
+0.98,3,without groups in both roles,Bicubic,116,0,1,5,76,0,76
+0.98,3,without groups in both roles,Bilinear,116,0,1,10,90,0,90
+0.98,3,without groups in both roles,Learned,118,0,1,0,37,5,37
+0.98,3,without groups in both roles,Acquired image,116,0,1,3,51,0,51
+0.98,3,without groups in both roles,Restoration-only pool,116,1,2,16,143,10,143
+0.98,3,without groups in both roles,Smoothed bicubic,116,0,1,8,73,0,73
+0.98,3,without groups in both roles,Sharpened bicubic,116,19,20,7,101,1,101
+0.98,3,without either,All-action policy,116,1,2,18,144,10,144
+0.98,3,without either,Bicubic,116,0,1,5,76,0,76
+0.98,3,without either,Bilinear,116,0,1,10,90,0,90
+0.98,3,without either,Learned,118,0,1,0,37,5,37
+0.98,3,without either,Acquired image,116,0,1,3,51,0,51
+0.98,3,without either,Restoration-only pool,116,1,2,16,143,10,143
+0.98,3,without either,Smoothed bicubic,116,0,1,8,73,0,73
+0.98,3,without either,Sharpened bicubic,116,19,20,7,101,1,101
+0.98,3,"without either, representatives",All-action policy,116,1,2,18,144,10,144
+0.98,3,"without either, representatives",Bicubic,116,0,1,5,76,0,76
+0.98,3,"without either, representatives",Bilinear,116,0,1,10,90,0,90
+0.98,3,"without either, representatives",Learned,118,0,1,0,37,5,37
+0.98,3,"without either, representatives",Acquired image,116,0,1,3,51,0,51
+0.98,3,"without either, representatives",Restoration-only pool,116,1,2,16,143,10,143
+0.98,3,"without either, representatives",Smoothed bicubic,116,0,1,8,73,0,73
+0.98,3,"without either, representatives",Sharpened bicubic,116,19,20,7,101,1,101
+0.95,3,original,All-action policy,116,1,2,18,145,10,156
+0.95,3,original,Bicubic,116,0,1,5,77,0,88
+0.95,3,original,Bilinear,116,0,1,10,90,0,99
+0.95,3,original,Learned,118,0,1,0,37,5,37
+0.95,3,original,Acquired image,116,0,1,3,51,0,59
+0.95,3,original,Restoration-only pool,116,1,2,16,144,10,155
+0.95,3,original,Smoothed bicubic,116,0,1,8,73,0,81
+0.95,3,original,Sharpened bicubic,116,19,20,7,102,1,112
+0.95,3,representatives,All-action policy,116,1,2,8,82,6,82
+0.95,3,representatives,Bicubic,116,0,1,1,44,0,44
+0.95,3,representatives,Bilinear,116,0,1,4,48,0,48
+0.95,3,representatives,Learned,118,0,1,0,16,2,16
+0.95,3,representatives,Acquired image,116,0,1,2,34,0,34
+0.95,3,representatives,Restoration-only pool,116,1,2,7,81,6,81
+0.95,3,representatives,Smoothed bicubic,116,0,1,4,42,0,42
+0.95,3,representatives,Sharpened bicubic,116,1,2,1,42,1,42
+0.95,3,without development links,All-action policy,116,0,1,1,48,2,48
+0.95,3,without development links,Bicubic,116,0,1,1,40,0,40
+0.95,3,without development links,Bilinear,116,0,1,3,43,0,43
+0.95,3,without development links,Learned,118,0,1,0,10,2,10
+0.95,3,without development links,Acquired image,116,0,1,2,30,0,30
+0.95,3,without development links,Restoration-only pool,116,0,1,1,47,2,47
+0.95,3,without development links,Smoothed bicubic,116,0,1,3,37,0,37
+0.95,3,without development links,Sharpened bicubic,116,0,1,1,42,1,42
+0.95,3,without groups in both roles,All-action policy,116,1,2,7,79,6,79
+0.95,3,without groups in both roles,Bicubic,116,0,1,1,42,0,42
+0.95,3,without groups in both roles,Bilinear,116,0,1,4,46,0,46
+0.95,3,without groups in both roles,Learned,118,0,1,0,16,2,16
+0.95,3,without groups in both roles,Acquired image,116,0,1,2,32,0,32
+0.95,3,without groups in both roles,Restoration-only pool,116,0,1,2,56,2,56
+0.95,3,without groups in both roles,Smoothed bicubic,116,0,1,4,40,0,40
+0.95,3,without groups in both roles,Sharpened bicubic,116,1,2,1,40,1,40
+0.95,3,without either,All-action policy,116,0,1,1,48,2,48
+0.95,3,without either,Bicubic,116,0,1,1,40,0,40
+0.95,3,without either,Bilinear,116,0,1,3,43,0,43
+0.95,3,without either,Learned,118,0,1,0,10,2,10
+0.95,3,without either,Acquired image,116,0,1,2,30,0,30
+0.95,3,without either,Restoration-only pool,116,0,1,1,47,2,47
+0.95,3,without either,Smoothed bicubic,116,0,1,3,37,0,37
+0.95,3,without either,Sharpened bicubic,116,0,1,1,42,1,42
+0.95,3,"without either, representatives",All-action policy,116,0,1,1,48,2,48
+0.95,3,"without either, representatives",Bicubic,116,0,1,1,40,0,40
+0.95,3,"without either, representatives",Bilinear,116,0,1,3,43,0,43
+0.95,3,"without either, representatives",Learned,118,0,1,0,10,2,10
+0.95,3,"without either, representatives",Acquired image,116,0,1,2,30,0,30
+0.95,3,"without either, representatives",Restoration-only pool,116,0,1,1,47,2,47
+0.95,3,"without either, representatives",Smoothed bicubic,116,0,1,3,37,0,37
+0.95,3,"without either, representatives",Sharpened bicubic,116,0,1,1,42,1,42
+0.98,4,original,All-action policy,116,12,13,1,40,0,48
+0.98,4,original,Bicubic,116,0,1,1,35,0,43
+0.98,4,original,Bilinear,116,5,6,8,105,3,113
+0.98,4,original,Learned,116,0,1,3,71,6,79
+0.98,4,original,Acquired image,118,19,20,10,87,1,95
+0.98,4,original,Restoration-only pool,116,13,14,6,107,8,115
+0.98,4,original,Smoothed bicubic,116,1,2,3,67,2,75
+0.98,4,original,Sharpened bicubic,116,0,1,2,77,5,85
+0.98,4,representatives,All-action policy,116,12,13,1,40,0,40
+0.98,4,representatives,Bicubic,116,0,1,1,35,0,35
+0.98,4,representatives,Bilinear,116,5,6,8,105,3,105
+0.98,4,representatives,Learned,116,0,1,3,71,6,71
+0.98,4,representatives,Acquired image,118,19,20,10,87,1,87
+0.98,4,representatives,Restoration-only pool,116,10,11,6,110,8,110
+0.98,4,representatives,Smoothed bicubic,116,1,2,3,67,2,67
+0.98,4,representatives,Sharpened bicubic,116,0,1,2,77,5,77
+0.98,4,without development links,All-action policy,116,12,13,1,40,0,40
+0.98,4,without development links,Bicubic,116,0,1,1,35,0,35
+0.98,4,without development links,Bilinear,116,5,6,8,105,3,105
+0.98,4,without development links,Learned,116,0,1,3,71,6,71
+0.98,4,without development links,Acquired image,118,19,20,10,87,1,87
+0.98,4,without development links,Restoration-only pool,116,10,11,6,110,8,110
+0.98,4,without development links,Smoothed bicubic,116,1,2,3,67,2,67
+0.98,4,without development links,Sharpened bicubic,116,0,1,2,77,5,77
+0.98,4,without groups in both roles,All-action policy,116,12,13,1,40,0,40
+0.98,4,without groups in both roles,Bicubic,116,0,1,1,35,0,35
+0.98,4,without groups in both roles,Bilinear,116,5,6,8,105,3,105
+0.98,4,without groups in both roles,Learned,116,0,1,3,71,6,71
+0.98,4,without groups in both roles,Acquired image,118,19,20,10,87,1,87
+0.98,4,without groups in both roles,Restoration-only pool,116,10,11,6,110,8,110
+0.98,4,without groups in both roles,Smoothed bicubic,116,1,2,3,67,2,67
+0.98,4,without groups in both roles,Sharpened bicubic,116,0,1,2,77,5,77
+0.98,4,without either,All-action policy,116,12,13,1,40,0,40
+0.98,4,without either,Bicubic,116,0,1,1,35,0,35
+0.98,4,without either,Bilinear,116,5,6,8,105,3,105
+0.98,4,without either,Learned,116,0,1,3,71,6,71
+0.98,4,without either,Acquired image,118,19,20,10,87,1,87
+0.98,4,without either,Restoration-only pool,116,10,11,6,110,8,110
+0.98,4,without either,Smoothed bicubic,116,1,2,3,67,2,67
+0.98,4,without either,Sharpened bicubic,116,0,1,2,77,5,77
+0.98,4,"without either, representatives",All-action policy,116,12,13,1,40,0,40
+0.98,4,"without either, representatives",Bicubic,116,0,1,1,35,0,35
+0.98,4,"without either, representatives",Bilinear,116,5,6,8,105,3,105
+0.98,4,"without either, representatives",Learned,116,0,1,3,71,6,71
+0.98,4,"without either, representatives",Acquired image,118,19,20,10,87,1,87
+0.98,4,"without either, representatives",Restoration-only pool,116,10,11,6,110,8,110
+0.98,4,"without either, representatives",Smoothed bicubic,116,1,2,3,67,2,67
+0.98,4,"without either, representatives",Sharpened bicubic,116,0,1,2,77,5,77
+0.95,4,original,All-action policy,116,12,13,1,40,0,48
+0.95,4,original,Bicubic,116,0,1,1,35,0,43
+0.95,4,original,Bilinear,116,5,6,8,105,3,113
+0.95,4,original,Learned,116,0,1,3,71,6,79
+0.95,4,original,Acquired image,118,19,20,10,87,1,95
+0.95,4,original,Restoration-only pool,116,13,14,6,107,8,115
+0.95,4,original,Smoothed bicubic,116,1,2,3,67,2,75
+0.95,4,original,Sharpened bicubic,116,0,1,2,77,5,85
+0.95,4,representatives,All-action policy,116,0,1,5,89,8,89
+0.95,4,representatives,Bicubic,116,0,1,0,13,0,13
+0.95,4,representatives,Bilinear,116,0,1,1,37,2,37
+0.95,4,representatives,Learned,116,0,1,1,41,6,41
+0.95,4,representatives,Acquired image,118,0,1,0,34,1,34
+0.95,4,representatives,Restoration-only pool,116,0,1,5,87,9,87
+0.95,4,representatives,Smoothed bicubic,116,0,1,2,40,2,40
+0.95,4,representatives,Sharpened bicubic,116,0,1,1,47,5,47
+0.95,4,without development links,All-action policy,116,0,1,3,76,8,76
+0.95,4,without development links,Bicubic,116,0,1,0,11,0,11
+0.95,4,without development links,Bilinear,116,0,1,1,30,2,30
+0.95,4,without development links,Learned,116,0,1,0,34,5,34
+0.95,4,without development links,Acquired image,118,0,1,0,28,1,28
+0.95,4,without development links,Restoration-only pool,116,0,1,3,75,9,75
+0.95,4,without development links,Smoothed bicubic,116,0,1,1,33,2,33
+0.95,4,without development links,Sharpened bicubic,116,0,1,1,39,5,39
+0.95,4,without groups in both roles,All-action policy,116,0,1,4,84,8,84
+0.95,4,without groups in both roles,Bicubic,116,0,1,0,12,0,12
+0.95,4,without groups in both roles,Bilinear,116,0,1,1,36,2,36
+0.95,4,without groups in both roles,Learned,116,0,1,1,40,6,40
+0.95,4,without groups in both roles,Acquired image,118,0,1,0,33,1,33
+0.95,4,without groups in both roles,Restoration-only pool,116,0,1,4,82,9,82
+0.95,4,without groups in both roles,Smoothed bicubic,116,0,1,2,39,2,39
+0.95,4,without groups in both roles,Sharpened bicubic,116,0,1,1,45,5,45
+0.95,4,without either,All-action policy,116,0,1,3,75,8,75
+0.95,4,without either,Bicubic,116,0,1,0,11,0,11
+0.95,4,without either,Bilinear,116,0,1,1,30,2,30
+0.95,4,without either,Learned,116,0,1,0,34,5,34
+0.95,4,without either,Acquired image,118,0,1,0,28,1,28
+0.95,4,without either,Restoration-only pool,116,0,1,3,74,9,74
+0.95,4,without either,Smoothed bicubic,116,0,1,1,33,2,33
+0.95,4,without either,Sharpened bicubic,116,0,1,1,38,5,38
+0.95,4,"without either, representatives",All-action policy,116,0,1,3,75,8,75
+0.95,4,"without either, representatives",Bicubic,116,0,1,0,11,0,11
+0.95,4,"without either, representatives",Bilinear,116,0,1,1,30,2,30
+0.95,4,"without either, representatives",Learned,116,0,1,0,34,5,34
+0.95,4,"without either, representatives",Acquired image,118,0,1,0,28,1,28
+0.95,4,"without either, representatives",Restoration-only pool,116,0,1,3,74,9,74
+0.95,4,"without either, representatives",Smoothed bicubic,116,0,1,1,33,2,33
+0.95,4,"without either, representatives",Sharpened bicubic,116,0,1,1,38,5,38
+0.98,5,original,All-action policy,118,36,37,0,30,0,30
+0.98,5,original,Bicubic,116,30,31,0,26,0,34
+0.98,5,original,Bilinear,116,18,19,7,106,3,114
+0.98,5,original,Learned,118,0,1,0,15,7,17
+0.98,5,original,Acquired image,118,31,32,0,31,0,31
+0.98,5,original,Restoration-only pool,118,33,34,0,30,0,30
+0.98,5,original,Smoothed bicubic,116,26,27,9,114,4,122
+0.98,5,original,Sharpened bicubic,118,28,29,9,119,3,127
+0.98,5,representatives,All-action policy,118,36,37,0,30,0,30
+0.98,5,representatives,Bicubic,116,30,31,0,26,0,26
+0.98,5,representatives,Bilinear,116,18,19,7,106,3,106
+0.98,5,representatives,Learned,118,0,1,0,15,7,15
+0.98,5,representatives,Acquired image,118,31,32,0,31,0,31
+0.98,5,representatives,Restoration-only pool,118,33,34,0,30,0,30
+0.98,5,representatives,Smoothed bicubic,116,26,27,9,114,4,114
+0.98,5,representatives,Sharpened bicubic,118,28,29,9,119,3,119
+0.98,5,without development links,All-action policy,118,36,37,0,30,0,30
+0.98,5,without development links,Bicubic,116,30,31,0,26,0,26
+0.98,5,without development links,Bilinear,116,18,19,7,106,3,106
+0.98,5,without development links,Learned,118,0,1,0,15,7,15
+0.98,5,without development links,Acquired image,118,31,32,0,31,0,31
+0.98,5,without development links,Restoration-only pool,118,33,34,0,30,0,30
+0.98,5,without development links,Smoothed bicubic,116,26,27,9,114,4,114
+0.98,5,without development links,Sharpened bicubic,118,28,29,9,119,3,119
+0.98,5,without groups in both roles,All-action policy,118,36,37,0,30,0,30
+0.98,5,without groups in both roles,Bicubic,116,30,31,0,26,0,26
+0.98,5,without groups in both roles,Bilinear,116,18,19,7,106,3,106
+0.98,5,without groups in both roles,Learned,118,0,1,0,15,7,15
+0.98,5,without groups in both roles,Acquired image,118,31,32,0,31,0,31
+0.98,5,without groups in both roles,Restoration-only pool,118,33,34,0,30,0,30
+0.98,5,without groups in both roles,Smoothed bicubic,116,26,27,9,114,4,114
+0.98,5,without groups in both roles,Sharpened bicubic,118,28,29,9,119,3,119
+0.98,5,without either,All-action policy,118,36,37,0,30,0,30
+0.98,5,without either,Bicubic,116,30,31,0,26,0,26
+0.98,5,without either,Bilinear,116,18,19,7,106,3,106
+0.98,5,without either,Learned,118,0,1,0,15,7,15
+0.98,5,without either,Acquired image,118,31,32,0,31,0,31
+0.98,5,without either,Restoration-only pool,118,33,34,0,30,0,30
+0.98,5,without either,Smoothed bicubic,116,26,27,9,114,4,114
+0.98,5,without either,Sharpened bicubic,118,28,29,9,119,3,119
+0.98,5,"without either, representatives",All-action policy,118,36,37,0,30,0,30
+0.98,5,"without either, representatives",Bicubic,116,30,31,0,26,0,26
+0.98,5,"without either, representatives",Bilinear,116,18,19,7,106,3,106
+0.98,5,"without either, representatives",Learned,118,0,1,0,15,7,15
+0.98,5,"without either, representatives",Acquired image,118,31,32,0,31,0,31
+0.98,5,"without either, representatives",Restoration-only pool,118,33,34,0,30,0,30
+0.98,5,"without either, representatives",Smoothed bicubic,116,26,27,9,114,4,114
+0.98,5,"without either, representatives",Sharpened bicubic,118,28,29,9,119,3,119
+0.95,5,original,All-action policy,118,36,37,0,30,0,30
+0.95,5,original,Bicubic,116,30,31,0,26,0,34
+0.95,5,original,Bilinear,116,18,19,7,106,3,114
+0.95,5,original,Learned,118,0,1,0,15,7,17
+0.95,5,original,Acquired image,118,31,32,0,31,0,31
+0.95,5,original,Restoration-only pool,118,33,34,0,30,0,30
+0.95,5,original,Smoothed bicubic,116,26,27,9,114,4,122
+0.95,5,original,Sharpened bicubic,118,28,29,9,119,3,127
+0.95,5,representatives,All-action policy,118,14,15,0,31,0,31
+0.95,5,representatives,Bicubic,116,3,4,1,56,2,56
+0.95,5,representatives,Bilinear,116,0,1,3,66,2,66
+0.95,5,representatives,Learned,118,0,1,0,6,3,6
+0.95,5,representatives,Acquired image,118,3,4,0,44,1,44
+0.95,5,representatives,Restoration-only pool,118,12,13,0,31,0,31
+0.95,5,representatives,Smoothed bicubic,116,0,1,4,73,3,73
+0.95,5,representatives,Sharpened bicubic,118,12,13,0,30,0,30
+0.95,5,without development links,All-action policy,118,5,6,0,56,2,56
+0.95,5,without development links,Bicubic,116,0,1,1,51,2,51
+0.95,5,without development links,Bilinear,116,0,1,2,56,2,56
+0.95,5,without development links,Learned,118,0,1,0,4,1,4
+0.95,5,without development links,Acquired image,118,1,2,0,38,1,38
+0.95,5,without development links,Restoration-only pool,118,4,5,0,54,2,54
+0.95,5,without development links,Smoothed bicubic,116,0,1,3,62,3,62
+0.95,5,without development links,Sharpened bicubic,118,0,1,2,67,3,67
+0.95,5,without groups in both roles,All-action policy,118,14,15,0,30,0,30
+0.95,5,without groups in both roles,Bicubic,116,0,1,1,56,2,56
+0.95,5,without groups in both roles,Bilinear,116,4,5,0,56,2,56
+0.95,5,without groups in both roles,Learned,118,0,1,0,4,1,4
+0.95,5,without groups in both roles,Acquired image,118,3,4,0,43,1,43
+0.95,5,without groups in both roles,Restoration-only pool,118,12,13,0,30,0,30
+0.95,5,without groups in both roles,Smoothed bicubic,116,1,2,3,67,3,67
+0.95,5,without groups in both roles,Sharpened bicubic,118,6,7,0,44,1,44
+0.95,5,without either,All-action policy,118,5,6,0,55,2,55
+0.95,5,without either,Bicubic,116,0,1,1,50,2,50
+0.95,5,without either,Bilinear,116,0,1,2,56,2,56
+0.95,5,without either,Learned,118,0,1,0,4,1,4
+0.95,5,without either,Acquired image,118,1,2,0,38,1,38
+0.95,5,without either,Restoration-only pool,118,1,2,0,56,2,56
+0.95,5,without either,Smoothed bicubic,116,0,1,3,62,3,62
+0.95,5,without either,Sharpened bicubic,118,0,1,2,66,3,66
+0.95,5,"without either, representatives",All-action policy,118,5,6,0,55,2,55
+0.95,5,"without either, representatives",Bicubic,116,0,1,1,50,2,50
+0.95,5,"without either, representatives",Bilinear,116,0,1,2,56,2,56
+0.95,5,"without either, representatives",Learned,118,0,1,0,4,1,4
+0.95,5,"without either, representatives",Acquired image,118,1,2,0,38,1,38
+0.95,5,"without either, representatives",Restoration-only pool,118,1,2,0,56,2,56
+0.95,5,"without either, representatives",Smoothed bicubic,116,0,1,3,62,3,62
+0.95,5,"without either, representatives",Sharpened bicubic,118,0,1,2,66,3,66

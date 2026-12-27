@@ -1,0 +1,7 @@
+{
+ "evaluations": 6570,
+ "pixel_counts_equal": 4773,
+ "of_these_component_number_differs": 15,
+ "component_number_differs_in_all": 360,
+ "largest_difference": 5
+}

@@ -1,0 +1,12 @@
+{
+ "images": 446,
+ "nominal input rebuilt bit for bit": "every image and evaluation, or the run stops",
+ "largest_change_by_rounding": 0.0019607841968536377,
+ "half_a_grey_level": 0.00196078431372549,
+ "repetitions_with_identical_records": {
+  "present_float = nominal": 5,
+  "absent_q30 = jpeg30": 5,
+  "absent_q50 = jpeg50": 5,
+  "absent_q70 = jpeg70": 5
+ }
+}

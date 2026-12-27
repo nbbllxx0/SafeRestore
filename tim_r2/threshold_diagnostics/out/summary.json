@@ -1,0 +1,351 @@
+{
+ "quartile_cut_points_pixels": {
+  "carinthia_s": [
+   150.0,
+   933.0,
+   1594.0
+  ],
+  "kolektor_sdd2": [
+   986.5,
+   2184.0,
+   5056.75
+  ]
+ },
+ "decision": {
+  "strata": 12,
+  "estimable": 12,
+  "at_or_above_0.95": 6,
+  "strong_concordance": false,
+  "by_stratum": {
+   "carinthia_s/raw_nearest": "2066/2066 = 1.0000 [1.0000, 1.0000], 530 images; below floor but retained 1706/2274",
+   "carinthia_s/bilinear": "2177/2177 = 1.0000 [1.0000, 1.0000], 558 images; below floor but retained 1605/2163",
+   "carinthia_s/bicubic": "2109/2109 = 1.0000 [1.0000, 1.0000], 543 images; below floor but retained 1724/2231",
+   "carinthia_s/smooth_bicubic": "2197/2197 = 1.0000 [1.0000, 1.0000], 567 images; below floor but retained 1628/2143",
+   "carinthia_s/unsharp_bicubic": "2089/2089 = 1.0000 [1.0000, 1.0000], 534 images; below floor but retained 1775/2251",
+   "carinthia_s/learned": "4022/4076 = 0.9868 [0.9804, 0.9917], 848 images; below floor but retained 113/264",
+   "kolektor_sdd2/raw_nearest": "620/715 = 0.8671 [0.8225, 0.9092], 157 images; below floor but retained 191/380",
+   "kolektor_sdd2/bilinear": "635/735 = 0.8639 [0.8183, 0.9070], 160 images; below floor but retained 175/360",
+   "kolektor_sdd2/bicubic": "618/721 = 0.8571 [0.8103, 0.9001], 158 images; below floor but retained 183/374",
+   "kolektor_sdd2/smooth_bicubic": "624/731 = 0.8536 [0.8062, 0.8978], 158 images; below floor but retained 182/364",
+   "kolektor_sdd2/unsharp_bicubic": "606/704 = 0.8608 [0.8133, 0.9044], 155 images; below floor but retained 189/391",
+   "kolektor_sdd2/learned": "640/739 = 0.8660 [0.8194, 0.9097], 165 images; below floor but retained 163/356"
+  }
+ },
+ "by_repetition_at_0.25": {
+  "carinthia_s": {
+   "strata": 30,
+   "estimable": 30,
+   "at_or_above_0.95": 30,
+   "lowest": 0.962287104622871,
+   "highest": 1.0,
+   "lowest_exact_lower_limit": 0.9468945126609448
+  },
+  "kolektor_sdd2": {
+   "strata": 30,
+   "estimable": 30,
+   "at_or_above_0.95": 0,
+   "lowest": 0.7605633802816901,
+   "highest": 0.9183673469387755,
+   "lowest_exact_lower_limit": 0.6818069274419432
+  }
+ },
+ "unsupported_strata": {
+  "all": 355,
+  "of": 2410,
+  "primary_at_0.25_domain_action": 0,
+  "primary_at_0.25_by_quartile": 0,
+  "primary_at_0.25_by_repetition": 0,
+  "outside_primary_at_0.25": 37
+ },
+ "single_component": {
+  "carinthia_s/detector validation": {
+   "images": 416,
+   "with_one_component": 387,
+   "share": 0.9302884615384616,
+   "most_components": 6
+  },
+  "carinthia_s/qualification+test": {
+   "images": 868,
+   "with_one_component": 794,
+   "share": 0.9147465437788018,
+   "most_components": 42
+  },
+  "carinthia_s/rare-class shift": {
+   "images": 67,
+   "with_one_component": 15,
+   "share": 0.22388059701492538,
+   "most_components": 16
+  },
+  "kolektor_sdd2/detector validation": {
+   "images": 49,
+   "with_one_component": 42,
+   "share": 0.8571428571428571,
+   "most_components": 3
+  },
+  "kolektor_sdd2/qualification+test": {
+   "images": 219,
+   "with_one_component": 202,
+   "share": 0.9223744292237442,
+   "most_components": 3
+  }
+ },
+ "iou_bound": {
+  "single_component_rows": 43200,
+  "rows_with_iou_above_recall": 0,
+  "rows_passing_0.25_without_overlap": 0
+ },
+ "false_positive_rate_lowest_highest_repetition": {
+  "carinthia_s/detector validation/bicubic/strict": [
+   0.000129,
+   0.000421
+  ],
+  "carinthia_s/detector validation/bilinear/strict": [
+   0.000158,
+   0.000405
+  ],
+  "carinthia_s/detector validation/learned/strict": [
+   0.00176,
+   0.00532
+  ],
+  "carinthia_s/detector validation/raw_nearest/strict": [
+   0.000118,
+   0.000424
+  ],
+  "carinthia_s/detector validation/smooth_bicubic/strict": [
+   0.000162,
+   0.000415
+  ],
+  "carinthia_s/detector validation/undegraded image/strict": [
+   0.001,
+   0.001
+  ],
+  "carinthia_s/detector validation/unsharp_bicubic/strict": [
+   0.000112,
+   0.000454
+  ],
+  "carinthia_s/qualification/bicubic/strict": [
+   0.000173,
+   0.000442
+  ],
+  "carinthia_s/qualification/bilinear/strict": [
+   0.000208,
+   0.000407
+  ],
+  "carinthia_s/qualification/learned/strict": [
+   0.0018,
+   0.00532
+  ],
+  "carinthia_s/qualification/raw_nearest/strict": [
+   0.000167,
+   0.000447
+  ],
+  "carinthia_s/qualification/smooth_bicubic/strict": [
+   0.000207,
+   0.00042
+  ],
+  "carinthia_s/qualification/undegraded image/strict": [
+   0.000884,
+   0.00103
+  ],
+  "carinthia_s/qualification/unsharp_bicubic/strict": [
+   0.000156,
+   0.000492
+  ],
+  "carinthia_s/test/bicubic/strict": [
+   0.000178,
+   0.000584
+  ],
+  "carinthia_s/test/bilinear/strict": [
+   0.000211,
+   0.000559
+  ],
+  "carinthia_s/test/learned/strict": [
+   0.00204,
+   0.00581
+  ],
+  "carinthia_s/test/raw_nearest/strict": [
+   0.000169,
+   0.0006
+  ],
+  "carinthia_s/test/smooth_bicubic/strict": [
+   0.000213,
+   0.000569
+  ],
+  "carinthia_s/test/undegraded image/strict": [
+   0.00102,
+   0.0012
+  ],
+  "carinthia_s/test/unsharp_bicubic/strict": [
+   0.000155,
+   0.000631
+  ],
+  "kolektor_sdd2/detector validation/bicubic/strict": [
+   0.000628,
+   0.000929
+  ],
+  "kolektor_sdd2/detector validation/bicubic/tolerant": [
+   0.000254,
+   0.000446
+  ],
+  "kolektor_sdd2/detector validation/bilinear/strict": [
+   0.000681,
+   0.0011
+  ],
+  "kolektor_sdd2/detector validation/bilinear/tolerant": [
+   0.000292,
+   0.000615
+  ],
+  "kolektor_sdd2/detector validation/learned/strict": [
+   0.000809,
+   0.00208
+  ],
+  "kolektor_sdd2/detector validation/learned/tolerant": [
+   0.000407,
+   0.00163
+  ],
+  "kolektor_sdd2/detector validation/raw_nearest/strict": [
+   0.000621,
+   0.000893
+  ],
+  "kolektor_sdd2/detector validation/raw_nearest/tolerant": [
+   0.000258,
+   0.000503
+  ],
+  "kolektor_sdd2/detector validation/smooth_bicubic/strict": [
+   0.000663,
+   0.00106
+  ],
+  "kolektor_sdd2/detector validation/smooth_bicubic/tolerant": [
+   0.000276,
+   0.000567
+  ],
+  "kolektor_sdd2/detector validation/undegraded image/strict": [
+   0.001,
+   0.001
+  ],
+  "kolektor_sdd2/detector validation/undegraded image/tolerant": [
+   0.00046,
+   0.000567
+  ],
+  "kolektor_sdd2/detector validation/unsharp_bicubic/strict": [
+   0.000575,
+   0.00081
+  ],
+  "kolektor_sdd2/detector validation/unsharp_bicubic/tolerant": [
+   0.000204,
+   0.000419
+  ],
+  "kolektor_sdd2/qualification/bicubic/strict": [
+   0.000742,
+   0.00106
+  ],
+  "kolektor_sdd2/qualification/bicubic/tolerant": [
+   0.000244,
+   0.000585
+  ],
+  "kolektor_sdd2/qualification/bilinear/strict": [
+   0.000793,
+   0.00141
+  ],
+  "kolektor_sdd2/qualification/bilinear/tolerant": [
+   0.000284,
+   0.000937
+  ],
+  "kolektor_sdd2/qualification/learned/strict": [
+   0.000914,
+   0.00246
+  ],
+  "kolektor_sdd2/qualification/learned/tolerant": [
+   0.000398,
+   0.00189
+  ],
+  "kolektor_sdd2/qualification/raw_nearest/strict": [
+   0.000767,
+   0.00116
+  ],
+  "kolektor_sdd2/qualification/raw_nearest/tolerant": [
+   0.000279,
+   0.000677
+  ],
+  "kolektor_sdd2/qualification/smooth_bicubic/strict": [
+   0.000764,
+   0.00126
+  ],
+  "kolektor_sdd2/qualification/smooth_bicubic/tolerant": [
+   0.000257,
+   0.00079
+  ],
+  "kolektor_sdd2/qualification/undegraded image/strict": [
+   0.00112,
+   0.00128
+  ],
+  "kolektor_sdd2/qualification/undegraded image/tolerant": [
+   0.000439,
+   0.000726
+  ],
+  "kolektor_sdd2/qualification/unsharp_bicubic/strict": [
+   0.0007,
+   0.000926
+  ],
+  "kolektor_sdd2/qualification/unsharp_bicubic/tolerant": [
+   0.000172,
+   0.000427
+  ],
+  "kolektor_sdd2/test/bicubic/strict": [
+   0.000444,
+   0.000754
+  ],
+  "kolektor_sdd2/test/bicubic/tolerant": [
+   0.000218,
+   0.00052
+  ],
+  "kolektor_sdd2/test/bilinear/strict": [
+   0.000486,
+   0.000933
+  ],
+  "kolektor_sdd2/test/bilinear/tolerant": [
+   0.000252,
+   0.000719
+  ],
+  "kolektor_sdd2/test/learned/strict": [
+   0.000599,
+   0.00234
+  ],
+  "kolektor_sdd2/test/learned/tolerant": [
+   0.000356,
+   0.00204
+  ],
+  "kolektor_sdd2/test/raw_nearest/strict": [
+   0.000441,
+   0.000796
+  ],
+  "kolektor_sdd2/test/raw_nearest/tolerant": [
+   0.000222,
+   0.000575
+  ],
+  "kolektor_sdd2/test/smooth_bicubic/strict": [
+   0.000471,
+   0.000845
+  ],
+  "kolektor_sdd2/test/smooth_bicubic/tolerant": [
+   0.000238,
+   0.000571
+  ],
+  "kolektor_sdd2/test/undegraded image/strict": [
+   0.000677,
+   0.000916
+  ],
+  "kolektor_sdd2/test/undegraded image/tolerant": [
+   0.000384,
+   0.000623
+  ],
+  "kolektor_sdd2/test/unsharp_bicubic/strict": [
+   0.00041,
+   0.000734
+  ],
+  "kolektor_sdd2/test/unsharp_bicubic/tolerant": [
+   0.000159,
+   0.000493
+  ]
+ }
+}

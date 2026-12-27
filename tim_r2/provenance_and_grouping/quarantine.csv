@@ -1,0 +1,93 @@
+sample_id,label,component_098,component_size,link_to_non_reserved,steps,directly_linked_non_reserved,non_reserved_in_component,their_reported_roles
+0024e071a0d547ac8d261f496de039b3,3,4,30,direct,1,5,17,calibration 1; test 4; train 12
+04d7633633d14cf890619f97449c1fb0,6,7,195,direct,1,78,129,calibration 23; detector_val 9; test 14; train 83
+0c8af9b8e62f4cb498392e806236e5e0,6,7,195,direct,1,76,129,calibration 23; detector_val 9; test 14; train 83
+0ee653a4f5434716a1de5efd6c2723fc,6,7,195,direct,1,5,129,calibration 23; detector_val 9; test 14; train 83
+11a0a133f9be4271808df2c098c6fbef,3,4,30,direct,1,2,17,calibration 1; test 4; train 12
+1400ca17a643423eaa706c16f1799881,6,7,195,direct,1,89,129,calibration 23; detector_val 9; test 14; train 83
+16e3b35528f94e4c81fa84871f873057,6,7,195,direct,1,80,129,calibration 23; detector_val 9; test 14; train 83
+19bdf4ef53634627981afe65d8c6e9e8,3,4,30,direct,1,4,17,calibration 1; test 4; train 12
+1ad16dcea4a8456696c9078b934bcc15,6,7,195,direct,1,28,129,calibration 23; detector_val 9; test 14; train 83
+1b942732cf51410fb40a6f78e13993ff,3,4,30,direct,1,1,17,calibration 1; test 4; train 12
+1f4c6982086b4e9a9f40f49fd8b467d8,6,7,195,direct,1,21,129,calibration 23; detector_val 9; test 14; train 83
+2157df93ecfd4f458e8e974f575b1548,3,4,30,direct,1,2,17,calibration 1; test 4; train 12
+239d76cf5529467ca6f254ab9bbd17b0,6,7,195,direct,1,87,129,calibration 23; detector_val 9; test 14; train 83
+266a8e0227a943d3beb7b68d5153a452,6,7,195,direct,1,90,129,calibration 23; detector_val 9; test 14; train 83
+27178f1195704f789f5a6679413297f9,6,7,195,direct,1,89,129,calibration 23; detector_val 9; test 14; train 83
+2ab96952ebb243f791b7fadbb29bf28d,6,7,195,direct,1,84,129,calibration 23; detector_val 9; test 14; train 83
+2c0b76bed65843e6886e747bb16163ef,3,4,30,direct,1,1,17,calibration 1; test 4; train 12
+2f33d7aaa7684ad9a96e21845c8c7126,6,7,195,direct,1,89,129,calibration 23; detector_val 9; test 14; train 83
+2ff8d1029d3a4c258aff8f7738d1d39d,6,7,195,direct,1,37,129,calibration 23; detector_val 9; test 14; train 83
+3387d383ebc44b209225c9732fb57c5a,6,866,6,direct,1,3,3,detector_val 1; train 2
+34de809578a44af193e2650c9f0c588d,6,7,195,direct,1,28,129,calibration 23; detector_val 9; test 14; train 83
+37d61156974c4936b75dd0a760e85417,6,7,195,direct,1,30,129,calibration 23; detector_val 9; test 14; train 83
+39bb56b413014a2d9df5f01e6ad577d2,6,7,195,direct,1,80,129,calibration 23; detector_val 9; test 14; train 83
+416ab4817dda4438af775a6241064c80,6,7,195,direct,1,30,129,calibration 23; detector_val 9; test 14; train 83
+42b97bd57c4f4714a3bebe66f371e08e,6,7,195,direct,1,13,129,calibration 23; detector_val 9; test 14; train 83
+42bbee913ffe4e1aaeb4f704dfb1e7c7,6,7,195,direct,1,86,129,calibration 23; detector_val 9; test 14; train 83
+4380a84094d0462fabcd0ed36153016f,6,7,195,direct,1,88,129,calibration 23; detector_val 9; test 14; train 83
+43d8d11eb97b4e619348c4a79a8110b7,6,7,195,direct,1,90,129,calibration 23; detector_val 9; test 14; train 83
+456283871c304938ba2319531a074510,6,7,195,direct,1,40,129,calibration 23; detector_val 9; test 14; train 83
+4597694c47224a7f9316d7524c043972,6,7,195,direct,1,37,129,calibration 23; detector_val 9; test 14; train 83
+4c4943bf9639447790f204ac01158a68,6,7,195,direct,1,73,129,calibration 23; detector_val 9; test 14; train 83
+4dbfee54149a40d8ab2ce3dee7948a46,3,1294,2,direct,1,1,1,calibration 1
+518889521019455a857729f9f1b9ab7e,6,7,195,direct,1,82,129,calibration 23; detector_val 9; test 14; train 83
+529004b1d3ef4b208884146922534cfe,6,7,195,direct,1,90,129,calibration 23; detector_val 9; test 14; train 83
+58d6a8fce74a4778a6ca0e6cf2ddbe6d,6,7,195,direct,1,90,129,calibration 23; detector_val 9; test 14; train 83
+61b90b63dcb9479c9a7064c07a4d6645,6,7,195,direct,1,78,129,calibration 23; detector_val 9; test 14; train 83
+63da041f0de64cd0a17802ce7d28a6df,6,7,195,direct,1,84,129,calibration 23; detector_val 9; test 14; train 83
+6f93d14d25184c4a9cf4462efb751e9f,3,1871,2,direct,1,1,1,train 1
+730030f08ec34813b2a19ba6e1e5422e,3,4,30,direct,1,2,17,calibration 1; test 4; train 12
+7734aee0f4004a8d9ef4c56a341073a1,6,7,195,direct,1,89,129,calibration 23; detector_val 9; test 14; train 83
+7787cd8a9a0d4aeeb242234207b7ea3b,6,7,195,direct,1,89,129,calibration 23; detector_val 9; test 14; train 83
+79ccf39e51144b95b4a3dc50f611bd98,6,7,195,direct,1,91,129,calibration 23; detector_val 9; test 14; train 83
+7a4e7f02391a49169c2774e4cdc92a0e,6,7,195,direct,1,4,129,calibration 23; detector_val 9; test 14; train 83
+7ade3cb522b9417eb8d26c755849f235,3,2069,2,direct,1,1,1,test 1
+7ebb6d69768c484aa48a4d5e6a3f88af,6,7,195,direct,1,90,129,calibration 23; detector_val 9; test 14; train 83
+80128a65381d4febb98b434b8c2da852,6,7,195,direct,1,90,129,calibration 23; detector_val 9; test 14; train 83
+8382d49e32164cc0b513ce23c6949c04,6,7,195,direct,1,88,129,calibration 23; detector_val 9; test 14; train 83
+85228ffbec764b838b319e42d78ab96e,6,7,195,direct,1,88,129,calibration 23; detector_val 9; test 14; train 83
+8631b03f1c824be2918c370deff952e3,6,438,2,direct,1,1,1,train 1
+8bf7ff957a2340ff9542ecc4443f261b,6,7,195,direct,1,90,129,calibration 23; detector_val 9; test 14; train 83
+91231e76d1044d54a124315e6f71ad60,6,7,195,direct,1,35,129,calibration 23; detector_val 9; test 14; train 83
+931a6b81395a40f2adf0290b31128b22,3,105,4,direct,1,2,3,detector_val 1; train 2
+9397b2ed084b49738c6dfb90db0bcf85,6,7,195,direct,1,27,129,calibration 23; detector_val 9; test 14; train 83
+93edc7845ccc44df8a9d7a9e9d2d49bf,6,7,195,direct,1,85,129,calibration 23; detector_val 9; test 14; train 83
+94ff4618db6b4b6e96f54cf6de7d1538,3,4,30,through other images,2,0,17,calibration 1; test 4; train 12
+957a8c72740e4856b61d38a16114dcfb,3,79,2,direct,1,1,1,train 1
+985d0649d2b04c8a87c3b16f6383ed97,6,7,195,direct,1,19,129,calibration 23; detector_val 9; test 14; train 83
+9aa28dc5f68e4cbc8066134b55e7ed2c,3,1083,2,direct,1,1,1,train 1
+9beccc7d137b436a9eddb4aec101ed55,6,7,195,direct,1,90,129,calibration 23; detector_val 9; test 14; train 83
+9d8760970da24292b321466645711166,3,4,30,direct,1,3,17,calibration 1; test 4; train 12
+9da8fa4203a94025b364100bea0ada2e,6,7,195,direct,1,83,129,calibration 23; detector_val 9; test 14; train 83
+a6805b35d09d4b1ea3f0b1b51de6e32e,6,7,195,direct,1,79,129,calibration 23; detector_val 9; test 14; train 83
+b3f8d816850544e0842fc58c06ff5b58,3,2094,2,direct,1,1,1,train 1
+b4c5a36308f744299ac0630934c02588,6,866,6,direct,1,2,3,detector_val 1; train 2
+b716c9abfa8c4fb99cb2a0ba56ca1c98,6,7,195,direct,1,87,129,calibration 23; detector_val 9; test 14; train 83
+bc1dc8bbaf30474d92864269d239ac10,6,7,195,direct,1,70,129,calibration 23; detector_val 9; test 14; train 83
+bc228459f662459f80fbce99bedd9d20,6,7,195,direct,1,72,129,calibration 23; detector_val 9; test 14; train 83
+bc73032d4fac4ddfbfc3c6b676fc4d40,6,7,195,direct,1,22,129,calibration 23; detector_val 9; test 14; train 83
+be6e1331dd024f0681c7d3058d8042cc,6,7,195,direct,1,86,129,calibration 23; detector_val 9; test 14; train 83
+c1ab77105e5e4d96a990d9941909a24f,6,7,195,direct,1,16,129,calibration 23; detector_val 9; test 14; train 83
+c3e76bd3c56347c7a9123e506fffc2d5,6,7,195,through other images,2,0,129,calibration 23; detector_val 9; test 14; train 83
+c6d925db5e524638966496a523b18c5c,6,7,195,direct,1,12,129,calibration 23; detector_val 9; test 14; train 83
+c72071e4789c4c13bcf3fbd80b32e987,6,7,195,direct,1,83,129,calibration 23; detector_val 9; test 14; train 83
+c9c1df9795fa4a8a9293c4077ceb430f,6,7,195,direct,1,89,129,calibration 23; detector_val 9; test 14; train 83
+cc1a92892c364794bd8abaad61dedb69,3,4,30,direct,1,1,17,calibration 1; test 4; train 12
+cc7fe90fae47487d928704fd11a3c593,6,7,195,direct,1,29,129,calibration 23; detector_val 9; test 14; train 83
+cd8ad31f2fa44fb29bbc6375afb16601,3,4,30,direct,1,7,17,calibration 1; test 4; train 12
+d3c4d79ded4a4092a6498c91da64fc7f,6,7,195,direct,1,15,129,calibration 23; detector_val 9; test 14; train 83
+d72e9ce8f05a40b894ea89f693df9d9c,3,295,2,direct,1,1,1,test 1
+d929f5ed0f1b4016bec6d0de232615d1,6,7,195,through other images,2,0,129,calibration 23; detector_val 9; test 14; train 83
+e0c78648376643a2964c703f6d529c3d,6,7,195,direct,1,82,129,calibration 23; detector_val 9; test 14; train 83
+e164dd09cd3e4ee5872166facccc9c4c,6,7,195,direct,1,16,129,calibration 23; detector_val 9; test 14; train 83
+e449eb0976554d9287fb26bb32b80a4f,6,7,195,direct,1,85,129,calibration 23; detector_val 9; test 14; train 83
+e6751a6decc04c45b38dc35ca40d4935,6,7,195,direct,1,22,129,calibration 23; detector_val 9; test 14; train 83
+e8c7ced090e540499dc0774cfa183424,6,7,195,direct,1,28,129,calibration 23; detector_val 9; test 14; train 83
+ea0ccf9087aa4cd8995288cc0ab6d2ba,6,7,195,direct,1,89,129,calibration 23; detector_val 9; test 14; train 83
+ee8bf11078d64a318b2788290c6fc208,3,4,30,direct,1,1,17,calibration 1; test 4; train 12
+ef54ca31c7814ce590cd16bee1e9bc73,6,7,195,direct,1,69,129,calibration 23; detector_val 9; test 14; train 83
+ef99f30e83b2420b941d3e1c8184b1b4,6,7,195,direct,1,90,129,calibration 23; detector_val 9; test 14; train 83
+fc718cf942854cd8a9610e53db675162,3,3052,2,direct,1,1,1,train 1
+fd5ccdecce1f4630888e6186c8d37186,3,4,30,direct,1,6,17,calibration 1; test 4; train 12
+ff0a4bc786734c419e75350ddde023ae,6,866,6,direct,1,2,3,detector_val 1; train 2

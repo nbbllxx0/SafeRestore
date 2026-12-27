@@ -1,0 +1,56 @@
+{
+ "carinthia_s": {
+  "grid_height_width": [
+   256,
+   256
+  ],
+  "detector_base": [
+   16
+  ],
+  "detector_family": [
+   "tiny_unet"
+  ],
+  "target_pixel_fpr": [
+   0.001
+  ],
+  "deletion_recall_floor": [
+   0.25
+  ],
+  "invention_fpr_limit": [
+   0.002
+  ],
+  "detector_epochs": [
+   5
+  ],
+  "restorer_epochs": [
+   5
+  ]
+ },
+ "kolektor_sdd2": {
+  "grid_height_width": [
+   640,
+   256
+  ],
+  "detector_base": [
+   32
+  ],
+  "detector_family": [
+   "tiny_unet"
+  ],
+  "target_pixel_fpr": [
+   0.001
+  ],
+  "deletion_recall_floor": [
+   0.25
+  ],
+  "invention_fpr_limit": [
+   0.002
+  ],
+  "detector_epochs": [
+   15
+  ],
+  "restorer_epochs": [
+   5
+  ]
+ }
+}

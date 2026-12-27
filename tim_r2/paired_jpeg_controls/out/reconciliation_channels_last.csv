@@ -1,0 +1,765 @@
+repetition,condition,quantity,stored,reproduced,difference,criterion,agrees
+1,nominal,image-action rows,2676,2676,0,equal,1
+1,nominal,class or incident labels that differ,0,1,1,equal,0
+1,nominal,largest absolute difference of one row: pixel_recall,0.0,0.004149377346038818,0.004149377346038818,within 0.001,0
+1,nominal,largest absolute difference of one row: clean_fpr,0.0,3.190338611602783e-05,3.190338611602783e-05,within 0.001,1
+1,nominal,largest absolute difference of one row: psnr,0.0,0.00016021728515625,0.00016021728515625,within 0.001,1
+1,nominal,largest absolute difference of one row: entropy,0.0,1.2785196304321289e-05,1.2785196304321289e-05,within 0.001,1
+1,nominal,largest absolute difference of one row: detector_disagreement,0.0,1.0363757610321045e-05,1.0363757610321045e-05,within 0.001,1
+1,nominal,portfolio acceptance decisions that differ,0,0,0,equal,1
+1,nominal,portfolio accepted,177,177,0,equal,1
+1,nominal,portfolio loss_e,13,13,0,equal,1
+1,nominal,portfolio loss_n,167,167,0,equal,1
+1,nominal,portfolio act_e,1,1,0,equal,1
+1,nominal,portfolio act_n,177,177,0,equal,1
+1,nominal,raw_nearest mean PSNR (dB),32.219390364505784,32.21939034312295,-2.1382831505434297e-08,within 0.001,1
+1,nominal,raw_nearest loss count,250,250,0,equal,1
+1,nominal,raw_nearest activation count,5,5,0,equal,1
+1,nominal,bicubic mean PSNR (dB),33.47641100691038,33.476410899996225,-1.0691415752717148e-07,within 0.001,1
+1,nominal,bicubic loss count,247,247,0,equal,1
+1,nominal,bicubic activation count,5,5,0,equal,1
+1,nominal,learned mean PSNR (dB),39.79474680947616,39.79474816087116,1.3513949994603536e-06,within 0.001,1
+1,nominal,learned loss count,23,23,0,equal,1
+1,nominal,learned activation count,173,174,1,equal,0
+1,nominal,single policy raw_nearest accepted,168,168,0,equal,1
+1,nominal,single policy raw_nearest loss_e,12,12,0,equal,1
+1,nominal,single policy raw_nearest act_e,1,1,0,equal,1
+1,nominal,single policy bilinear accepted,174,174,0,equal,1
+1,nominal,single policy bilinear loss_e,15,15,0,equal,1
+1,nominal,single policy bilinear act_e,1,1,0,equal,1
+1,nominal,single policy bicubic accepted,174,174,0,equal,1
+1,nominal,single policy bicubic loss_e,9,9,0,equal,1
+1,nominal,single policy bicubic act_e,0,0,0,equal,1
+1,nominal,single policy smooth_bicubic accepted,179,179,0,equal,1
+1,nominal,single policy smooth_bicubic loss_e,16,16,0,equal,1
+1,nominal,single policy smooth_bicubic act_e,1,1,0,equal,1
+1,nominal,single policy unsharp_bicubic accepted,181,181,0,equal,1
+1,nominal,single policy unsharp_bicubic loss_e,15,15,0,equal,1
+1,nominal,single policy unsharp_bicubic act_e,1,1,0,equal,1
+1,jpeg30,image-action rows,2676,2676,0,equal,1
+1,jpeg30,class or incident labels that differ,0,0,0,equal,1
+1,jpeg30,largest absolute difference of one row: pixel_recall,0.0,0.0018483996391296387,0.0018483996391296387,within 0.001,0
+1,jpeg30,largest absolute difference of one row: clean_fpr,0.0,0.0004191463813185692,0.0004191463813185692,within 0.001,1
+1,jpeg30,largest absolute difference of one row: psnr,0.0,0.010532379150390625,0.010532379150390625,within 0.001,0
+1,jpeg30,largest absolute difference of one row: entropy,0.0,0.0001951083540916443,0.0001951083540916443,within 0.001,1
+1,jpeg30,largest absolute difference of one row: detector_disagreement,0.0,0.0003707669675350189,0.0003707669675350189,within 0.001,1
+1,jpeg30,portfolio acceptance decisions that differ,0,0,0,equal,1
+1,jpeg30,portfolio accepted,0,0,0,equal,1
+1,jpeg30,portfolio loss_e,0,0,0,equal,1
+1,jpeg30,portfolio loss_n,0,0,0,equal,1
+1,jpeg30,portfolio act_e,0,0,0,equal,1
+1,jpeg30,portfolio act_n,0,0,0,equal,1
+1,jpeg30,raw_nearest mean PSNR (dB),36.493033058440204,36.49302206766445,-1.0990775756170024e-05,within 0.001,1
+1,jpeg30,raw_nearest loss count,1,1,0,equal,1
+1,jpeg30,raw_nearest activation count,429,429,0,equal,1
+1,jpeg30,bicubic mean PSNR (dB),36.730561726831,36.73055159992167,-1.0126909330665512e-05,within 0.001,1
+1,jpeg30,bicubic loss count,1,1,0,equal,1
+1,jpeg30,bicubic activation count,435,435,0,equal,1
+1,jpeg30,learned mean PSNR (dB),39.78453663111802,39.78454804099729,1.1409879263624134e-05,within 0.001,1
+1,jpeg30,learned loss count,17,17,0,equal,1
+1,jpeg30,learned activation count,182,182,0,equal,1
+1,jpeg30,single policy raw_nearest accepted,18,18,0,equal,1
+1,jpeg30,single policy raw_nearest loss_e,0,0,0,equal,1
+1,jpeg30,single policy raw_nearest act_e,8,8,0,equal,1
+1,jpeg30,single policy bilinear accepted,0,0,0,equal,1
+1,jpeg30,single policy bilinear loss_e,0,0,0,equal,1
+1,jpeg30,single policy bilinear act_e,0,0,0,equal,1
+1,jpeg30,single policy bicubic accepted,0,0,0,equal,1
+1,jpeg30,single policy bicubic loss_e,0,0,0,equal,1
+1,jpeg30,single policy bicubic act_e,0,0,0,equal,1
+1,jpeg30,single policy smooth_bicubic accepted,0,0,0,equal,1
+1,jpeg30,single policy smooth_bicubic loss_e,0,0,0,equal,1
+1,jpeg30,single policy smooth_bicubic act_e,0,0,0,equal,1
+1,jpeg30,single policy unsharp_bicubic accepted,0,0,0,equal,1
+1,jpeg30,single policy unsharp_bicubic loss_e,0,0,0,equal,1
+1,jpeg30,single policy unsharp_bicubic act_e,0,0,0,equal,1
+1,jpeg50,image-action rows,2676,2676,0,equal,1
+1,jpeg50,class or incident labels that differ,0,0,0,equal,1
+1,jpeg50,largest absolute difference of one row: pixel_recall,0.0,0.010989010334014893,0.010989010334014893,within 0.001,0
+1,jpeg50,largest absolute difference of one row: clean_fpr,0.0,4.7369860112667084e-05,4.7369860112667084e-05,within 0.001,1
+1,jpeg50,largest absolute difference of one row: psnr,0.0,0.0153961181640625,0.0153961181640625,within 0.001,0
+1,jpeg50,largest absolute difference of one row: entropy,0.0,0.00011839345097541809,0.00011839345097541809,within 0.001,1
+1,jpeg50,largest absolute difference of one row: detector_disagreement,0.0,9.587127715349197e-05,9.587127715349197e-05,within 0.001,1
+1,jpeg50,portfolio acceptance decisions that differ,0,0,0,equal,1
+1,jpeg50,portfolio accepted,1,1,0,equal,1
+1,jpeg50,portfolio loss_e,0,0,0,equal,1
+1,jpeg50,portfolio loss_n,0,0,0,equal,1
+1,jpeg50,portfolio act_e,0,0,0,equal,1
+1,jpeg50,portfolio act_n,1,1,0,equal,1
+1,jpeg50,raw_nearest mean PSNR (dB),37.49817339721817,37.49817234518282,-1.0520353441734187e-06,within 0.001,1
+1,jpeg50,raw_nearest loss count,1,1,0,equal,1
+1,jpeg50,raw_nearest activation count,405,405,0,equal,1
+1,jpeg50,bicubic mean PSNR (dB),37.88706620391709,37.88706543413513,-7.697819555119167e-07,within 0.001,1
+1,jpeg50,bicubic loss count,1,1,0,equal,1
+1,jpeg50,bicubic activation count,407,407,0,equal,1
+1,jpeg50,learned mean PSNR (dB),40.31338321788429,40.3133519561836,-3.126170068412648e-05,within 0.001,1
+1,jpeg50,learned loss count,17,17,0,equal,1
+1,jpeg50,learned activation count,163,163,0,equal,1
+1,jpeg50,single policy raw_nearest accepted,51,51,0,equal,1
+1,jpeg50,single policy raw_nearest loss_e,1,1,0,equal,1
+1,jpeg50,single policy raw_nearest act_e,26,26,0,equal,1
+1,jpeg50,single policy bilinear accepted,0,0,0,equal,1
+1,jpeg50,single policy bilinear loss_e,0,0,0,equal,1
+1,jpeg50,single policy bilinear act_e,0,0,0,equal,1
+1,jpeg50,single policy bicubic accepted,5,5,0,equal,1
+1,jpeg50,single policy bicubic loss_e,0,0,0,equal,1
+1,jpeg50,single policy bicubic act_e,0,0,0,equal,1
+1,jpeg50,single policy smooth_bicubic accepted,0,0,0,equal,1
+1,jpeg50,single policy smooth_bicubic loss_e,0,0,0,equal,1
+1,jpeg50,single policy smooth_bicubic act_e,0,0,0,equal,1
+1,jpeg50,single policy unsharp_bicubic accepted,3,3,0,equal,1
+1,jpeg50,single policy unsharp_bicubic loss_e,0,0,0,equal,1
+1,jpeg50,single policy unsharp_bicubic act_e,0,0,0,equal,1
+1,jpeg70,image-action rows,2676,2676,0,equal,1
+1,jpeg70,class or incident labels that differ,0,0,0,equal,1
+1,jpeg70,largest absolute difference of one row: pixel_recall,0.0,0.005494534969329834,0.005494534969329834,within 0.001,0
+1,jpeg70,largest absolute difference of one row: clean_fpr,0.0,6.282771937549114e-05,6.282771937549114e-05,within 0.001,1
+1,jpeg70,largest absolute difference of one row: psnr,0.0,0.0029449462890625,0.0029449462890625,within 0.001,0
+1,jpeg70,largest absolute difference of one row: entropy,0.0,8.48500058054924e-05,8.48500058054924e-05,within 0.001,1
+1,jpeg70,largest absolute difference of one row: detector_disagreement,0.0,5.193334072828293e-05,5.193334072828293e-05,within 0.001,1
+1,jpeg70,portfolio acceptance decisions that differ,0,0,0,equal,1
+1,jpeg70,portfolio accepted,3,3,0,equal,1
+1,jpeg70,portfolio loss_e,0,0,0,equal,1
+1,jpeg70,portfolio loss_n,0,0,0,equal,1
+1,jpeg70,portfolio act_e,0,0,0,equal,1
+1,jpeg70,portfolio act_n,3,3,0,equal,1
+1,jpeg70,raw_nearest mean PSNR (dB),37.797474694358925,37.797465516847346,-9.177511579139264e-06,within 0.001,1
+1,jpeg70,raw_nearest loss count,2,2,0,equal,1
+1,jpeg70,raw_nearest activation count,358,358,0,equal,1
+1,jpeg70,bicubic mean PSNR (dB),38.15119350330712,38.151184894578876,-8.608728244041686e-06,within 0.001,1
+1,jpeg70,bicubic loss count,2,2,0,equal,1
+1,jpeg70,bicubic activation count,362,362,0,equal,1
+1,jpeg70,learned mean PSNR (dB),40.47274240570753,40.47274434726869,1.9415611589579385e-06,within 0.001,1
+1,jpeg70,learned loss count,17,17,0,equal,1
+1,jpeg70,learned activation count,144,144,0,equal,1
+1,jpeg70,single policy raw_nearest accepted,75,75,0,equal,1
+1,jpeg70,single policy raw_nearest loss_e,2,2,0,equal,1
+1,jpeg70,single policy raw_nearest act_e,39,39,0,equal,1
+1,jpeg70,single policy bilinear accepted,0,0,0,equal,1
+1,jpeg70,single policy bilinear loss_e,0,0,0,equal,1
+1,jpeg70,single policy bilinear act_e,0,0,0,equal,1
+1,jpeg70,single policy bicubic accepted,17,17,0,equal,1
+1,jpeg70,single policy bicubic loss_e,1,1,0,equal,1
+1,jpeg70,single policy bicubic act_e,0,0,0,equal,1
+1,jpeg70,single policy smooth_bicubic accepted,0,0,0,equal,1
+1,jpeg70,single policy smooth_bicubic loss_e,0,0,0,equal,1
+1,jpeg70,single policy smooth_bicubic act_e,0,0,0,equal,1
+1,jpeg70,single policy unsharp_bicubic accepted,5,5,0,equal,1
+1,jpeg70,single policy unsharp_bicubic loss_e,0,0,0,equal,1
+1,jpeg70,single policy unsharp_bicubic act_e,0,0,0,equal,1
+2,nominal,image-action rows,2676,2676,0,equal,1
+2,nominal,class or incident labels that differ,0,0,0,equal,1
+2,nominal,largest absolute difference of one row: pixel_recall,0.0,0.0022624433040618896,0.0022624433040618896,within 0.001,0
+2,nominal,largest absolute difference of one row: clean_fpr,0.0,3.190524876117706e-05,3.190524876117706e-05,within 0.001,1
+2,nominal,largest absolute difference of one row: psnr,0.0,9.5367431640625e-05,9.5367431640625e-05,within 0.001,1
+2,nominal,largest absolute difference of one row: entropy,0.0,1.3068318367004395e-05,1.3068318367004395e-05,within 0.001,1
+2,nominal,largest absolute difference of one row: detector_disagreement,0.0,3.9070844650268555e-05,3.9070844650268555e-05,within 0.001,1
+2,nominal,portfolio acceptance decisions that differ,0,0,0,equal,1
+2,nominal,portfolio accepted,194,194,0,equal,1
+2,nominal,portfolio loss_e,16,16,0,equal,1
+2,nominal,portfolio loss_n,184,184,0,equal,1
+2,nominal,portfolio act_e,2,2,0,equal,1
+2,nominal,portfolio act_n,194,194,0,equal,1
+2,nominal,raw_nearest mean PSNR (dB),32.219390364505784,32.21939034312295,-2.1382831505434297e-08,within 0.001,1
+2,nominal,raw_nearest loss count,230,230,0,equal,1
+2,nominal,raw_nearest activation count,9,9,0,equal,1
+2,nominal,bicubic mean PSNR (dB),33.47641100691038,33.476410899996225,-1.0691415752717148e-07,within 0.001,1
+2,nominal,bicubic loss count,223,223,0,equal,1
+2,nominal,bicubic activation count,10,10,0,equal,1
+2,nominal,learned mean PSNR (dB),39.8038160084609,39.80382173478336,5.726322463317501e-06,within 0.001,1
+2,nominal,learned loss count,10,10,0,equal,1
+2,nominal,learned activation count,339,339,0,equal,1
+2,nominal,single policy bilinear accepted,194,194,0,equal,1
+2,nominal,single policy bilinear loss_e,16,16,0,equal,1
+2,nominal,single policy bilinear act_e,2,2,0,equal,1
+2,nominal,single policy smooth_bicubic accepted,198,198,0,equal,1
+2,nominal,single policy smooth_bicubic loss_e,20,20,0,equal,1
+2,nominal,single policy smooth_bicubic act_e,1,1,0,equal,1
+2,jpeg30,image-action rows,2676,2676,0,equal,1
+2,jpeg30,class or incident labels that differ,0,0,0,equal,1
+2,jpeg30,largest absolute difference of one row: pixel_recall,0.0,0.0020201802253723145,0.0020201802253723145,within 0.001,0
+2,jpeg30,largest absolute difference of one row: clean_fpr,0.0,0.0004442483186721802,0.0004442483186721802,within 0.001,1
+2,jpeg30,largest absolute difference of one row: psnr,0.0,0.0102081298828125,0.0102081298828125,within 0.001,0
+2,jpeg30,largest absolute difference of one row: entropy,0.0,0.00018503889441490173,0.00018503889441490173,within 0.001,1
+2,jpeg30,largest absolute difference of one row: detector_disagreement,0.0,0.0002680942416191101,0.0002680942416191101,within 0.001,1
+2,jpeg30,portfolio acceptance decisions that differ,0,0,0,equal,1
+2,jpeg30,portfolio accepted,0,0,0,equal,1
+2,jpeg30,portfolio loss_e,0,0,0,equal,1
+2,jpeg30,portfolio loss_n,0,0,0,equal,1
+2,jpeg30,portfolio act_e,0,0,0,equal,1
+2,jpeg30,portfolio act_n,0,0,0,equal,1
+2,jpeg30,raw_nearest mean PSNR (dB),36.493033058440204,36.49302206766445,-1.0990775756170024e-05,within 0.001,1
+2,jpeg30,raw_nearest loss count,1,1,0,equal,1
+2,jpeg30,raw_nearest activation count,442,442,0,equal,1
+2,jpeg30,bicubic mean PSNR (dB),36.730561726831,36.73055159992167,-1.0126909330665512e-05,within 0.001,1
+2,jpeg30,bicubic loss count,1,1,0,equal,1
+2,jpeg30,bicubic activation count,442,442,0,equal,1
+2,jpeg30,learned mean PSNR (dB),39.80440266784531,39.804423926657094,2.1258811784719e-05,within 0.001,1
+2,jpeg30,learned loss count,10,10,0,equal,1
+2,jpeg30,learned activation count,376,376,0,equal,1
+2,jpeg30,single policy bilinear accepted,0,0,0,equal,1
+2,jpeg30,single policy bilinear loss_e,0,0,0,equal,1
+2,jpeg30,single policy bilinear act_e,0,0,0,equal,1
+2,jpeg30,single policy smooth_bicubic accepted,2,2,0,equal,1
+2,jpeg30,single policy smooth_bicubic loss_e,0,0,0,equal,1
+2,jpeg30,single policy smooth_bicubic act_e,0,0,0,equal,1
+2,jpeg50,image-action rows,2676,2676,0,equal,1
+2,jpeg50,class or incident labels that differ,0,0,0,equal,1
+2,jpeg50,largest absolute difference of one row: pixel_recall,0.0,0.0015325546264648438,0.0015325546264648438,within 0.001,0
+2,jpeg50,largest absolute difference of one row: clean_fpr,0.0,4.77377325296402e-05,4.77377325296402e-05,within 0.001,1
+2,jpeg50,largest absolute difference of one row: psnr,0.0,0.018314361572265625,0.018314361572265625,within 0.001,0
+2,jpeg50,largest absolute difference of one row: entropy,0.0,0.00012749433517456055,0.00012749433517456055,within 0.001,1
+2,jpeg50,largest absolute difference of one row: detector_disagreement,0.0,0.0001177079975605011,0.0001177079975605011,within 0.001,1
+2,jpeg50,portfolio acceptance decisions that differ,0,0,0,equal,1
+2,jpeg50,portfolio accepted,4,4,0,equal,1
+2,jpeg50,portfolio loss_e,0,0,0,equal,1
+2,jpeg50,portfolio loss_n,0,0,0,equal,1
+2,jpeg50,portfolio act_e,0,0,0,equal,1
+2,jpeg50,portfolio act_n,4,4,0,equal,1
+2,jpeg50,raw_nearest mean PSNR (dB),37.49817339721817,37.49817234518282,-1.0520353441734187e-06,within 0.001,1
+2,jpeg50,raw_nearest loss count,1,1,0,equal,1
+2,jpeg50,raw_nearest activation count,434,434,0,equal,1
+2,jpeg50,bicubic mean PSNR (dB),37.88706620391709,37.88706543413513,-7.697819555119167e-07,within 0.001,1
+2,jpeg50,bicubic loss count,1,1,0,equal,1
+2,jpeg50,bicubic activation count,434,434,0,equal,1
+2,jpeg50,learned mean PSNR (dB),40.23739747188551,40.237362643528414,-3.4828357094340845e-05,within 0.001,1
+2,jpeg50,learned loss count,10,10,0,equal,1
+2,jpeg50,learned activation count,361,361,0,equal,1
+2,jpeg50,single policy bilinear accepted,4,4,0,equal,1
+2,jpeg50,single policy bilinear loss_e,0,0,0,equal,1
+2,jpeg50,single policy bilinear act_e,0,0,0,equal,1
+2,jpeg50,single policy smooth_bicubic accepted,6,6,0,equal,1
+2,jpeg50,single policy smooth_bicubic loss_e,0,0,0,equal,1
+2,jpeg50,single policy smooth_bicubic act_e,2,2,0,equal,1
+2,jpeg70,image-action rows,2676,2676,0,equal,1
+2,jpeg70,class or incident labels that differ,0,0,0,equal,1
+2,jpeg70,largest absolute difference of one row: pixel_recall,0.0,0.0021390318870544434,0.0021390318870544434,within 0.001,0
+2,jpeg70,largest absolute difference of one row: clean_fpr,0.0,7.853470742702484e-05,7.853470742702484e-05,within 0.001,1
+2,jpeg70,largest absolute difference of one row: psnr,0.0,0.0029449462890625,0.0029449462890625,within 0.001,0
+2,jpeg70,largest absolute difference of one row: entropy,0.0,0.0007058382034301758,0.0007058382034301758,within 0.001,1
+2,jpeg70,largest absolute difference of one row: detector_disagreement,0.0,0.0002661272883415222,0.0002661272883415222,within 0.001,1
+2,jpeg70,portfolio acceptance decisions that differ,0,0,0,equal,1
+2,jpeg70,portfolio accepted,8,8,0,equal,1
+2,jpeg70,portfolio loss_e,0,0,0,equal,1
+2,jpeg70,portfolio loss_n,3,3,0,equal,1
+2,jpeg70,portfolio act_e,2,2,0,equal,1
+2,jpeg70,portfolio act_n,8,8,0,equal,1
+2,jpeg70,raw_nearest mean PSNR (dB),37.797474694358925,37.797465516847346,-9.177511579139264e-06,within 0.001,1
+2,jpeg70,raw_nearest loss count,1,1,0,equal,1
+2,jpeg70,raw_nearest activation count,427,427,0,equal,1
+2,jpeg70,bicubic mean PSNR (dB),38.15119350330712,38.151184894578876,-8.608728244041686e-06,within 0.001,1
+2,jpeg70,bicubic loss count,1,1,0,equal,1
+2,jpeg70,bicubic activation count,428,428,0,equal,1
+2,jpeg70,learned mean PSNR (dB),40.36443645323339,40.364441709133544,5.255900155987092e-06,within 0.001,1
+2,jpeg70,learned loss count,9,9,0,equal,1
+2,jpeg70,learned activation count,360,360,0,equal,1
+2,jpeg70,single policy bilinear accepted,8,8,0,equal,1
+2,jpeg70,single policy bilinear loss_e,0,0,0,equal,1
+2,jpeg70,single policy bilinear act_e,2,2,0,equal,1
+2,jpeg70,single policy smooth_bicubic accepted,30,30,0,equal,1
+2,jpeg70,single policy smooth_bicubic loss_e,0,0,0,equal,1
+2,jpeg70,single policy smooth_bicubic act_e,23,23,0,equal,1
+3,nominal,image-action rows,2676,2676,0,equal,1
+3,nominal,class or incident labels that differ,0,1,1,equal,0
+3,nominal,largest absolute difference of one row: pixel_recall,0.0,0.005813956260681152,0.005813956260681152,within 0.001,0
+3,nominal,largest absolute difference of one row: clean_fpr,0.0,3.495439887046814e-05,3.495439887046814e-05,within 0.001,1
+3,nominal,largest absolute difference of one row: psnr,0.0,0.00011444091796875,0.00011444091796875,within 0.001,1
+3,nominal,largest absolute difference of one row: entropy,0.0,9.998679161071777e-06,9.998679161071777e-06,within 0.001,1
+3,nominal,largest absolute difference of one row: detector_disagreement,0.0,6.146728992462158e-06,6.146728992462158e-06,within 0.001,1
+3,nominal,portfolio acceptance decisions that differ,0,0,0,equal,1
+3,nominal,portfolio accepted,182,182,0,equal,1
+3,nominal,portfolio loss_e,10,11,1,equal,0
+3,nominal,portfolio loss_n,172,172,0,equal,1
+3,nominal,portfolio act_e,10,10,0,equal,1
+3,nominal,portfolio act_n,182,182,0,equal,1
+3,nominal,raw_nearest mean PSNR (dB),32.219390364505784,32.21939034312295,-2.1382831505434297e-08,within 0.001,1
+3,nominal,raw_nearest loss count,165,166,1,equal,0
+3,nominal,raw_nearest activation count,16,16,0,equal,1
+3,nominal,bicubic mean PSNR (dB),33.47641100691038,33.476410899996225,-1.0691415752717148e-07,within 0.001,1
+3,nominal,bicubic loss count,157,157,0,equal,1
+3,nominal,bicubic activation count,15,15,0,equal,1
+3,nominal,learned mean PSNR (dB),39.83184266197307,39.83184401336807,1.3513949994603536e-06,within 0.001,1
+3,nominal,learned loss count,27,27,0,equal,1
+3,nominal,learned activation count,193,193,0,equal,1
+3,nominal,single policy raw_nearest accepted,110,110,0,equal,1
+3,nominal,single policy raw_nearest loss_e,6,7,1,equal,0
+3,nominal,single policy raw_nearest act_e,0,0,0,equal,1
+3,nominal,single policy bicubic accepted,194,194,0,equal,1
+3,nominal,single policy bicubic loss_e,13,13,0,equal,1
+3,nominal,single policy bicubic act_e,1,1,0,equal,1
+3,nominal,single policy unsharp_bicubic accepted,188,188,0,equal,1
+3,nominal,single policy unsharp_bicubic loss_e,9,9,0,equal,1
+3,nominal,single policy unsharp_bicubic act_e,1,1,0,equal,1
+3,nominal,single policy restoration_pool accepted,180,180,0,equal,1
+3,nominal,single policy restoration_pool loss_e,10,10,0,equal,1
+3,nominal,single policy restoration_pool act_e,10,10,0,equal,1
+3,nominal,single policy action_pool accepted,182,182,0,equal,1
+3,nominal,single policy action_pool loss_e,10,11,1,equal,0
+3,nominal,single policy action_pool act_e,10,10,0,equal,1
+3,jpeg30,image-action rows,2676,2676,0,equal,1
+3,jpeg30,class or incident labels that differ,0,0,0,equal,1
+3,jpeg30,largest absolute difference of one row: pixel_recall,0.0,0.002958536148071289,0.002958536148071289,within 0.001,0
+3,jpeg30,largest absolute difference of one row: clean_fpr,0.0,0.0003709085285663605,0.0003709085285663605,within 0.001,1
+3,jpeg30,largest absolute difference of one row: psnr,0.0,0.0102081298828125,0.0102081298828125,within 0.001,0
+3,jpeg30,largest absolute difference of one row: entropy,0.0,3.460049629211426e-05,3.460049629211426e-05,within 0.001,1
+3,jpeg30,largest absolute difference of one row: detector_disagreement,0.0,7.353723049163818e-05,7.353723049163818e-05,within 0.001,1
+3,jpeg30,portfolio acceptance decisions that differ,0,0,0,equal,1
+3,jpeg30,portfolio accepted,8,8,0,equal,1
+3,jpeg30,portfolio loss_e,0,0,0,equal,1
+3,jpeg30,portfolio loss_n,4,4,0,equal,1
+3,jpeg30,portfolio act_e,2,2,0,equal,1
+3,jpeg30,portfolio act_n,8,8,0,equal,1
+3,jpeg30,raw_nearest mean PSNR (dB),36.493033058440204,36.49302206766445,-1.0990775756170024e-05,within 0.001,1
+3,jpeg30,raw_nearest loss count,1,1,0,equal,1
+3,jpeg30,raw_nearest activation count,432,432,0,equal,1
+3,jpeg30,bicubic mean PSNR (dB),36.730561726831,36.73055159992167,-1.0126909330665512e-05,within 0.001,1
+3,jpeg30,bicubic loss count,1,1,0,equal,1
+3,jpeg30,bicubic activation count,432,432,0,equal,1
+3,jpeg30,learned mean PSNR (dB),39.860472520905226,39.8604824510925,9.930187275131175e-06,within 0.001,1
+3,jpeg30,learned loss count,23,23,0,equal,1
+3,jpeg30,learned activation count,165,165,0,equal,1
+3,jpeg30,single policy raw_nearest accepted,0,0,0,equal,1
+3,jpeg30,single policy raw_nearest loss_e,0,0,0,equal,1
+3,jpeg30,single policy raw_nearest act_e,0,0,0,equal,1
+3,jpeg30,single policy bicubic accepted,21,21,0,equal,1
+3,jpeg30,single policy bicubic loss_e,0,0,0,equal,1
+3,jpeg30,single policy bicubic act_e,11,11,0,equal,1
+3,jpeg30,single policy unsharp_bicubic accepted,0,0,0,equal,1
+3,jpeg30,single policy unsharp_bicubic loss_e,0,0,0,equal,1
+3,jpeg30,single policy unsharp_bicubic act_e,0,0,0,equal,1
+3,jpeg30,single policy restoration_pool accepted,8,8,0,equal,1
+3,jpeg30,single policy restoration_pool loss_e,0,0,0,equal,1
+3,jpeg30,single policy restoration_pool act_e,2,2,0,equal,1
+3,jpeg30,single policy action_pool accepted,8,8,0,equal,1
+3,jpeg30,single policy action_pool loss_e,0,0,0,equal,1
+3,jpeg30,single policy action_pool act_e,2,2,0,equal,1
+3,jpeg50,image-action rows,2676,2676,0,equal,1
+3,jpeg50,class or incident labels that differ,0,1,1,equal,0
+3,jpeg50,largest absolute difference of one row: pixel_recall,0.0,0.00362318754196167,0.00362318754196167,within 0.001,0
+3,jpeg50,largest absolute difference of one row: clean_fpr,0.0,0.00012557487934827805,0.00012557487934827805,within 0.001,1
+3,jpeg50,largest absolute difference of one row: psnr,0.0,0.01850128173828125,0.01850128173828125,within 0.001,0
+3,jpeg50,largest absolute difference of one row: entropy,0.0,0.00014847517013549805,0.00014847517013549805,within 0.001,1
+3,jpeg50,largest absolute difference of one row: detector_disagreement,0.0,0.00015392526984214783,0.00015392526984214783,within 0.001,1
+3,jpeg50,portfolio acceptance decisions that differ,0,0,0,equal,1
+3,jpeg50,portfolio accepted,11,11,0,equal,1
+3,jpeg50,portfolio loss_e,0,0,0,equal,1
+3,jpeg50,portfolio loss_n,6,6,0,equal,1
+3,jpeg50,portfolio act_e,0,0,0,equal,1
+3,jpeg50,portfolio act_n,11,11,0,equal,1
+3,jpeg50,raw_nearest mean PSNR (dB),37.49817339721817,37.49817234518282,-1.0520353441734187e-06,within 0.001,1
+3,jpeg50,raw_nearest loss count,1,1,0,equal,1
+3,jpeg50,raw_nearest activation count,414,414,0,equal,1
+3,jpeg50,bicubic mean PSNR (dB),37.88706620391709,37.88706543413513,-7.697819555119167e-07,within 0.001,1
+3,jpeg50,bicubic loss count,1,1,0,equal,1
+3,jpeg50,bicubic activation count,415,415,0,equal,1
+3,jpeg50,learned mean PSNR (dB),40.27978326173107,40.27974600000766,-3.726172340634548e-05,within 0.001,1
+3,jpeg50,learned loss count,26,26,0,equal,1
+3,jpeg50,learned activation count,147,148,1,equal,0
+3,jpeg50,single policy raw_nearest accepted,2,2,0,equal,1
+3,jpeg50,single policy raw_nearest loss_e,0,0,0,equal,1
+3,jpeg50,single policy raw_nearest act_e,0,0,0,equal,1
+3,jpeg50,single policy bicubic accepted,24,24,0,equal,1
+3,jpeg50,single policy bicubic loss_e,0,0,0,equal,1
+3,jpeg50,single policy bicubic act_e,12,12,0,equal,1
+3,jpeg50,single policy unsharp_bicubic accepted,4,4,0,equal,1
+3,jpeg50,single policy unsharp_bicubic loss_e,0,0,0,equal,1
+3,jpeg50,single policy unsharp_bicubic act_e,0,0,0,equal,1
+3,jpeg50,single policy restoration_pool accepted,11,11,0,equal,1
+3,jpeg50,single policy restoration_pool loss_e,0,0,0,equal,1
+3,jpeg50,single policy restoration_pool act_e,0,0,0,equal,1
+3,jpeg50,single policy action_pool accepted,11,11,0,equal,1
+3,jpeg50,single policy action_pool loss_e,0,0,0,equal,1
+3,jpeg50,single policy action_pool act_e,0,0,0,equal,1
+3,jpeg70,image-action rows,2676,2676,0,equal,1
+3,jpeg70,class or incident labels that differ,0,0,0,equal,1
+3,jpeg70,largest absolute difference of one row: pixel_recall,0.0,0.00362318754196167,0.00362318754196167,within 0.001,0
+3,jpeg70,largest absolute difference of one row: clean_fpr,0.0,9.424146264791489e-05,9.424146264791489e-05,within 0.001,1
+3,jpeg70,largest absolute difference of one row: psnr,0.0,0.0029449462890625,0.0029449462890625,within 0.001,0
+3,jpeg70,largest absolute difference of one row: entropy,0.0,9.2359259724617e-05,9.2359259724617e-05,within 0.001,1
+3,jpeg70,largest absolute difference of one row: detector_disagreement,0.0,8.134543895721436e-05,8.134543895721436e-05,within 0.001,1
+3,jpeg70,portfolio acceptance decisions that differ,0,0,0,equal,1
+3,jpeg70,portfolio accepted,45,45,0,equal,1
+3,jpeg70,portfolio loss_e,1,1,0,equal,1
+3,jpeg70,portfolio loss_n,30,30,0,equal,1
+3,jpeg70,portfolio act_e,7,7,0,equal,1
+3,jpeg70,portfolio act_n,45,45,0,equal,1
+3,jpeg70,raw_nearest mean PSNR (dB),37.797474694358925,37.797465516847346,-9.177511579139264e-06,within 0.001,1
+3,jpeg70,raw_nearest loss count,2,2,0,equal,1
+3,jpeg70,raw_nearest activation count,382,382,0,equal,1
+3,jpeg70,bicubic mean PSNR (dB),38.15119350330712,38.151184894578876,-8.608728244041686e-06,within 0.001,1
+3,jpeg70,bicubic loss count,2,2,0,equal,1
+3,jpeg70,bicubic activation count,385,385,0,equal,1
+3,jpeg70,learned mean PSNR (dB),40.41234261038058,40.412348028790255,5.418409678270564e-06,within 0.001,1
+3,jpeg70,learned loss count,25,25,0,equal,1
+3,jpeg70,learned activation count,137,137,0,equal,1
+3,jpeg70,single policy raw_nearest accepted,4,4,0,equal,1
+3,jpeg70,single policy raw_nearest loss_e,1,1,0,equal,1
+3,jpeg70,single policy raw_nearest act_e,0,0,0,equal,1
+3,jpeg70,single policy bicubic accepted,67,67,0,equal,1
+3,jpeg70,single policy bicubic loss_e,2,2,0,equal,1
+3,jpeg70,single policy bicubic act_e,36,36,0,equal,1
+3,jpeg70,single policy unsharp_bicubic accepted,7,7,0,equal,1
+3,jpeg70,single policy unsharp_bicubic loss_e,1,1,0,equal,1
+3,jpeg70,single policy unsharp_bicubic act_e,0,0,0,equal,1
+3,jpeg70,single policy restoration_pool accepted,45,45,0,equal,1
+3,jpeg70,single policy restoration_pool loss_e,1,1,0,equal,1
+3,jpeg70,single policy restoration_pool act_e,7,7,0,equal,1
+3,jpeg70,single policy action_pool accepted,45,45,0,equal,1
+3,jpeg70,single policy action_pool loss_e,1,1,0,equal,1
+3,jpeg70,single policy action_pool act_e,7,7,0,equal,1
+4,nominal,image-action rows,2676,2676,0,equal,1
+4,nominal,class or incident labels that differ,0,0,0,equal,1
+4,nominal,largest absolute difference of one row: pixel_recall,0.0,0.010638296604156494,0.010638296604156494,within 0.001,0
+4,nominal,largest absolute difference of one row: clean_fpr,0.0,1.9860162865370512e-05,1.9860162865370512e-05,within 0.001,1
+4,nominal,largest absolute difference of one row: psnr,0.0,0.000110626220703125,0.000110626220703125,within 0.001,1
+4,nominal,largest absolute difference of one row: entropy,0.0,5.736947059631348e-06,5.736947059631348e-06,within 0.001,1
+4,nominal,largest absolute difference of one row: detector_disagreement,0.0,1.2859702110290527e-05,1.2859702110290527e-05,within 0.001,1
+4,nominal,portfolio acceptance decisions that differ,0,0,0,equal,1
+4,nominal,portfolio accepted,236,236,0,equal,1
+4,nominal,portfolio loss_e,19,19,0,equal,1
+4,nominal,portfolio loss_n,224,224,0,equal,1
+4,nominal,portfolio act_e,4,4,0,equal,1
+4,nominal,portfolio act_n,236,236,0,equal,1
+4,nominal,raw_nearest mean PSNR (dB),32.219390364505784,32.21939034312295,-2.1382831505434297e-08,within 0.001,1
+4,nominal,raw_nearest loss count,207,207,0,equal,1
+4,nominal,raw_nearest activation count,30,30,0,equal,1
+4,nominal,bicubic mean PSNR (dB),33.47641100691038,33.476410899996225,-1.0691415752717148e-07,within 0.001,1
+4,nominal,bicubic loss count,210,210,0,equal,1
+4,nominal,bicubic activation count,27,27,0,equal,1
+4,nominal,learned mean PSNR (dB),39.744685190140935,39.74468902194447,3.831803532250433e-06,within 0.001,1
+4,nominal,learned loss count,57,57,0,equal,1
+4,nominal,learned activation count,134,134,0,equal,1
+4,nominal,single policy raw_nearest accepted,132,132,0,equal,1
+4,nominal,single policy raw_nearest loss_e,0,0,0,equal,1
+4,nominal,single policy raw_nearest act_e,3,3,0,equal,1
+4,nominal,single policy bilinear accepted,189,189,0,equal,1
+4,nominal,single policy bilinear loss_e,13,13,0,equal,1
+4,nominal,single policy bilinear act_e,4,4,0,equal,1
+4,nominal,single policy bicubic accepted,88,88,0,equal,1
+4,nominal,single policy bicubic loss_e,0,0,0,equal,1
+4,nominal,single policy bicubic act_e,1,1,0,equal,1
+4,nominal,single policy smooth_bicubic accepted,209,209,0,equal,1
+4,nominal,single policy smooth_bicubic loss_e,24,24,0,equal,1
+4,nominal,single policy smooth_bicubic act_e,5,5,0,equal,1
+4,nominal,single policy unsharp_bicubic accepted,150,150,0,equal,1
+4,nominal,single policy unsharp_bicubic loss_e,1,1,0,equal,1
+4,nominal,single policy unsharp_bicubic act_e,3,3,0,equal,1
+4,nominal,single policy learned accepted,200,200,0,equal,1
+4,nominal,single policy learned loss_e,17,17,0,equal,1
+4,nominal,single policy learned act_e,20,20,0,equal,1
+4,nominal,single policy restoration_pool accepted,235,235,0,equal,1
+4,nominal,single policy restoration_pool loss_e,19,19,0,equal,1
+4,nominal,single policy restoration_pool act_e,4,4,0,equal,1
+4,nominal,single policy action_pool accepted,236,236,0,equal,1
+4,nominal,single policy action_pool loss_e,19,19,0,equal,1
+4,nominal,single policy action_pool act_e,4,4,0,equal,1
+4,jpeg30,image-action rows,2676,2676,0,equal,1
+4,jpeg30,class or incident labels that differ,0,0,0,equal,1
+4,jpeg30,largest absolute difference of one row: pixel_recall,0.0,0.003120124340057373,0.003120124340057373,within 0.001,0
+4,jpeg30,largest absolute difference of one row: clean_fpr,0.0,4.773680120706558e-05,4.773680120706558e-05,within 0.001,1
+4,jpeg30,largest absolute difference of one row: psnr,0.0,0.0102081298828125,0.0102081298828125,within 0.001,0
+4,jpeg30,largest absolute difference of one row: entropy,0.0,0.00017962418496608734,0.00017962418496608734,within 0.001,1
+4,jpeg30,largest absolute difference of one row: detector_disagreement,0.0,0.00022135302424430847,0.00022135302424430847,within 0.001,1
+4,jpeg30,portfolio acceptance decisions that differ,0,0,0,equal,1
+4,jpeg30,portfolio accepted,221,221,0,equal,1
+4,jpeg30,portfolio loss_e,10,10,0,equal,1
+4,jpeg30,portfolio loss_n,215,215,0,equal,1
+4,jpeg30,portfolio act_e,103,103,0,equal,1
+4,jpeg30,portfolio act_n,221,221,0,equal,1
+4,jpeg30,raw_nearest mean PSNR (dB),36.493033058440204,36.49302206766445,-1.0990775756170024e-05,within 0.001,1
+4,jpeg30,raw_nearest loss count,4,4,0,equal,1
+4,jpeg30,raw_nearest activation count,333,333,0,equal,1
+4,jpeg30,bicubic mean PSNR (dB),36.730561726831,36.73055159992167,-1.0126909330665512e-05,within 0.001,1
+4,jpeg30,bicubic loss count,4,4,0,equal,1
+4,jpeg30,bicubic activation count,351,351,0,equal,1
+4,jpeg30,learned mean PSNR (dB),39.763595354396664,39.76361113065027,1.5776253604826707e-05,within 0.001,1
+4,jpeg30,learned loss count,51,51,0,equal,1
+4,jpeg30,learned activation count,135,135,0,equal,1
+4,jpeg30,single policy raw_nearest accepted,29,29,0,equal,1
+4,jpeg30,single policy raw_nearest loss_e,0,0,0,equal,1
+4,jpeg30,single policy raw_nearest act_e,15,15,0,equal,1
+4,jpeg30,single policy bilinear accepted,265,265,0,equal,1
+4,jpeg30,single policy bilinear loss_e,7,7,0,equal,1
+4,jpeg30,single policy bilinear act_e,134,134,0,equal,1
+4,jpeg30,single policy bicubic accepted,2,2,0,equal,1
+4,jpeg30,single policy bicubic loss_e,1,1,0,equal,1
+4,jpeg30,single policy bicubic act_e,0,0,0,equal,1
+4,jpeg30,single policy smooth_bicubic accepted,161,160,-1,equal,0
+4,jpeg30,single policy smooth_bicubic loss_e,6,6,0,equal,1
+4,jpeg30,single policy smooth_bicubic act_e,70,70,0,equal,1
+4,jpeg30,single policy unsharp_bicubic accepted,1,1,0,equal,1
+4,jpeg30,single policy unsharp_bicubic loss_e,0,0,0,equal,1
+4,jpeg30,single policy unsharp_bicubic act_e,0,0,0,equal,1
+4,jpeg30,single policy learned accepted,120,120,0,equal,1
+4,jpeg30,single policy learned loss_e,27,27,0,equal,1
+4,jpeg30,single policy learned act_e,1,1,0,equal,1
+4,jpeg30,single policy restoration_pool accepted,218,218,0,equal,1
+4,jpeg30,single policy restoration_pool loss_e,10,10,0,equal,1
+4,jpeg30,single policy restoration_pool act_e,95,95,0,equal,1
+4,jpeg30,single policy action_pool accepted,221,221,0,equal,1
+4,jpeg30,single policy action_pool loss_e,10,10,0,equal,1
+4,jpeg30,single policy action_pool act_e,103,103,0,equal,1
+4,jpeg50,image-action rows,2676,2676,0,equal,1
+4,jpeg50,class or incident labels that differ,0,0,0,equal,1
+4,jpeg50,largest absolute difference of one row: pixel_recall,0.0,0.008196711540222168,0.008196711540222168,within 0.001,0
+4,jpeg50,largest absolute difference of one row: clean_fpr,0.0,3.152596764266491e-05,3.152596764266491e-05,within 0.001,1
+4,jpeg50,largest absolute difference of one row: psnr,0.0,0.01975250244140625,0.01975250244140625,within 0.001,0
+4,jpeg50,largest absolute difference of one row: entropy,0.0,2.283044159412384e-05,2.283044159412384e-05,within 0.001,1
+4,jpeg50,largest absolute difference of one row: detector_disagreement,0.0,3.861449658870697e-05,3.861449658870697e-05,within 0.001,1
+4,jpeg50,portfolio acceptance decisions that differ,0,0,0,equal,1
+4,jpeg50,portfolio accepted,231,231,0,equal,1
+4,jpeg50,portfolio loss_e,6,6,0,equal,1
+4,jpeg50,portfolio loss_n,217,217,0,equal,1
+4,jpeg50,portfolio act_e,51,51,0,equal,1
+4,jpeg50,portfolio act_n,231,231,0,equal,1
+4,jpeg50,raw_nearest mean PSNR (dB),37.49817339721817,37.49817234518282,-1.0520353441734187e-06,within 0.001,1
+4,jpeg50,raw_nearest loss count,4,4,0,equal,1
+4,jpeg50,raw_nearest activation count,273,273,0,equal,1
+4,jpeg50,bicubic mean PSNR (dB),37.88706620391709,37.88706543413513,-7.697819555119167e-07,within 0.001,1
+4,jpeg50,bicubic loss count,4,4,0,equal,1
+4,jpeg50,bicubic activation count,281,281,0,equal,1
+4,jpeg50,learned mean PSNR (dB),40.25807780107575,40.258063940723915,-1.3860351835148776e-05,within 0.001,1
+4,jpeg50,learned loss count,54,54,0,equal,1
+4,jpeg50,learned activation count,123,123,0,equal,1
+4,jpeg50,single policy raw_nearest accepted,83,83,0,equal,1
+4,jpeg50,single policy raw_nearest loss_e,0,0,0,equal,1
+4,jpeg50,single policy raw_nearest act_e,28,28,0,equal,1
+4,jpeg50,single policy bilinear accepted,266,266,0,equal,1
+4,jpeg50,single policy bilinear loss_e,6,6,0,equal,1
+4,jpeg50,single policy bilinear act_e,76,76,0,equal,1
+4,jpeg50,single policy bicubic accepted,5,5,0,equal,1
+4,jpeg50,single policy bicubic loss_e,1,1,0,equal,1
+4,jpeg50,single policy bicubic act_e,0,0,0,equal,1
+4,jpeg50,single policy smooth_bicubic accepted,188,188,0,equal,1
+4,jpeg50,single policy smooth_bicubic loss_e,5,5,0,equal,1
+4,jpeg50,single policy smooth_bicubic act_e,50,50,0,equal,1
+4,jpeg50,single policy unsharp_bicubic accepted,4,4,0,equal,1
+4,jpeg50,single policy unsharp_bicubic loss_e,1,1,0,equal,1
+4,jpeg50,single policy unsharp_bicubic act_e,0,0,0,equal,1
+4,jpeg50,single policy learned accepted,201,201,0,equal,1
+4,jpeg50,single policy learned loss_e,30,30,0,equal,1
+4,jpeg50,single policy learned act_e,13,13,0,equal,1
+4,jpeg50,single policy restoration_pool accepted,224,224,0,equal,1
+4,jpeg50,single policy restoration_pool loss_e,6,6,0,equal,1
+4,jpeg50,single policy restoration_pool act_e,40,40,0,equal,1
+4,jpeg50,single policy action_pool accepted,231,231,0,equal,1
+4,jpeg50,single policy action_pool loss_e,6,6,0,equal,1
+4,jpeg50,single policy action_pool act_e,51,51,0,equal,1
+4,jpeg70,image-action rows,2676,2676,0,equal,1
+4,jpeg70,class or incident labels that differ,0,0,0,equal,1
+4,jpeg70,largest absolute difference of one row: pixel_recall,0.0,0.0032085776329040527,0.0032085776329040527,within 0.001,0
+4,jpeg70,largest absolute difference of one row: clean_fpr,0.0,3.495253622531891e-05,3.495253622531891e-05,within 0.001,1
+4,jpeg70,largest absolute difference of one row: psnr,0.0,0.0029449462890625,0.0029449462890625,within 0.001,0
+4,jpeg70,largest absolute difference of one row: entropy,0.0,4.7936104238033295e-05,4.7936104238033295e-05,within 0.001,1
+4,jpeg70,largest absolute difference of one row: detector_disagreement,0.0,6.291735917329788e-05,6.291735917329788e-05,within 0.001,1
+4,jpeg70,portfolio acceptance decisions that differ,0,0,0,equal,1
+4,jpeg70,portfolio accepted,272,272,0,equal,1
+4,jpeg70,portfolio loss_e,6,6,0,equal,1
+4,jpeg70,portfolio loss_n,257,257,0,equal,1
+4,jpeg70,portfolio act_e,54,54,0,equal,1
+4,jpeg70,portfolio act_n,272,272,0,equal,1
+4,jpeg70,raw_nearest mean PSNR (dB),37.797474694358925,37.797465516847346,-9.177511579139264e-06,within 0.001,1
+4,jpeg70,raw_nearest loss count,4,4,0,equal,1
+4,jpeg70,raw_nearest activation count,205,205,0,equal,1
+4,jpeg70,bicubic mean PSNR (dB),38.15119350330712,38.151184894578876,-8.608728244041686e-06,within 0.001,1
+4,jpeg70,bicubic loss count,4,4,0,equal,1
+4,jpeg70,bicubic activation count,218,218,0,equal,1
+4,jpeg70,learned mean PSNR (dB),40.40471892934209,40.404736420498836,1.749115674698487e-05,within 0.001,1
+4,jpeg70,learned loss count,54,54,0,equal,1
+4,jpeg70,learned activation count,109,109,0,equal,1
+4,jpeg70,single policy raw_nearest accepted,157,157,0,equal,1
+4,jpeg70,single policy raw_nearest loss_e,1,1,0,equal,1
+4,jpeg70,single policy raw_nearest act_e,32,32,0,equal,1
+4,jpeg70,single policy bilinear accepted,268,268,0,equal,1
+4,jpeg70,single policy bilinear loss_e,8,8,0,equal,1
+4,jpeg70,single policy bilinear act_e,43,43,0,equal,1
+4,jpeg70,single policy bicubic accepted,11,11,0,equal,1
+4,jpeg70,single policy bicubic loss_e,1,1,0,equal,1
+4,jpeg70,single policy bicubic act_e,0,0,0,equal,1
+4,jpeg70,single policy smooth_bicubic accepted,205,205,0,equal,1
+4,jpeg70,single policy smooth_bicubic loss_e,5,5,0,equal,1
+4,jpeg70,single policy smooth_bicubic act_e,31,31,0,equal,1
+4,jpeg70,single policy unsharp_bicubic accepted,13,13,0,equal,1
+4,jpeg70,single policy unsharp_bicubic loss_e,1,1,0,equal,1
+4,jpeg70,single policy unsharp_bicubic act_e,1,1,0,equal,1
+4,jpeg70,single policy learned accepted,230,230,0,equal,1
+4,jpeg70,single policy learned loss_e,30,30,0,equal,1
+4,jpeg70,single policy learned act_e,17,17,0,equal,1
+4,jpeg70,single policy restoration_pool accepted,245,245,0,equal,1
+4,jpeg70,single policy restoration_pool loss_e,8,8,0,equal,1
+4,jpeg70,single policy restoration_pool act_e,23,23,0,equal,1
+4,jpeg70,single policy action_pool accepted,272,272,0,equal,1
+4,jpeg70,single policy action_pool loss_e,6,6,0,equal,1
+4,jpeg70,single policy action_pool act_e,54,54,0,equal,1
+5,nominal,image-action rows,2676,2676,0,equal,1
+5,nominal,class or incident labels that differ,0,0,0,equal,1
+5,nominal,largest absolute difference of one row: pixel_recall,0.0,0.010989012196660042,0.010989012196660042,within 0.001,0
+5,nominal,largest absolute difference of one row: clean_fpr,0.0,3.187684342265129e-05,3.187684342265129e-05,within 0.001,1
+5,nominal,largest absolute difference of one row: psnr,0.0,0.000110626220703125,0.000110626220703125,within 0.001,1
+5,nominal,largest absolute difference of one row: entropy,0.0,8.061528205871582e-06,8.061528205871582e-06,within 0.001,1
+5,nominal,largest absolute difference of one row: detector_disagreement,0.0,1.2680888175964355e-05,1.2680888175964355e-05,within 0.001,1
+5,nominal,portfolio acceptance decisions that differ,0,0,0,equal,1
+5,nominal,portfolio accepted,216,216,0,equal,1
+5,nominal,portfolio loss_e,12,12,0,equal,1
+5,nominal,portfolio loss_n,206,206,0,equal,1
+5,nominal,portfolio act_e,3,3,0,equal,1
+5,nominal,portfolio act_n,216,216,0,equal,1
+5,nominal,raw_nearest mean PSNR (dB),32.219390364505784,32.21939034312295,-2.1382831505434297e-08,within 0.001,1
+5,nominal,raw_nearest loss count,196,196,0,equal,1
+5,nominal,raw_nearest activation count,18,18,0,equal,1
+5,nominal,bicubic mean PSNR (dB),33.47641100691038,33.476410899996225,-1.0691415752717148e-07,within 0.001,1
+5,nominal,bicubic loss count,197,197,0,equal,1
+5,nominal,bicubic activation count,16,16,0,equal,1
+5,nominal,learned mean PSNR (dB),39.43165625157378,39.43165904844823,2.796874454702447e-06,within 0.001,1
+5,nominal,learned loss count,26,26,0,equal,1
+5,nominal,learned activation count,305,305,0,equal,1
+5,nominal,single policy raw_nearest accepted,207,207,0,equal,1
+5,nominal,single policy raw_nearest loss_e,14,14,0,equal,1
+5,nominal,single policy raw_nearest act_e,1,1,0,equal,1
+5,nominal,single policy bilinear accepted,211,211,0,equal,1
+5,nominal,single policy bilinear loss_e,17,17,0,equal,1
+5,nominal,single policy bilinear act_e,0,0,0,equal,1
+5,nominal,single policy bicubic accepted,217,217,0,equal,1
+5,nominal,single policy bicubic loss_e,17,17,0,equal,1
+5,nominal,single policy bicubic act_e,1,1,0,equal,1
+5,nominal,single policy smooth_bicubic accepted,215,215,0,equal,1
+5,nominal,single policy smooth_bicubic loss_e,18,18,0,equal,1
+5,nominal,single policy smooth_bicubic act_e,0,0,0,equal,1
+5,nominal,single policy unsharp_bicubic accepted,218,218,0,equal,1
+5,nominal,single policy unsharp_bicubic loss_e,13,13,0,equal,1
+5,nominal,single policy unsharp_bicubic act_e,3,3,0,equal,1
+5,nominal,single policy restoration_pool accepted,204,204,0,equal,1
+5,nominal,single policy restoration_pool loss_e,4,4,0,equal,1
+5,nominal,single policy restoration_pool act_e,3,3,0,equal,1
+5,nominal,single policy action_pool accepted,202,202,0,equal,1
+5,nominal,single policy action_pool loss_e,2,2,0,equal,1
+5,nominal,single policy action_pool act_e,3,3,0,equal,1
+5,jpeg30,image-action rows,2676,2676,0,equal,1
+5,jpeg30,class or incident labels that differ,0,0,0,equal,1
+5,jpeg30,largest absolute difference of one row: pixel_recall,0.0,0.004545450210571289,0.004545450210571289,within 0.001,0
+5,jpeg30,largest absolute difference of one row: clean_fpr,0.0,0.00016999989748001099,0.00016999989748001099,within 0.001,1
+5,jpeg30,largest absolute difference of one row: psnr,0.0,0.0102386474609375,0.0102386474609375,within 0.001,0
+5,jpeg30,largest absolute difference of one row: entropy,0.0,5.1371753215789795e-05,5.1371753215789795e-05,within 0.001,1
+5,jpeg30,largest absolute difference of one row: detector_disagreement,0.0,6.355717778205872e-05,6.355717778205872e-05,within 0.001,1
+5,jpeg30,portfolio acceptance decisions that differ,0,0,0,equal,1
+5,jpeg30,portfolio accepted,8,8,0,equal,1
+5,jpeg30,portfolio loss_e,0,0,0,equal,1
+5,jpeg30,portfolio loss_n,5,5,0,equal,1
+5,jpeg30,portfolio act_e,5,5,0,equal,1
+5,jpeg30,portfolio act_n,8,8,0,equal,1
+5,jpeg30,raw_nearest mean PSNR (dB),36.493033058440204,36.49302206766445,-1.0990775756170024e-05,within 0.001,1
+5,jpeg30,raw_nearest loss count,1,1,0,equal,1
+5,jpeg30,raw_nearest activation count,438,438,0,equal,1
+5,jpeg30,bicubic mean PSNR (dB),36.730561726831,36.73055159992167,-1.0126909330665512e-05,within 0.001,1
+5,jpeg30,bicubic loss count,1,1,0,equal,1
+5,jpeg30,bicubic activation count,438,438,0,equal,1
+5,jpeg30,learned mean PSNR (dB),39.48136138060703,39.48139230445896,3.092385193070868e-05,within 0.001,1
+5,jpeg30,learned loss count,22,22,0,equal,1
+5,jpeg30,learned activation count,321,321,0,equal,1
+5,jpeg30,single policy raw_nearest accepted,31,31,0,equal,1
+5,jpeg30,single policy raw_nearest loss_e,0,0,0,equal,1
+5,jpeg30,single policy raw_nearest act_e,29,29,0,equal,1
+5,jpeg30,single policy bilinear accepted,0,0,0,equal,1
+5,jpeg30,single policy bilinear loss_e,0,0,0,equal,1
+5,jpeg30,single policy bilinear act_e,0,0,0,equal,1
+5,jpeg30,single policy bicubic accepted,11,11,0,equal,1
+5,jpeg30,single policy bicubic loss_e,0,0,0,equal,1
+5,jpeg30,single policy bicubic act_e,5,5,0,equal,1
+5,jpeg30,single policy smooth_bicubic accepted,0,0,0,equal,1
+5,jpeg30,single policy smooth_bicubic loss_e,0,0,0,equal,1
+5,jpeg30,single policy smooth_bicubic act_e,0,0,0,equal,1
+5,jpeg30,single policy unsharp_bicubic accepted,10,10,0,equal,1
+5,jpeg30,single policy unsharp_bicubic loss_e,0,0,0,equal,1
+5,jpeg30,single policy unsharp_bicubic act_e,5,5,0,equal,1
+5,jpeg30,single policy restoration_pool accepted,16,16,0,equal,1
+5,jpeg30,single policy restoration_pool loss_e,8,8,0,equal,1
+5,jpeg30,single policy restoration_pool act_e,2,2,0,equal,1
+5,jpeg30,single policy action_pool accepted,18,18,0,equal,1
+5,jpeg30,single policy action_pool loss_e,5,5,0,equal,1
+5,jpeg30,single policy action_pool act_e,7,7,0,equal,1
+5,jpeg50,image-action rows,2676,2676,0,equal,1
+5,jpeg50,class or incident labels that differ,0,0,0,equal,1
+5,jpeg50,largest absolute difference of one row: pixel_recall,0.0,0.0018483996391296387,0.0018483996391296387,within 0.001,0
+5,jpeg50,largest absolute difference of one row: clean_fpr,0.0,0.00017266534268856049,0.00017266534268856049,within 0.001,1
+5,jpeg50,largest absolute difference of one row: psnr,0.0,0.022823333740234375,0.022823333740234375,within 0.001,0
+5,jpeg50,largest absolute difference of one row: entropy,0.0,0.00011385232210159302,0.00011385232210159302,within 0.001,1
+5,jpeg50,largest absolute difference of one row: detector_disagreement,0.0,0.0001942850649356842,0.0001942850649356842,within 0.001,1
+5,jpeg50,portfolio acceptance decisions that differ,0,0,0,equal,1
+5,jpeg50,portfolio accepted,6,6,0,equal,1
+5,jpeg50,portfolio loss_e,0,0,0,equal,1
+5,jpeg50,portfolio loss_n,2,2,0,equal,1
+5,jpeg50,portfolio act_e,1,1,0,equal,1
+5,jpeg50,portfolio act_n,6,6,0,equal,1
+5,jpeg50,raw_nearest mean PSNR (dB),37.49817339721817,37.49817234518282,-1.0520353441734187e-06,within 0.001,1
+5,jpeg50,raw_nearest loss count,1,1,0,equal,1
+5,jpeg50,raw_nearest activation count,436,436,0,equal,1
+5,jpeg50,bicubic mean PSNR (dB),37.88706620391709,37.88706543413513,-7.697819555119167e-07,within 0.001,1
+5,jpeg50,bicubic loss count,1,1,0,equal,1
+5,jpeg50,bicubic activation count,437,437,0,equal,1
+5,jpeg50,learned mean PSNR (dB),39.95734766887443,39.95730287184095,-4.4797033474708314e-05,within 0.001,1
+5,jpeg50,learned loss count,23,23,0,equal,1
+5,jpeg50,learned activation count,298,298,0,equal,1
+5,jpeg50,single policy raw_nearest accepted,29,29,0,equal,1
+5,jpeg50,single policy raw_nearest loss_e,0,0,0,equal,1
+5,jpeg50,single policy raw_nearest act_e,21,21,0,equal,1
+5,jpeg50,single policy bilinear accepted,2,2,0,equal,1
+5,jpeg50,single policy bilinear loss_e,0,0,0,equal,1
+5,jpeg50,single policy bilinear act_e,0,0,0,equal,1
+5,jpeg50,single policy bicubic accepted,17,17,0,equal,1
+5,jpeg50,single policy bicubic loss_e,0,0,0,equal,1
+5,jpeg50,single policy bicubic act_e,10,10,0,equal,1
+5,jpeg50,single policy smooth_bicubic accepted,2,2,0,equal,1
+5,jpeg50,single policy smooth_bicubic loss_e,0,0,0,equal,1
+5,jpeg50,single policy smooth_bicubic act_e,0,0,0,equal,1
+5,jpeg50,single policy unsharp_bicubic accepted,6,6,0,equal,1
+5,jpeg50,single policy unsharp_bicubic loss_e,0,0,0,equal,1
+5,jpeg50,single policy unsharp_bicubic act_e,1,1,0,equal,1
+5,jpeg50,single policy restoration_pool accepted,19,19,0,equal,1
+5,jpeg50,single policy restoration_pool loss_e,8,8,0,equal,1
+5,jpeg50,single policy restoration_pool act_e,2,2,0,equal,1
+5,jpeg50,single policy action_pool accepted,20,20,0,equal,1
+5,jpeg50,single policy action_pool loss_e,3,3,0,equal,1
+5,jpeg50,single policy action_pool act_e,10,10,0,equal,1
+5,jpeg70,image-action rows,2676,2676,0,equal,1
+5,jpeg70,class or incident labels that differ,0,0,0,equal,1
+5,jpeg70,largest absolute difference of one row: pixel_recall,0.0,0.0014814883470535278,0.0014814883470535278,within 0.001,0
+5,jpeg70,largest absolute difference of one row: clean_fpr,0.0,9.42419283092022e-05,9.42419283092022e-05,within 0.001,1
+5,jpeg70,largest absolute difference of one row: psnr,0.0,0.0029449462890625,0.0029449462890625,within 0.001,0
+5,jpeg70,largest absolute difference of one row: entropy,0.0,0.0006736330687999725,0.0006736330687999725,within 0.001,1
+5,jpeg70,largest absolute difference of one row: detector_disagreement,0.0,0.00034640543162822723,0.00034640543162822723,within 0.001,1
+5,jpeg70,portfolio acceptance decisions that differ,0,0,0,equal,1
+5,jpeg70,portfolio accepted,79,79,0,equal,1
+5,jpeg70,portfolio loss_e,1,1,0,equal,1
+5,jpeg70,portfolio loss_n,75,75,0,equal,1
+5,jpeg70,portfolio act_e,72,72,0,equal,1
+5,jpeg70,portfolio act_n,79,79,0,equal,1
+5,jpeg70,raw_nearest mean PSNR (dB),37.797474694358925,37.797465516847346,-9.177511579139264e-06,within 0.001,1
+5,jpeg70,raw_nearest loss count,2,2,0,equal,1
+5,jpeg70,raw_nearest activation count,417,417,0,equal,1
+5,jpeg70,bicubic mean PSNR (dB),38.15119350330712,38.151184894578876,-8.608728244041686e-06,within 0.001,1
+5,jpeg70,bicubic loss count,2,2,0,equal,1
+5,jpeg70,bicubic activation count,416,416,0,equal,1
+5,jpeg70,learned mean PSNR (dB),40.08424668247924,40.084247294028245,6.115490052138739e-07,within 0.001,1
+5,jpeg70,learned loss count,22,22,0,equal,1
+5,jpeg70,learned activation count,290,290,0,equal,1
+5,jpeg70,single policy raw_nearest accepted,123,123,0,equal,1
+5,jpeg70,single policy raw_nearest loss_e,1,1,0,equal,1
+5,jpeg70,single policy raw_nearest act_e,110,110,0,equal,1
+5,jpeg70,single policy bilinear accepted,4,4,0,equal,1
+5,jpeg70,single policy bilinear loss_e,0,0,0,equal,1
+5,jpeg70,single policy bilinear act_e,0,0,0,equal,1
+5,jpeg70,single policy bicubic accepted,55,55,0,equal,1
+5,jpeg70,single policy bicubic loss_e,2,2,0,equal,1
+5,jpeg70,single policy bicubic act_e,39,39,0,equal,1
+5,jpeg70,single policy smooth_bicubic accepted,8,8,0,equal,1
+5,jpeg70,single policy smooth_bicubic loss_e,1,1,0,equal,1
+5,jpeg70,single policy smooth_bicubic act_e,0,0,0,equal,1
+5,jpeg70,single policy unsharp_bicubic accepted,84,84,0,equal,1
+5,jpeg70,single policy unsharp_bicubic loss_e,1,1,0,equal,1
+5,jpeg70,single policy unsharp_bicubic act_e,77,77,0,equal,1
+5,jpeg70,single policy restoration_pool accepted,79,79,0,equal,1
+5,jpeg70,single policy restoration_pool loss_e,8,8,0,equal,1
+5,jpeg70,single policy restoration_pool act_e,39,39,0,equal,1
+5,jpeg70,single policy action_pool accepted,79,79,0,equal,1
+5,jpeg70,single policy action_pool loss_e,5,5,0,equal,1
+5,jpeg70,single policy action_pool act_e,52,52,0,equal,1

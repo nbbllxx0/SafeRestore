@@ -1,0 +1,128 @@
+{
+ "verdict": "go",
+ "designated_qualified": 200,
+ "required": 180,
+ "first_version_designated_qualified": 117,
+ "designated_policies_kept": {
+  "bicubic": 2,
+  "restoration_pool": 34,
+  "action_pool": 149,
+  "smooth_bicubic": 13,
+  "raw_nearest": 2
+ },
+ "accepted_share_in_qualified_draws": {
+  "lowest": 0.8062,
+  "median": 0.994,
+  "highest": 1.0
+ },
+ "constant_score_models": [],
+ "fitted_files": {
+  "listed_files": 56,
+  "programs_among_them": 35,
+  "do_not_verify": []
+ },
+ "reserved_identifiers": 1320,
+ "access": {
+  "train": {
+   "events": {
+    "start": 5,
+    "denied": 65,
+    "authorised": 25
+   },
+   "image_identifiers_named": 0,
+   "reserved_among_them": 0,
+   "outside_development_roles": 0,
+   "authorised": [
+    "checkpoint_selection: 254",
+    "preview_source: 404",
+    "score_fitting: 406",
+    "training: 1788",
+    "tuning: 352"
+   ],
+   "denied": {
+    "binary file without a provenance note: common.cpython-312.pyc": 5,
+    "compiled library not reviewed: _wmi.pyd": 5,
+    "child process other than guarded Python: cmd.exe": 15,
+    "compiled library not reviewed: _ssl.pyd": 25,
+    "compiled library not reviewed: _imagingft.cp312-win_amd64.pyd": 5,
+    "compiled library not reviewed: _psutil_windows.pyd": 10
+   }
+  },
+  "preview": {
+   "events": {
+    "start": 1,
+    "denied": 13,
+    "authorised": 3
+   },
+   "image_identifiers_named": 0,
+   "reserved_among_them": 0,
+   "outside_development_roles": 0,
+   "authorised": [
+    "preview_source: 404",
+    "score_fitting: 406",
+    "tuning: 352"
+   ],
+   "denied": {
+    "compiled library not reviewed: _wmi.pyd": 1,
+    "binary file without a provenance note: common.cpython-312.pyc": 1,
+    "child process other than guarded Python: cmd.exe": 3,
+    "compiled library not reviewed: _ssl.pyd": 5,
+    "compiled library not reviewed: _imagingft.cp312-win_amd64.pyd": 1,
+    "compiled library not reviewed: _psutil_windows.pyd": 2
+   }
+  },
+  "freeze": {
+   "events": {
+    "start": 1,
+    "denied": 13,
+    "authorised": 1
+   },
+   "image_identifiers_named": 0,
+   "reserved_among_them": 0,
+   "outside_development_roles": 0,
+   "authorised": [
+    "tuning: 352"
+   ],
+   "denied": {
+    "binary file without a provenance note: common.cpython-312.pyc": 1,
+    "compiled library not reviewed: _wmi.pyd": 1,
+    "child process other than guarded Python: cmd.exe": 3,
+    "compiled library not reviewed: _ssl.pyd": 5,
+    "compiled library not reviewed: _imagingft.cp312-win_amd64.pyd": 1,
+    "compiled library not reviewed: _psutil_windows.pyd": 2
+   }
+  },
+  "count_masks": {
+   "events": {
+    "start": 2,
+    "denied": 3,
+    "authorised": 5
+   },
+   "image_identifiers_named": 0,
+   "reserved_among_them": 0,
+   "outside_development_roles": 0,
+   "authorised": [
+    "checkpoint_selection: 254",
+    "preview_source: 404",
+    "score_fitting: 406",
+    "training: 1788",
+    "tuning: 352"
+   ],
+   "denied": {
+    "compiled library not reviewed: _wmi.pyd": 2,
+    "text cache without a provenance note: development_roles.json": 1
+   }
+  }
+ },
+ "identifiers_in_notes_of_fitted_files": 3204,
+ "reserved_in_notes": 0,
+ "study_state": "protocol_approved",
+ "steps_taken": [
+  "protocol_approved"
+ ],
+ "files_that_only_a_go_may_produce": [
+  "tim_r2\\T4_gpt\\study\\frozen_decisions.json",
+  "tim_r2\\T4_gpt\\study\\fitted_artifacts.json",
+  "tim_r2\\T3_gpt\\approvals\\qualification_open.request.json"
+ ]
+}

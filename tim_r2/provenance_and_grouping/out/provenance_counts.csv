@@ -1,0 +1,7 @@
+reported_role,images,training_in_partition_1,training_in_partition_3,training_in_both,training_in_either,in_another_evaluated_role_before
+detector_val,431,295,293,201,387,160
+calibration,461,314,333,223,424,176
+tuning,132,92,99,68,123,49
+hold-out,329,222,234,155,301,127
+test,446,306,328,218,416,151
+shift_test,67,0,0,0,0,0

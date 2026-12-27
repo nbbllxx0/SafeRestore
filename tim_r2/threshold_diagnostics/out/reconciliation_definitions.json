@@ -1,0 +1,14 @@
+{
+ "rows": 100860,
+ "loss_label_not_implied_by_stored_recall": 0,
+ "activation_label_not_implied_by_stored_rate": 0,
+ "stored_recall_not_a_count_over_this_mask_area": 0,
+ "stored_rate_not_a_count_over_this_clean_area": 0,
+ "kolektor_rows_with_stored_areas": 58710,
+ "kolektor_area_differences": 0,
+ "incident_labels_different_now": {
+  "evidence_loss": 4,
+  "activation": 12
+ },
+ "largest_pixel_gap_at_a_changed_label": 11
+}

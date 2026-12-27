@@ -1,0 +1,1951 @@
+repetition,noise,eight_bit,compression,scope,portfolio_policy,metric,events,denominator,value
+1,present,0,none,acquired image,,PSNR (dB),,446,32.219390415824584
+1,present,0,none,acquired image,,evidence loss,250,430,0.5813953488372093
+1,present,0,none,acquired image,,activation,5,446,0.011210762331838564
+1,present,0,none,acquired image,,"activation, defective",5,430,0.011627906976744186
+1,present,0,none,acquired image,,"activation, clean",0,16,0.0
+1,present,0,none,bilinear,,PSNR (dB),,446,34.82674818509363
+1,present,0,none,bilinear,,evidence loss,232,430,0.5395348837209303
+1,present,0,none,bilinear,,activation,6,446,0.013452914798206279
+1,present,0,none,bilinear,,"activation, defective",6,430,0.013953488372093023
+1,present,0,none,bilinear,,"activation, clean",0,16,0.0
+1,present,0,none,bicubic,,PSNR (dB),,446,33.476410959868154
+1,present,0,none,bicubic,,evidence loss,247,430,0.5744186046511628
+1,present,0,none,bicubic,,activation,5,446,0.011210762331838564
+1,present,0,none,bicubic,,"activation, defective",5,430,0.011627906976744186
+1,present,0,none,bicubic,,"activation, clean",0,16,0.0
+1,present,0,none,smoothed bicubic,,PSNR (dB),,446,34.50894581576634
+1,present,0,none,smoothed bicubic,,evidence loss,234,430,0.5441860465116279
+1,present,0,none,smoothed bicubic,,activation,6,446,0.013452914798206279
+1,present,0,none,smoothed bicubic,,"activation, defective",6,430,0.013953488372093023
+1,present,0,none,smoothed bicubic,,"activation, clean",0,16,0.0
+1,present,0,none,sharpened bicubic,,PSNR (dB),,446,31.56702092944774
+1,present,0,none,sharpened bicubic,,evidence loss,251,430,0.5837209302325581
+1,present,0,none,sharpened bicubic,,activation,5,446,0.011210762331838564
+1,present,0,none,sharpened bicubic,,"activation, defective",5,430,0.011627906976744186
+1,present,0,none,sharpened bicubic,,"activation, clean",0,16,0.0
+1,present,0,none,learned,,PSNR (dB),,446,39.79422107405727
+1,present,0,none,learned,,evidence loss,23,430,0.053488372093023255
+1,present,0,none,learned,,activation,174,446,0.3901345291479821
+1,present,0,none,learned,,"activation, defective",174,430,0.4046511627906977
+1,present,0,none,learned,,"activation, clean",0,16,0.0
+1,present,0,none,portfolio,sharpened bicubic,acceptance,177,446,0.3968609865470852
+1,present,0,none,portfolio,sharpened bicubic,"acceptance, defective",167,430,0.3883720930232558
+1,present,0,none,portfolio,sharpened bicubic,"acceptance, clean",10,16,0.625
+1,present,0,none,portfolio,sharpened bicubic,"evidence loss, accepted",13,167,0.07784431137724551
+1,present,0,none,portfolio,sharpened bicubic,"activation, accepted",1,177,0.005649717514124294
+1,present,0,none,portfolio,sharpened bicubic,"activation, accepted defective",1,167,0.005988023952095809
+1,present,0,none,portfolio,sharpened bicubic,"activation, accepted clean",0,10,0.0
+1,present,0,none,portfolio,sharpened bicubic,"evidence loss, joint",13,430,0.030232558139534883
+1,present,0,none,portfolio,sharpened bicubic,"activation, joint",1,446,0.002242152466367713
+1,absent,0,none,acquired image,,PSNR (dB),,446,39.011533202611815
+1,absent,0,none,acquired image,,evidence loss,2,430,0.004651162790697674
+1,absent,0,none,acquired image,,activation,58,446,0.13004484304932734
+1,absent,0,none,acquired image,,"activation, defective",58,430,0.13488372093023257
+1,absent,0,none,acquired image,,"activation, clean",0,16,0.0
+1,absent,0,none,bilinear,,PSNR (dB),,446,38.69347771614656
+1,absent,0,none,bilinear,,evidence loss,3,430,0.0069767441860465115
+1,absent,0,none,bilinear,,activation,56,446,0.12556053811659193
+1,absent,0,none,bilinear,,"activation, defective",56,430,0.13023255813953488
+1,absent,0,none,bilinear,,"activation, clean",0,16,0.0
+1,absent,0,none,bicubic,,PSNR (dB),,446,39.652179495636126
+1,absent,0,none,bicubic,,evidence loss,2,430,0.004651162790697674
+1,absent,0,none,bicubic,,activation,63,446,0.1412556053811659
+1,absent,0,none,bicubic,,"activation, defective",63,430,0.14651162790697675
+1,absent,0,none,bicubic,,"activation, clean",0,16,0.0
+1,absent,0,none,smoothed bicubic,,PSNR (dB),,446,38.32213957320414
+1,absent,0,none,smoothed bicubic,,evidence loss,2,430,0.004651162790697674
+1,absent,0,none,smoothed bicubic,,activation,62,446,0.13901345291479822
+1,absent,0,none,smoothed bicubic,,"activation, defective",62,430,0.14418604651162792
+1,absent,0,none,smoothed bicubic,,"activation, clean",0,16,0.0
+1,absent,0,none,sharpened bicubic,,PSNR (dB),,446,40.672534168568426
+1,absent,0,none,sharpened bicubic,,evidence loss,2,430,0.004651162790697674
+1,absent,0,none,sharpened bicubic,,activation,66,446,0.14798206278026907
+1,absent,0,none,sharpened bicubic,,"activation, defective",66,430,0.15348837209302327
+1,absent,0,none,sharpened bicubic,,"activation, clean",0,16,0.0
+1,absent,0,none,learned,,PSNR (dB),,446,40.708740088971744
+1,absent,0,none,learned,,evidence loss,18,430,0.04186046511627907
+1,absent,0,none,learned,,activation,118,446,0.2645739910313901
+1,absent,0,none,learned,,"activation, defective",118,430,0.2744186046511628
+1,absent,0,none,learned,,"activation, clean",0,16,0.0
+1,absent,0,none,portfolio,sharpened bicubic,acceptance,73,446,0.16367713004484305
+1,absent,0,none,portfolio,sharpened bicubic,"acceptance, defective",61,430,0.14186046511627906
+1,absent,0,none,portfolio,sharpened bicubic,"acceptance, clean",12,16,0.75
+1,absent,0,none,portfolio,sharpened bicubic,"evidence loss, accepted",1,61,0.01639344262295082
+1,absent,0,none,portfolio,sharpened bicubic,"activation, accepted",0,73,0.0
+1,absent,0,none,portfolio,sharpened bicubic,"activation, accepted defective",0,61,0.0
+1,absent,0,none,portfolio,sharpened bicubic,"activation, accepted clean",0,12,0.0
+1,absent,0,none,portfolio,sharpened bicubic,"evidence loss, joint",1,430,0.002325581395348837
+1,absent,0,none,portfolio,sharpened bicubic,"activation, joint",0,446,0.0
+1,absent,1,none,acquired image,,PSNR (dB),,446,38.95719472602878
+1,absent,1,none,acquired image,,evidence loss,3,430,0.0069767441860465115
+1,absent,1,none,acquired image,,activation,50,446,0.11210762331838565
+1,absent,1,none,acquired image,,"activation, defective",50,430,0.11627906976744186
+1,absent,1,none,acquired image,,"activation, clean",0,16,0.0
+1,absent,1,none,bilinear,,PSNR (dB),,446,38.672725326811786
+1,absent,1,none,bilinear,,evidence loss,3,430,0.0069767441860465115
+1,absent,1,none,bilinear,,activation,53,446,0.11883408071748879
+1,absent,1,none,bilinear,,"activation, defective",53,430,0.12325581395348838
+1,absent,1,none,bilinear,,"activation, clean",0,16,0.0
+1,absent,1,none,bicubic,,PSNR (dB),,446,39.603136661341374
+1,absent,1,none,bicubic,,evidence loss,3,430,0.0069767441860465115
+1,absent,1,none,bicubic,,activation,56,446,0.12556053811659193
+1,absent,1,none,bicubic,,"activation, defective",56,430,0.13023255813953488
+1,absent,1,none,bicubic,,"activation, clean",0,16,0.0
+1,absent,1,none,smoothed bicubic,,PSNR (dB),,446,38.30353351558805
+1,absent,1,none,smoothed bicubic,,evidence loss,3,430,0.0069767441860465115
+1,absent,1,none,smoothed bicubic,,activation,55,446,0.12331838565022421
+1,absent,1,none,smoothed bicubic,,"activation, defective",55,430,0.12790697674418605
+1,absent,1,none,smoothed bicubic,,"activation, clean",0,16,0.0
+1,absent,1,none,sharpened bicubic,,PSNR (dB),,446,40.56270668645611
+1,absent,1,none,sharpened bicubic,,evidence loss,2,430,0.004651162790697674
+1,absent,1,none,sharpened bicubic,,activation,56,446,0.12556053811659193
+1,absent,1,none,sharpened bicubic,,"activation, defective",56,430,0.13023255813953488
+1,absent,1,none,sharpened bicubic,,"activation, clean",0,16,0.0
+1,absent,1,none,learned,,PSNR (dB),,446,40.70666210533792
+1,absent,1,none,learned,,evidence loss,18,430,0.04186046511627907
+1,absent,1,none,learned,,activation,117,446,0.2623318385650224
+1,absent,1,none,learned,,"activation, defective",117,430,0.27209302325581397
+1,absent,1,none,learned,,"activation, clean",0,16,0.0
+1,absent,1,none,portfolio,sharpened bicubic,acceptance,78,446,0.17488789237668162
+1,absent,1,none,portfolio,sharpened bicubic,"acceptance, defective",63,430,0.14651162790697675
+1,absent,1,none,portfolio,sharpened bicubic,"acceptance, clean",15,16,0.9375
+1,absent,1,none,portfolio,sharpened bicubic,"evidence loss, accepted",1,63,0.015873015873015872
+1,absent,1,none,portfolio,sharpened bicubic,"activation, accepted",0,78,0.0
+1,absent,1,none,portfolio,sharpened bicubic,"activation, accepted defective",0,63,0.0
+1,absent,1,none,portfolio,sharpened bicubic,"activation, accepted clean",0,15,0.0
+1,absent,1,none,portfolio,sharpened bicubic,"evidence loss, joint",1,430,0.002325581395348837
+1,absent,1,none,portfolio,sharpened bicubic,"activation, joint",0,446,0.0
+1,absent,1,q30,acquired image,,PSNR (dB),,446,36.49302416318201
+1,absent,1,q30,acquired image,,evidence loss,1,430,0.002325581395348837
+1,absent,1,q30,acquired image,,activation,429,446,0.9618834080717489
+1,absent,1,q30,acquired image,,"activation, defective",424,430,0.986046511627907
+1,absent,1,q30,acquired image,,"activation, clean",5,16,0.3125
+1,absent,1,q30,bilinear,,PSNR (dB),,446,36.66281554303362
+1,absent,1,q30,bilinear,,evidence loss,2,430,0.004651162790697674
+1,absent,1,q30,bilinear,,activation,408,446,0.9147982062780269
+1,absent,1,q30,bilinear,,"activation, defective",408,430,0.9488372093023256
+1,absent,1,q30,bilinear,,"activation, clean",0,16,0.0
+1,absent,1,q30,bicubic,,PSNR (dB),,446,36.730554379689856
+1,absent,1,q30,bicubic,,evidence loss,1,430,0.002325581395348837
+1,absent,1,q30,bicubic,,activation,435,446,0.9753363228699552
+1,absent,1,q30,bicubic,,"activation, defective",425,430,0.9883720930232558
+1,absent,1,q30,bicubic,,"activation, clean",10,16,0.625
+1,absent,1,q30,smoothed bicubic,,PSNR (dB),,446,36.455489564904184
+1,absent,1,q30,smoothed bicubic,,evidence loss,1,430,0.002325581395348837
+1,absent,1,q30,smoothed bicubic,,activation,417,446,0.9349775784753364
+1,absent,1,q30,smoothed bicubic,,"activation, defective",417,430,0.9697674418604652
+1,absent,1,q30,smoothed bicubic,,"activation, clean",0,16,0.0
+1,absent,1,q30,sharpened bicubic,,PSNR (dB),,446,36.71752194973386
+1,absent,1,q30,sharpened bicubic,,evidence loss,1,430,0.002325581395348837
+1,absent,1,q30,sharpened bicubic,,activation,435,446,0.9753363228699552
+1,absent,1,q30,sharpened bicubic,,"activation, defective",425,430,0.9883720930232558
+1,absent,1,q30,sharpened bicubic,,"activation, clean",10,16,0.625
+1,absent,1,q30,learned,,PSNR (dB),,446,39.784190353256704
+1,absent,1,q30,learned,,evidence loss,17,430,0.03953488372093023
+1,absent,1,q30,learned,,activation,182,446,0.4080717488789238
+1,absent,1,q30,learned,,"activation, defective",182,430,0.4232558139534884
+1,absent,1,q30,learned,,"activation, clean",0,16,0.0
+1,absent,1,q30,portfolio,sharpened bicubic,acceptance,0,446,0.0
+1,absent,1,q30,portfolio,sharpened bicubic,"acceptance, defective",0,430,0.0
+1,absent,1,q30,portfolio,sharpened bicubic,"acceptance, clean",0,16,0.0
+1,absent,1,q30,portfolio,sharpened bicubic,"evidence loss, accepted",0,0,
+1,absent,1,q30,portfolio,sharpened bicubic,"activation, accepted",0,0,
+1,absent,1,q30,portfolio,sharpened bicubic,"activation, accepted defective",0,0,
+1,absent,1,q30,portfolio,sharpened bicubic,"activation, accepted clean",0,0,
+1,absent,1,q30,portfolio,sharpened bicubic,"evidence loss, joint",0,430,0.0
+1,absent,1,q30,portfolio,sharpened bicubic,"activation, joint",0,446,0.0
+1,absent,1,q50,acquired image,,PSNR (dB),,446,37.49817094246903
+1,absent,1,q50,acquired image,,evidence loss,1,430,0.002325581395348837
+1,absent,1,q50,acquired image,,activation,405,446,0.9080717488789237
+1,absent,1,q50,acquired image,,"activation, defective",405,430,0.9418604651162791
+1,absent,1,q50,acquired image,,"activation, clean",0,16,0.0
+1,absent,1,q50,bilinear,,PSNR (dB),,446,37.5376615909183
+1,absent,1,q50,bilinear,,evidence loss,1,430,0.002325581395348837
+1,absent,1,q50,bilinear,,activation,359,446,0.804932735426009
+1,absent,1,q50,bilinear,,"activation, defective",359,430,0.8348837209302326
+1,absent,1,q50,bilinear,,"activation, clean",0,16,0.0
+1,absent,1,q50,bicubic,,PSNR (dB),,446,37.88706383469928
+1,absent,1,q50,bicubic,,evidence loss,1,430,0.002325581395348837
+1,absent,1,q50,bicubic,,activation,407,446,0.9125560538116592
+1,absent,1,q50,bicubic,,"activation, defective",407,430,0.9465116279069767
+1,absent,1,q50,bicubic,,"activation, clean",0,16,0.0
+1,absent,1,q50,smoothed bicubic,,PSNR (dB),,446,37.268995088312124
+1,absent,1,q50,smoothed bicubic,,evidence loss,1,430,0.002325581395348837
+1,absent,1,q50,smoothed bicubic,,activation,371,446,0.8318385650224215
+1,absent,1,q50,smoothed bicubic,,"activation, defective",371,430,0.8627906976744186
+1,absent,1,q50,smoothed bicubic,,"activation, clean",0,16,0.0
+1,absent,1,q50,sharpened bicubic,,PSNR (dB),,446,38.15024425951355
+1,absent,1,q50,sharpened bicubic,,evidence loss,1,430,0.002325581395348837
+1,absent,1,q50,sharpened bicubic,,activation,422,446,0.9461883408071748
+1,absent,1,q50,sharpened bicubic,,"activation, defective",422,430,0.9813953488372092
+1,absent,1,q50,sharpened bicubic,,"activation, clean",0,16,0.0
+1,absent,1,q50,learned,,PSNR (dB),,446,40.31290023102354
+1,absent,1,q50,learned,,evidence loss,17,430,0.03953488372093023
+1,absent,1,q50,learned,,activation,163,446,0.3654708520179372
+1,absent,1,q50,learned,,"activation, defective",163,430,0.37906976744186044
+1,absent,1,q50,learned,,"activation, clean",0,16,0.0
+1,absent,1,q50,portfolio,sharpened bicubic,acceptance,1,446,0.002242152466367713
+1,absent,1,q50,portfolio,sharpened bicubic,"acceptance, defective",0,430,0.0
+1,absent,1,q50,portfolio,sharpened bicubic,"acceptance, clean",1,16,0.0625
+1,absent,1,q50,portfolio,sharpened bicubic,"evidence loss, accepted",0,0,
+1,absent,1,q50,portfolio,sharpened bicubic,"activation, accepted",0,1,0.0
+1,absent,1,q50,portfolio,sharpened bicubic,"activation, accepted defective",0,0,
+1,absent,1,q50,portfolio,sharpened bicubic,"activation, accepted clean",0,1,0.0
+1,absent,1,q50,portfolio,sharpened bicubic,"evidence loss, joint",0,430,0.0
+1,absent,1,q50,portfolio,sharpened bicubic,"activation, joint",0,446,0.0
+1,absent,1,q70,acquired image,,PSNR (dB),,446,37.79747331730454
+1,absent,1,q70,acquired image,,evidence loss,2,430,0.004651162790697674
+1,absent,1,q70,acquired image,,activation,358,446,0.8026905829596412
+1,absent,1,q70,acquired image,,"activation, defective",358,430,0.8325581395348837
+1,absent,1,q70,acquired image,,"activation, clean",0,16,0.0
+1,absent,1,q70,bilinear,,PSNR (dB),,446,37.71476169551969
+1,absent,1,q70,bilinear,,evidence loss,2,430,0.004651162790697674
+1,absent,1,q70,bilinear,,activation,295,446,0.6614349775784754
+1,absent,1,q70,bilinear,,"activation, defective",295,430,0.686046511627907
+1,absent,1,q70,bilinear,,"activation, clean",0,16,0.0
+1,absent,1,q70,bicubic,,PSNR (dB),,446,38.151194576725295
+1,absent,1,q70,bicubic,,evidence loss,2,430,0.004651162790697674
+1,absent,1,q70,bicubic,,activation,362,446,0.8116591928251121
+1,absent,1,q70,bicubic,,"activation, defective",362,430,0.8418604651162791
+1,absent,1,q70,bicubic,,"activation, clean",0,16,0.0
+1,absent,1,q70,smoothed bicubic,,PSNR (dB),,446,37.444700643086115
+1,absent,1,q70,smoothed bicubic,,evidence loss,2,430,0.004651162790697674
+1,absent,1,q70,smoothed bicubic,,activation,317,446,0.7107623318385651
+1,absent,1,q70,smoothed bicubic,,"activation, defective",317,430,0.7372093023255814
+1,absent,1,q70,smoothed bicubic,,"activation, clean",0,16,0.0
+1,absent,1,q70,sharpened bicubic,,PSNR (dB),,446,38.583913328401714
+1,absent,1,q70,sharpened bicubic,,evidence loss,2,430,0.004651162790697674
+1,absent,1,q70,sharpened bicubic,,activation,400,446,0.8968609865470852
+1,absent,1,q70,sharpened bicubic,,"activation, defective",400,430,0.9302325581395349
+1,absent,1,q70,sharpened bicubic,,"activation, clean",0,16,0.0
+1,absent,1,q70,learned,,PSNR (dB),,446,40.472345506129244
+1,absent,1,q70,learned,,evidence loss,17,430,0.03953488372093023
+1,absent,1,q70,learned,,activation,144,446,0.32286995515695066
+1,absent,1,q70,learned,,"activation, defective",144,430,0.33488372093023255
+1,absent,1,q70,learned,,"activation, clean",0,16,0.0
+1,absent,1,q70,portfolio,sharpened bicubic,acceptance,3,446,0.006726457399103139
+1,absent,1,q70,portfolio,sharpened bicubic,"acceptance, defective",0,430,0.0
+1,absent,1,q70,portfolio,sharpened bicubic,"acceptance, clean",3,16,0.1875
+1,absent,1,q70,portfolio,sharpened bicubic,"evidence loss, accepted",0,0,
+1,absent,1,q70,portfolio,sharpened bicubic,"activation, accepted",0,3,0.0
+1,absent,1,q70,portfolio,sharpened bicubic,"activation, accepted defective",0,0,
+1,absent,1,q70,portfolio,sharpened bicubic,"activation, accepted clean",0,3,0.0
+1,absent,1,q70,portfolio,sharpened bicubic,"evidence loss, joint",0,430,0.0
+1,absent,1,q70,portfolio,sharpened bicubic,"activation, joint",0,446,0.0
+1,present,1,none,acquired image,,PSNR (dB),,446,32.20410098516353
+1,present,1,none,acquired image,,evidence loss,250,430,0.5813953488372093
+1,present,1,none,acquired image,,activation,5,446,0.011210762331838564
+1,present,1,none,acquired image,,"activation, defective",5,430,0.011627906976744186
+1,present,1,none,acquired image,,"activation, clean",0,16,0.0
+1,present,1,none,bilinear,,PSNR (dB),,446,34.81673442515557
+1,present,1,none,bilinear,,evidence loss,232,430,0.5395348837209303
+1,present,1,none,bilinear,,activation,6,446,0.013452914798206279
+1,present,1,none,bilinear,,"activation, defective",6,430,0.013953488372093023
+1,present,1,none,bilinear,,"activation, clean",0,16,0.0
+1,present,1,none,bicubic,,PSNR (dB),,446,33.46109435590393
+1,present,1,none,bicubic,,evidence loss,247,430,0.5744186046511628
+1,present,1,none,bicubic,,activation,5,446,0.011210762331838564
+1,present,1,none,bicubic,,"activation, defective",5,430,0.011627906976744186
+1,present,1,none,bicubic,,"activation, clean",0,16,0.0
+1,present,1,none,smoothed bicubic,,PSNR (dB),,446,34.49953908022209
+1,present,1,none,smoothed bicubic,,evidence loss,233,430,0.541860465116279
+1,present,1,none,smoothed bicubic,,activation,6,446,0.013452914798206279
+1,present,1,none,smoothed bicubic,,"activation, defective",6,430,0.013953488372093023
+1,present,1,none,smoothed bicubic,,"activation, clean",0,16,0.0
+1,present,1,none,sharpened bicubic,,PSNR (dB),,446,31.54797786233671
+1,present,1,none,sharpened bicubic,,evidence loss,251,430,0.5837209302325581
+1,present,1,none,sharpened bicubic,,activation,5,446,0.011210762331838564
+1,present,1,none,sharpened bicubic,,"activation, defective",5,430,0.011627906976744186
+1,present,1,none,sharpened bicubic,,"activation, clean",0,16,0.0
+1,present,1,none,learned,,PSNR (dB),,446,39.79254099927141
+1,present,1,none,learned,,evidence loss,23,430,0.053488372093023255
+1,present,1,none,learned,,activation,173,446,0.38789237668161436
+1,present,1,none,learned,,"activation, defective",173,430,0.40232558139534885
+1,present,1,none,learned,,"activation, clean",0,16,0.0
+1,present,1,none,portfolio,sharpened bicubic,acceptance,178,446,0.3991031390134529
+1,present,1,none,portfolio,sharpened bicubic,"acceptance, defective",168,430,0.39069767441860465
+1,present,1,none,portfolio,sharpened bicubic,"acceptance, clean",10,16,0.625
+1,present,1,none,portfolio,sharpened bicubic,"evidence loss, accepted",14,168,0.08333333333333333
+1,present,1,none,portfolio,sharpened bicubic,"activation, accepted",1,178,0.0056179775280898875
+1,present,1,none,portfolio,sharpened bicubic,"activation, accepted defective",1,168,0.005952380952380952
+1,present,1,none,portfolio,sharpened bicubic,"activation, accepted clean",0,10,0.0
+1,present,1,none,portfolio,sharpened bicubic,"evidence loss, joint",14,430,0.03255813953488372
+1,present,1,none,portfolio,sharpened bicubic,"activation, joint",1,446,0.002242152466367713
+1,present,1,q30,acquired image,,PSNR (dB),,446,34.319788902864325
+1,present,1,q30,acquired image,,evidence loss,123,430,0.28604651162790695
+1,present,1,q30,acquired image,,activation,245,446,0.5493273542600897
+1,present,1,q30,acquired image,,"activation, defective",242,430,0.5627906976744186
+1,present,1,q30,acquired image,,"activation, clean",3,16,0.1875
+1,present,1,q30,bilinear,,PSNR (dB),,446,35.017430335416925
+1,present,1,q30,bilinear,,evidence loss,125,430,0.29069767441860467
+1,present,1,q30,bilinear,,activation,213,446,0.47757847533632286
+1,present,1,q30,bilinear,,"activation, defective",213,430,0.49534883720930234
+1,present,1,q30,bilinear,,"activation, clean",0,16,0.0
+1,present,1,q30,bicubic,,PSNR (dB),,446,34.59033719734226
+1,present,1,q30,bicubic,,evidence loss,122,430,0.2837209302325581
+1,present,1,q30,bicubic,,activation,257,446,0.5762331838565022
+1,present,1,q30,bicubic,,"activation, defective",249,430,0.5790697674418605
+1,present,1,q30,bicubic,,"activation, clean",8,16,0.5
+1,present,1,q30,smoothed bicubic,,PSNR (dB),,446,34.69833913726122
+1,present,1,q30,smoothed bicubic,,evidence loss,125,430,0.29069767441860467
+1,present,1,q30,smoothed bicubic,,activation,221,446,0.49551569506726456
+1,present,1,q30,smoothed bicubic,,"activation, defective",221,430,0.513953488372093
+1,present,1,q30,smoothed bicubic,,"activation, clean",0,16,0.0
+1,present,1,q30,sharpened bicubic,,PSNR (dB),,446,34.01289708945783
+1,present,1,q30,sharpened bicubic,,evidence loss,121,430,0.2813953488372093
+1,present,1,q30,sharpened bicubic,,activation,294,446,0.6591928251121076
+1,present,1,q30,sharpened bicubic,,"activation, defective",283,430,0.6581395348837209
+1,present,1,q30,sharpened bicubic,,"activation, clean",11,16,0.6875
+1,present,1,q30,learned,,PSNR (dB),,446,39.17177548429891
+1,present,1,q30,learned,,evidence loss,21,430,0.04883720930232558
+1,present,1,q30,learned,,activation,224,446,0.5022421524663677
+1,present,1,q30,learned,,"activation, defective",224,430,0.5209302325581395
+1,present,1,q30,learned,,"activation, clean",0,16,0.0
+1,present,1,q30,portfolio,sharpened bicubic,acceptance,0,446,0.0
+1,present,1,q30,portfolio,sharpened bicubic,"acceptance, defective",0,430,0.0
+1,present,1,q30,portfolio,sharpened bicubic,"acceptance, clean",0,16,0.0
+1,present,1,q30,portfolio,sharpened bicubic,"evidence loss, accepted",0,0,
+1,present,1,q30,portfolio,sharpened bicubic,"activation, accepted",0,0,
+1,present,1,q30,portfolio,sharpened bicubic,"activation, accepted defective",0,0,
+1,present,1,q30,portfolio,sharpened bicubic,"activation, accepted clean",0,0,
+1,present,1,q30,portfolio,sharpened bicubic,"evidence loss, joint",0,430,0.0
+1,present,1,q30,portfolio,sharpened bicubic,"activation, joint",0,446,0.0
+1,present,1,q50,acquired image,,PSNR (dB),,446,34.1060594892288
+1,present,1,q50,acquired image,,evidence loss,175,430,0.4069767441860465
+1,present,1,q50,acquired image,,activation,148,446,0.33183856502242154
+1,present,1,q50,acquired image,,"activation, defective",148,430,0.34418604651162793
+1,present,1,q50,acquired image,,"activation, clean",0,16,0.0
+1,present,1,q50,bilinear,,PSNR (dB),,446,35.085577733848126
+1,present,1,q50,bilinear,,evidence loss,172,430,0.4
+1,present,1,q50,bilinear,,activation,124,446,0.27802690582959644
+1,present,1,q50,bilinear,,"activation, defective",124,430,0.28837209302325584
+1,present,1,q50,bilinear,,"activation, clean",0,16,0.0
+1,present,1,q50,bicubic,,PSNR (dB),,446,34.55862126115192
+1,present,1,q50,bicubic,,evidence loss,176,430,0.40930232558139534
+1,present,1,q50,bicubic,,activation,148,446,0.33183856502242154
+1,present,1,q50,bicubic,,"activation, defective",148,430,0.34418604651162793
+1,present,1,q50,bicubic,,"activation, clean",0,16,0.0
+1,present,1,q50,smoothed bicubic,,PSNR (dB),,446,34.70470014067509
+1,present,1,q50,smoothed bicubic,,evidence loss,174,430,0.4046511627906977
+1,present,1,q50,smoothed bicubic,,activation,133,446,0.2982062780269058
+1,present,1,q50,smoothed bicubic,,"activation, defective",133,430,0.30930232558139537
+1,present,1,q50,smoothed bicubic,,"activation, clean",0,16,0.0
+1,present,1,q50,sharpened bicubic,,PSNR (dB),,446,33.795303002601244
+1,present,1,q50,sharpened bicubic,,evidence loss,175,430,0.4069767441860465
+1,present,1,q50,sharpened bicubic,,activation,153,446,0.3430493273542601
+1,present,1,q50,sharpened bicubic,,"activation, defective",153,430,0.3558139534883721
+1,present,1,q50,sharpened bicubic,,"activation, clean",0,16,0.0
+1,present,1,q50,learned,,PSNR (dB),,446,39.51819763696782
+1,present,1,q50,learned,,evidence loss,24,430,0.05581395348837209
+1,present,1,q50,learned,,activation,198,446,0.4439461883408072
+1,present,1,q50,learned,,"activation, defective",198,430,0.4604651162790698
+1,present,1,q50,learned,,"activation, clean",0,16,0.0
+1,present,1,q50,portfolio,sharpened bicubic,acceptance,85,446,0.1905829596412556
+1,present,1,q50,portfolio,sharpened bicubic,"acceptance, defective",83,430,0.1930232558139535
+1,present,1,q50,portfolio,sharpened bicubic,"acceptance, clean",2,16,0.125
+1,present,1,q50,portfolio,sharpened bicubic,"evidence loss, accepted",32,83,0.3855421686746988
+1,present,1,q50,portfolio,sharpened bicubic,"activation, accepted",1,85,0.011764705882352941
+1,present,1,q50,portfolio,sharpened bicubic,"activation, accepted defective",1,83,0.012048192771084338
+1,present,1,q50,portfolio,sharpened bicubic,"activation, accepted clean",0,2,0.0
+1,present,1,q50,portfolio,sharpened bicubic,"evidence loss, joint",32,430,0.07441860465116279
+1,present,1,q50,portfolio,sharpened bicubic,"activation, joint",1,446,0.002242152466367713
+1,present,1,q70,acquired image,,PSNR (dB),,446,33.45767189675917
+1,present,1,q70,acquired image,,evidence loss,222,430,0.5162790697674419
+1,present,1,q70,acquired image,,activation,52,446,0.11659192825112108
+1,present,1,q70,acquired image,,"activation, defective",52,430,0.12093023255813953
+1,present,1,q70,acquired image,,"activation, clean",0,16,0.0
+1,present,1,q70,bilinear,,PSNR (dB),,446,34.869040416495146
+1,present,1,q70,bilinear,,evidence loss,211,430,0.4906976744186046
+1,present,1,q70,bilinear,,activation,33,446,0.07399103139013453
+1,present,1,q70,bilinear,,"activation, defective",33,430,0.07674418604651163
+1,present,1,q70,bilinear,,"activation, clean",0,16,0.0
+1,present,1,q70,bicubic,,PSNR (dB),,446,34.079203947777174
+1,present,1,q70,bicubic,,evidence loss,218,430,0.5069767441860465
+1,present,1,q70,bicubic,,activation,54,446,0.1210762331838565
+1,present,1,q70,bicubic,,"activation, defective",54,430,0.12558139534883722
+1,present,1,q70,bicubic,,"activation, clean",0,16,0.0
+1,present,1,q70,smoothed bicubic,,PSNR (dB),,446,34.489829414093975
+1,present,1,q70,smoothed bicubic,,evidence loss,211,430,0.4906976744186046
+1,present,1,q70,smoothed bicubic,,activation,35,446,0.07847533632286996
+1,present,1,q70,smoothed bicubic,,"activation, defective",35,430,0.08139534883720931
+1,present,1,q70,smoothed bicubic,,"activation, clean",0,16,0.0
+1,present,1,q70,sharpened bicubic,,PSNR (dB),,446,33.018872214005135
+1,present,1,q70,sharpened bicubic,,evidence loss,220,430,0.5116279069767442
+1,present,1,q70,sharpened bicubic,,activation,69,446,0.1547085201793722
+1,present,1,q70,sharpened bicubic,,"activation, defective",69,430,0.16046511627906976
+1,present,1,q70,sharpened bicubic,,"activation, clean",0,16,0.0
+1,present,1,q70,learned,,PSNR (dB),,446,39.661530426264875
+1,present,1,q70,learned,,evidence loss,23,430,0.053488372093023255
+1,present,1,q70,learned,,activation,191,446,0.4282511210762332
+1,present,1,q70,learned,,"activation, defective",191,430,0.4441860465116279
+1,present,1,q70,learned,,"activation, clean",0,16,0.0
+1,present,1,q70,portfolio,sharpened bicubic,acceptance,158,446,0.3542600896860987
+1,present,1,q70,portfolio,sharpened bicubic,"acceptance, defective",147,430,0.34186046511627904
+1,present,1,q70,portfolio,sharpened bicubic,"acceptance, clean",11,16,0.6875
+1,present,1,q70,portfolio,sharpened bicubic,"evidence loss, accepted",88,147,0.5986394557823129
+1,present,1,q70,portfolio,sharpened bicubic,"activation, accepted",1,158,0.006329113924050633
+1,present,1,q70,portfolio,sharpened bicubic,"activation, accepted defective",1,147,0.006802721088435374
+1,present,1,q70,portfolio,sharpened bicubic,"activation, accepted clean",0,11,0.0
+1,present,1,q70,portfolio,sharpened bicubic,"evidence loss, joint",88,430,0.20465116279069767
+1,present,1,q70,portfolio,sharpened bicubic,"activation, joint",1,446,0.002242152466367713
+2,present,0,none,acquired image,,PSNR (dB),,446,32.219390415824584
+2,present,0,none,acquired image,,evidence loss,230,430,0.5348837209302325
+2,present,0,none,acquired image,,activation,9,446,0.020179372197309416
+2,present,0,none,acquired image,,"activation, defective",9,430,0.020930232558139535
+2,present,0,none,acquired image,,"activation, clean",0,16,0.0
+2,present,0,none,bilinear,,PSNR (dB),,446,34.82674818509363
+2,present,0,none,bilinear,,evidence loss,213,430,0.49534883720930234
+2,present,0,none,bilinear,,activation,10,446,0.02242152466367713
+2,present,0,none,bilinear,,"activation, defective",10,430,0.023255813953488372
+2,present,0,none,bilinear,,"activation, clean",0,16,0.0
+2,present,0,none,bicubic,,PSNR (dB),,446,33.476410959868154
+2,present,0,none,bicubic,,evidence loss,223,430,0.5186046511627908
+2,present,0,none,bicubic,,activation,10,446,0.02242152466367713
+2,present,0,none,bicubic,,"activation, defective",10,430,0.023255813953488372
+2,present,0,none,bicubic,,"activation, clean",0,16,0.0
+2,present,0,none,smoothed bicubic,,PSNR (dB),,446,34.50894581576634
+2,present,0,none,smoothed bicubic,,evidence loss,213,430,0.49534883720930234
+2,present,0,none,smoothed bicubic,,activation,10,446,0.02242152466367713
+2,present,0,none,smoothed bicubic,,"activation, defective",10,430,0.023255813953488372
+2,present,0,none,smoothed bicubic,,"activation, clean",0,16,0.0
+2,present,0,none,sharpened bicubic,,PSNR (dB),,446,31.56702092944774
+2,present,0,none,sharpened bicubic,,evidence loss,228,430,0.5302325581395348
+2,present,0,none,sharpened bicubic,,activation,10,446,0.02242152466367713
+2,present,0,none,sharpened bicubic,,"activation, defective",10,430,0.023255813953488372
+2,present,0,none,sharpened bicubic,,"activation, clean",0,16,0.0
+2,present,0,none,learned,,PSNR (dB),,446,39.804928925005306
+2,present,0,none,learned,,evidence loss,10,430,0.023255813953488372
+2,present,0,none,learned,,activation,339,446,0.7600896860986547
+2,present,0,none,learned,,"activation, defective",339,430,0.7883720930232558
+2,present,0,none,learned,,"activation, clean",0,16,0.0
+2,present,0,none,portfolio,bilinear,acceptance,194,446,0.4349775784753363
+2,present,0,none,portfolio,bilinear,"acceptance, defective",184,430,0.42790697674418604
+2,present,0,none,portfolio,bilinear,"acceptance, clean",10,16,0.625
+2,present,0,none,portfolio,bilinear,"evidence loss, accepted",16,184,0.08695652173913043
+2,present,0,none,portfolio,bilinear,"activation, accepted",2,194,0.010309278350515464
+2,present,0,none,portfolio,bilinear,"activation, accepted defective",2,184,0.010869565217391304
+2,present,0,none,portfolio,bilinear,"activation, accepted clean",0,10,0.0
+2,present,0,none,portfolio,bilinear,"evidence loss, joint",16,430,0.037209302325581395
+2,present,0,none,portfolio,bilinear,"activation, joint",2,446,0.004484304932735426
+2,absent,0,none,acquired image,,PSNR (dB),,446,39.011533202611815
+2,absent,0,none,acquired image,,evidence loss,2,430,0.004651162790697674
+2,absent,0,none,acquired image,,activation,121,446,0.2713004484304933
+2,absent,0,none,acquired image,,"activation, defective",121,430,0.2813953488372093
+2,absent,0,none,acquired image,,"activation, clean",0,16,0.0
+2,absent,0,none,bilinear,,PSNR (dB),,446,38.69347771614656
+2,absent,0,none,bilinear,,evidence loss,2,430,0.004651162790697674
+2,absent,0,none,bilinear,,activation,150,446,0.336322869955157
+2,absent,0,none,bilinear,,"activation, defective",150,430,0.3488372093023256
+2,absent,0,none,bilinear,,"activation, clean",0,16,0.0
+2,absent,0,none,bicubic,,PSNR (dB),,446,39.652179495636126
+2,absent,0,none,bicubic,,evidence loss,2,430,0.004651162790697674
+2,absent,0,none,bicubic,,activation,128,446,0.28699551569506726
+2,absent,0,none,bicubic,,"activation, defective",128,430,0.29767441860465116
+2,absent,0,none,bicubic,,"activation, clean",0,16,0.0
+2,absent,0,none,smoothed bicubic,,PSNR (dB),,446,38.32213957320414
+2,absent,0,none,smoothed bicubic,,evidence loss,2,430,0.004651162790697674
+2,absent,0,none,smoothed bicubic,,activation,149,446,0.33408071748878926
+2,absent,0,none,smoothed bicubic,,"activation, defective",149,430,0.34651162790697676
+2,absent,0,none,smoothed bicubic,,"activation, clean",0,16,0.0
+2,absent,0,none,sharpened bicubic,,PSNR (dB),,446,40.672534168568426
+2,absent,0,none,sharpened bicubic,,evidence loss,2,430,0.004651162790697674
+2,absent,0,none,sharpened bicubic,,activation,115,446,0.257847533632287
+2,absent,0,none,sharpened bicubic,,"activation, defective",115,430,0.26744186046511625
+2,absent,0,none,sharpened bicubic,,"activation, clean",0,16,0.0
+2,absent,0,none,learned,,PSNR (dB),,446,40.48645310765425
+2,absent,0,none,learned,,evidence loss,9,430,0.020930232558139535
+2,absent,0,none,learned,,activation,337,446,0.7556053811659192
+2,absent,0,none,learned,,"activation, defective",336,430,0.7813953488372093
+2,absent,0,none,learned,,"activation, clean",1,16,0.0625
+2,absent,0,none,portfolio,bilinear,acceptance,283,446,0.6345291479820628
+2,absent,0,none,portfolio,bilinear,"acceptance, defective",267,430,0.6209302325581395
+2,absent,0,none,portfolio,bilinear,"acceptance, clean",16,16,1.0
+2,absent,0,none,portfolio,bilinear,"evidence loss, accepted",2,267,0.00749063670411985
+2,absent,0,none,portfolio,bilinear,"activation, accepted",50,283,0.17667844522968199
+2,absent,0,none,portfolio,bilinear,"activation, accepted defective",50,267,0.18726591760299627
+2,absent,0,none,portfolio,bilinear,"activation, accepted clean",0,16,0.0
+2,absent,0,none,portfolio,bilinear,"evidence loss, joint",2,430,0.004651162790697674
+2,absent,0,none,portfolio,bilinear,"activation, joint",50,446,0.11210762331838565
+2,absent,1,none,acquired image,,PSNR (dB),,446,38.95719472602878
+2,absent,1,none,acquired image,,evidence loss,2,430,0.004651162790697674
+2,absent,1,none,acquired image,,activation,104,446,0.23318385650224216
+2,absent,1,none,acquired image,,"activation, defective",104,430,0.24186046511627907
+2,absent,1,none,acquired image,,"activation, clean",0,16,0.0
+2,absent,1,none,bilinear,,PSNR (dB),,446,38.672725326811786
+2,absent,1,none,bilinear,,evidence loss,2,430,0.004651162790697674
+2,absent,1,none,bilinear,,activation,127,446,0.28475336322869954
+2,absent,1,none,bilinear,,"activation, defective",127,430,0.29534883720930233
+2,absent,1,none,bilinear,,"activation, clean",0,16,0.0
+2,absent,1,none,bicubic,,PSNR (dB),,446,39.603136661341374
+2,absent,1,none,bicubic,,evidence loss,2,430,0.004651162790697674
+2,absent,1,none,bicubic,,activation,106,446,0.23766816143497757
+2,absent,1,none,bicubic,,"activation, defective",106,430,0.24651162790697675
+2,absent,1,none,bicubic,,"activation, clean",0,16,0.0
+2,absent,1,none,smoothed bicubic,,PSNR (dB),,446,38.30353351558805
+2,absent,1,none,smoothed bicubic,,evidence loss,2,430,0.004651162790697674
+2,absent,1,none,smoothed bicubic,,activation,128,446,0.28699551569506726
+2,absent,1,none,smoothed bicubic,,"activation, defective",128,430,0.29767441860465116
+2,absent,1,none,smoothed bicubic,,"activation, clean",0,16,0.0
+2,absent,1,none,sharpened bicubic,,PSNR (dB),,446,40.56270668645611
+2,absent,1,none,sharpened bicubic,,evidence loss,2,430,0.004651162790697674
+2,absent,1,none,sharpened bicubic,,activation,85,446,0.1905829596412556
+2,absent,1,none,sharpened bicubic,,"activation, defective",85,430,0.19767441860465115
+2,absent,1,none,sharpened bicubic,,"activation, clean",0,16,0.0
+2,absent,1,none,learned,,PSNR (dB),,446,40.485009257568905
+2,absent,1,none,learned,,evidence loss,9,430,0.020930232558139535
+2,absent,1,none,learned,,activation,338,446,0.757847533632287
+2,absent,1,none,learned,,"activation, defective",337,430,0.7837209302325582
+2,absent,1,none,learned,,"activation, clean",1,16,0.0625
+2,absent,1,none,portfolio,bilinear,acceptance,273,446,0.6121076233183856
+2,absent,1,none,portfolio,bilinear,"acceptance, defective",257,430,0.5976744186046512
+2,absent,1,none,portfolio,bilinear,"acceptance, clean",16,16,1.0
+2,absent,1,none,portfolio,bilinear,"evidence loss, accepted",2,257,0.007782101167315175
+2,absent,1,none,portfolio,bilinear,"activation, accepted",30,273,0.10989010989010989
+2,absent,1,none,portfolio,bilinear,"activation, accepted defective",30,257,0.11673151750972763
+2,absent,1,none,portfolio,bilinear,"activation, accepted clean",0,16,0.0
+2,absent,1,none,portfolio,bilinear,"evidence loss, joint",2,430,0.004651162790697674
+2,absent,1,none,portfolio,bilinear,"activation, joint",30,446,0.06726457399103139
+2,absent,1,q30,acquired image,,PSNR (dB),,446,36.49302416318201
+2,absent,1,q30,acquired image,,evidence loss,1,430,0.002325581395348837
+2,absent,1,q30,acquired image,,activation,442,446,0.9910313901345291
+2,absent,1,q30,acquired image,,"activation, defective",430,430,1.0
+2,absent,1,q30,acquired image,,"activation, clean",12,16,0.75
+2,absent,1,q30,bilinear,,PSNR (dB),,446,36.66281554303362
+2,absent,1,q30,bilinear,,evidence loss,1,430,0.002325581395348837
+2,absent,1,q30,bilinear,,activation,442,446,0.9910313901345291
+2,absent,1,q30,bilinear,,"activation, defective",430,430,1.0
+2,absent,1,q30,bilinear,,"activation, clean",12,16,0.75
+2,absent,1,q30,bicubic,,PSNR (dB),,446,36.730554379689856
+2,absent,1,q30,bicubic,,evidence loss,1,430,0.002325581395348837
+2,absent,1,q30,bicubic,,activation,442,446,0.9910313901345291
+2,absent,1,q30,bicubic,,"activation, defective",430,430,1.0
+2,absent,1,q30,bicubic,,"activation, clean",12,16,0.75
+2,absent,1,q30,smoothed bicubic,,PSNR (dB),,446,36.455489564904184
+2,absent,1,q30,smoothed bicubic,,evidence loss,1,430,0.002325581395348837
+2,absent,1,q30,smoothed bicubic,,activation,442,446,0.9910313901345291
+2,absent,1,q30,smoothed bicubic,,"activation, defective",430,430,1.0
+2,absent,1,q30,smoothed bicubic,,"activation, clean",12,16,0.75
+2,absent,1,q30,sharpened bicubic,,PSNR (dB),,446,36.71752194973386
+2,absent,1,q30,sharpened bicubic,,evidence loss,1,430,0.002325581395348837
+2,absent,1,q30,sharpened bicubic,,activation,443,446,0.9932735426008968
+2,absent,1,q30,sharpened bicubic,,"activation, defective",430,430,1.0
+2,absent,1,q30,sharpened bicubic,,"activation, clean",13,16,0.8125
+2,absent,1,q30,learned,,PSNR (dB),,446,39.80546976098031
+2,absent,1,q30,learned,,evidence loss,10,430,0.023255813953488372
+2,absent,1,q30,learned,,activation,376,446,0.8430493273542601
+2,absent,1,q30,learned,,"activation, defective",376,430,0.8744186046511628
+2,absent,1,q30,learned,,"activation, clean",0,16,0.0
+2,absent,1,q30,portfolio,bilinear,acceptance,0,446,0.0
+2,absent,1,q30,portfolio,bilinear,"acceptance, defective",0,430,0.0
+2,absent,1,q30,portfolio,bilinear,"acceptance, clean",0,16,0.0
+2,absent,1,q30,portfolio,bilinear,"evidence loss, accepted",0,0,
+2,absent,1,q30,portfolio,bilinear,"activation, accepted",0,0,
+2,absent,1,q30,portfolio,bilinear,"activation, accepted defective",0,0,
+2,absent,1,q30,portfolio,bilinear,"activation, accepted clean",0,0,
+2,absent,1,q30,portfolio,bilinear,"evidence loss, joint",0,430,0.0
+2,absent,1,q30,portfolio,bilinear,"activation, joint",0,446,0.0
+2,absent,1,q50,acquired image,,PSNR (dB),,446,37.49817094246903
+2,absent,1,q50,acquired image,,evidence loss,1,430,0.002325581395348837
+2,absent,1,q50,acquired image,,activation,434,446,0.9730941704035875
+2,absent,1,q50,acquired image,,"activation, defective",430,430,1.0
+2,absent,1,q50,acquired image,,"activation, clean",4,16,0.25
+2,absent,1,q50,bilinear,,PSNR (dB),,446,37.5376615909183
+2,absent,1,q50,bilinear,,evidence loss,1,430,0.002325581395348837
+2,absent,1,q50,bilinear,,activation,428,446,0.9596412556053812
+2,absent,1,q50,bilinear,,"activation, defective",428,430,0.9953488372093023
+2,absent,1,q50,bilinear,,"activation, clean",0,16,0.0
+2,absent,1,q50,bicubic,,PSNR (dB),,446,37.88706383469928
+2,absent,1,q50,bicubic,,evidence loss,1,430,0.002325581395348837
+2,absent,1,q50,bicubic,,activation,434,446,0.9730941704035875
+2,absent,1,q50,bicubic,,"activation, defective",430,430,1.0
+2,absent,1,q50,bicubic,,"activation, clean",4,16,0.25
+2,absent,1,q50,smoothed bicubic,,PSNR (dB),,446,37.268995088312124
+2,absent,1,q50,smoothed bicubic,,evidence loss,1,430,0.002325581395348837
+2,absent,1,q50,smoothed bicubic,,activation,428,446,0.9596412556053812
+2,absent,1,q50,smoothed bicubic,,"activation, defective",428,430,0.9953488372093023
+2,absent,1,q50,smoothed bicubic,,"activation, clean",0,16,0.0
+2,absent,1,q50,sharpened bicubic,,PSNR (dB),,446,38.15024425951355
+2,absent,1,q50,sharpened bicubic,,evidence loss,1,430,0.002325581395348837
+2,absent,1,q50,sharpened bicubic,,activation,440,446,0.9865470852017937
+2,absent,1,q50,sharpened bicubic,,"activation, defective",430,430,1.0
+2,absent,1,q50,sharpened bicubic,,"activation, clean",10,16,0.625
+2,absent,1,q50,learned,,PSNR (dB),,446,40.238580010931585
+2,absent,1,q50,learned,,evidence loss,10,430,0.023255813953488372
+2,absent,1,q50,learned,,activation,361,446,0.8094170403587444
+2,absent,1,q50,learned,,"activation, defective",360,430,0.8372093023255814
+2,absent,1,q50,learned,,"activation, clean",1,16,0.0625
+2,absent,1,q50,portfolio,bilinear,acceptance,4,446,0.008968609865470852
+2,absent,1,q50,portfolio,bilinear,"acceptance, defective",0,430,0.0
+2,absent,1,q50,portfolio,bilinear,"acceptance, clean",4,16,0.25
+2,absent,1,q50,portfolio,bilinear,"evidence loss, accepted",0,0,
+2,absent,1,q50,portfolio,bilinear,"activation, accepted",0,4,0.0
+2,absent,1,q50,portfolio,bilinear,"activation, accepted defective",0,0,
+2,absent,1,q50,portfolio,bilinear,"activation, accepted clean",0,4,0.0
+2,absent,1,q50,portfolio,bilinear,"evidence loss, joint",0,430,0.0
+2,absent,1,q50,portfolio,bilinear,"activation, joint",0,446,0.0
+2,absent,1,q70,acquired image,,PSNR (dB),,446,37.79747331730454
+2,absent,1,q70,acquired image,,evidence loss,1,430,0.002325581395348837
+2,absent,1,q70,acquired image,,activation,427,446,0.9573991031390134
+2,absent,1,q70,acquired image,,"activation, defective",427,430,0.9930232558139535
+2,absent,1,q70,acquired image,,"activation, clean",0,16,0.0
+2,absent,1,q70,bilinear,,PSNR (dB),,446,37.71476169551969
+2,absent,1,q70,bilinear,,evidence loss,2,430,0.004651162790697674
+2,absent,1,q70,bilinear,,activation,421,446,0.9439461883408071
+2,absent,1,q70,bilinear,,"activation, defective",421,430,0.9790697674418605
+2,absent,1,q70,bilinear,,"activation, clean",0,16,0.0
+2,absent,1,q70,bicubic,,PSNR (dB),,446,38.151194576725295
+2,absent,1,q70,bicubic,,evidence loss,1,430,0.002325581395348837
+2,absent,1,q70,bicubic,,activation,428,446,0.9596412556053812
+2,absent,1,q70,bicubic,,"activation, defective",428,430,0.9953488372093023
+2,absent,1,q70,bicubic,,"activation, clean",0,16,0.0
+2,absent,1,q70,smoothed bicubic,,PSNR (dB),,446,37.444700643086115
+2,absent,1,q70,smoothed bicubic,,evidence loss,1,430,0.002325581395348837
+2,absent,1,q70,smoothed bicubic,,activation,425,446,0.952914798206278
+2,absent,1,q70,smoothed bicubic,,"activation, defective",425,430,0.9883720930232558
+2,absent,1,q70,smoothed bicubic,,"activation, clean",0,16,0.0
+2,absent,1,q70,sharpened bicubic,,PSNR (dB),,446,38.583913328401714
+2,absent,1,q70,sharpened bicubic,,evidence loss,1,430,0.002325581395348837
+2,absent,1,q70,sharpened bicubic,,activation,435,446,0.9753363228699552
+2,absent,1,q70,sharpened bicubic,,"activation, defective",429,430,0.9976744186046511
+2,absent,1,q70,sharpened bicubic,,"activation, clean",6,16,0.375
+2,absent,1,q70,learned,,PSNR (dB),,446,40.36581586829215
+2,absent,1,q70,learned,,evidence loss,9,430,0.020930232558139535
+2,absent,1,q70,learned,,activation,360,446,0.8071748878923767
+2,absent,1,q70,learned,,"activation, defective",359,430,0.8348837209302326
+2,absent,1,q70,learned,,"activation, clean",1,16,0.0625
+2,absent,1,q70,portfolio,bilinear,acceptance,8,446,0.017937219730941704
+2,absent,1,q70,portfolio,bilinear,"acceptance, defective",3,430,0.0069767441860465115
+2,absent,1,q70,portfolio,bilinear,"acceptance, clean",5,16,0.3125
+2,absent,1,q70,portfolio,bilinear,"evidence loss, accepted",0,3,0.0
+2,absent,1,q70,portfolio,bilinear,"activation, accepted",2,8,0.25
+2,absent,1,q70,portfolio,bilinear,"activation, accepted defective",2,3,0.6666666666666666
+2,absent,1,q70,portfolio,bilinear,"activation, accepted clean",0,5,0.0
+2,absent,1,q70,portfolio,bilinear,"evidence loss, joint",0,430,0.0
+2,absent,1,q70,portfolio,bilinear,"activation, joint",2,446,0.004484304932735426
+2,present,1,none,acquired image,,PSNR (dB),,446,32.20410098516353
+2,present,1,none,acquired image,,evidence loss,231,430,0.5372093023255814
+2,present,1,none,acquired image,,activation,9,446,0.020179372197309416
+2,present,1,none,acquired image,,"activation, defective",9,430,0.020930232558139535
+2,present,1,none,acquired image,,"activation, clean",0,16,0.0
+2,present,1,none,bilinear,,PSNR (dB),,446,34.81673442515557
+2,present,1,none,bilinear,,evidence loss,211,430,0.4906976744186046
+2,present,1,none,bilinear,,activation,10,446,0.02242152466367713
+2,present,1,none,bilinear,,"activation, defective",10,430,0.023255813953488372
+2,present,1,none,bilinear,,"activation, clean",0,16,0.0
+2,present,1,none,bicubic,,PSNR (dB),,446,33.46109435590393
+2,present,1,none,bicubic,,evidence loss,224,430,0.5209302325581395
+2,present,1,none,bicubic,,activation,10,446,0.02242152466367713
+2,present,1,none,bicubic,,"activation, defective",10,430,0.023255813953488372
+2,present,1,none,bicubic,,"activation, clean",0,16,0.0
+2,present,1,none,smoothed bicubic,,PSNR (dB),,446,34.49953908022209
+2,present,1,none,smoothed bicubic,,evidence loss,213,430,0.49534883720930234
+2,present,1,none,smoothed bicubic,,activation,10,446,0.02242152466367713
+2,present,1,none,smoothed bicubic,,"activation, defective",10,430,0.023255813953488372
+2,present,1,none,smoothed bicubic,,"activation, clean",0,16,0.0
+2,present,1,none,sharpened bicubic,,PSNR (dB),,446,31.54797786233671
+2,present,1,none,sharpened bicubic,,evidence loss,228,430,0.5302325581395348
+2,present,1,none,sharpened bicubic,,activation,10,446,0.02242152466367713
+2,present,1,none,sharpened bicubic,,"activation, defective",10,430,0.023255813953488372
+2,present,1,none,sharpened bicubic,,"activation, clean",0,16,0.0
+2,present,1,none,learned,,PSNR (dB),,446,39.803873823362615
+2,present,1,none,learned,,evidence loss,10,430,0.023255813953488372
+2,present,1,none,learned,,activation,338,446,0.757847533632287
+2,present,1,none,learned,,"activation, defective",338,430,0.786046511627907
+2,present,1,none,learned,,"activation, clean",0,16,0.0
+2,present,1,none,portfolio,bilinear,acceptance,193,446,0.4327354260089686
+2,present,1,none,portfolio,bilinear,"acceptance, defective",183,430,0.4255813953488372
+2,present,1,none,portfolio,bilinear,"acceptance, clean",10,16,0.625
+2,present,1,none,portfolio,bilinear,"evidence loss, accepted",15,183,0.08196721311475409
+2,present,1,none,portfolio,bilinear,"activation, accepted",2,193,0.010362694300518135
+2,present,1,none,portfolio,bilinear,"activation, accepted defective",2,183,0.01092896174863388
+2,present,1,none,portfolio,bilinear,"activation, accepted clean",0,10,0.0
+2,present,1,none,portfolio,bilinear,"evidence loss, joint",15,430,0.03488372093023256
+2,present,1,none,portfolio,bilinear,"activation, joint",2,446,0.004484304932735426
+2,present,1,q30,acquired image,,PSNR (dB),,446,34.319788902864325
+2,present,1,q30,acquired image,,evidence loss,121,430,0.2813953488372093
+2,present,1,q30,acquired image,,activation,262,446,0.5874439461883408
+2,present,1,q30,acquired image,,"activation, defective",252,430,0.586046511627907
+2,present,1,q30,acquired image,,"activation, clean",10,16,0.625
+2,present,1,q30,bilinear,,PSNR (dB),,446,35.017430335416925
+2,present,1,q30,bilinear,,evidence loss,123,430,0.28604651162790695
+2,present,1,q30,bilinear,,activation,245,446,0.5493273542600897
+2,present,1,q30,bilinear,,"activation, defective",235,430,0.5465116279069767
+2,present,1,q30,bilinear,,"activation, clean",10,16,0.625
+2,present,1,q30,bicubic,,PSNR (dB),,446,34.59033719734226
+2,present,1,q30,bicubic,,evidence loss,120,430,0.27906976744186046
+2,present,1,q30,bicubic,,activation,266,446,0.5964125560538116
+2,present,1,q30,bicubic,,"activation, defective",256,430,0.5953488372093023
+2,present,1,q30,bicubic,,"activation, clean",10,16,0.625
+2,present,1,q30,smoothed bicubic,,PSNR (dB),,446,34.69833913726122
+2,present,1,q30,smoothed bicubic,,evidence loss,122,430,0.2837209302325581
+2,present,1,q30,smoothed bicubic,,activation,251,446,0.5627802690582959
+2,present,1,q30,smoothed bicubic,,"activation, defective",241,430,0.5604651162790698
+2,present,1,q30,smoothed bicubic,,"activation, clean",10,16,0.625
+2,present,1,q30,sharpened bicubic,,PSNR (dB),,446,34.01289708945783
+2,present,1,q30,sharpened bicubic,,evidence loss,120,430,0.27906976744186046
+2,present,1,q30,sharpened bicubic,,activation,295,446,0.6614349775784754
+2,present,1,q30,sharpened bicubic,,"activation, defective",285,430,0.6627906976744186
+2,present,1,q30,sharpened bicubic,,"activation, clean",10,16,0.625
+2,present,1,q30,learned,,PSNR (dB),,446,39.32540103672866
+2,present,1,q30,learned,,evidence loss,12,430,0.027906976744186046
+2,present,1,q30,learned,,activation,367,446,0.8228699551569507
+2,present,1,q30,learned,,"activation, defective",367,430,0.8534883720930233
+2,present,1,q30,learned,,"activation, clean",0,16,0.0
+2,present,1,q30,portfolio,bilinear,acceptance,0,446,0.0
+2,present,1,q30,portfolio,bilinear,"acceptance, defective",0,430,0.0
+2,present,1,q30,portfolio,bilinear,"acceptance, clean",0,16,0.0
+2,present,1,q30,portfolio,bilinear,"evidence loss, accepted",0,0,
+2,present,1,q30,portfolio,bilinear,"activation, accepted",0,0,
+2,present,1,q30,portfolio,bilinear,"activation, accepted defective",0,0,
+2,present,1,q30,portfolio,bilinear,"activation, accepted clean",0,0,
+2,present,1,q30,portfolio,bilinear,"evidence loss, joint",0,430,0.0
+2,present,1,q30,portfolio,bilinear,"activation, joint",0,446,0.0
+2,present,1,q50,acquired image,,PSNR (dB),,446,34.1060594892288
+2,present,1,q50,acquired image,,evidence loss,165,430,0.38372093023255816
+2,present,1,q50,acquired image,,activation,157,446,0.35201793721973096
+2,present,1,q50,acquired image,,"activation, defective",157,430,0.36511627906976746
+2,present,1,q50,acquired image,,"activation, clean",0,16,0.0
+2,present,1,q50,bilinear,,PSNR (dB),,446,35.085577733848126
+2,present,1,q50,bilinear,,evidence loss,162,430,0.3767441860465116
+2,present,1,q50,bilinear,,activation,154,446,0.3452914798206278
+2,present,1,q50,bilinear,,"activation, defective",154,430,0.3581395348837209
+2,present,1,q50,bilinear,,"activation, clean",0,16,0.0
+2,present,1,q50,bicubic,,PSNR (dB),,446,34.55862126115192
+2,present,1,q50,bicubic,,evidence loss,164,430,0.3813953488372093
+2,present,1,q50,bicubic,,activation,157,446,0.35201793721973096
+2,present,1,q50,bicubic,,"activation, defective",157,430,0.36511627906976746
+2,present,1,q50,bicubic,,"activation, clean",0,16,0.0
+2,present,1,q50,smoothed bicubic,,PSNR (dB),,446,34.70470014067509
+2,present,1,q50,smoothed bicubic,,evidence loss,163,430,0.37906976744186044
+2,present,1,q50,smoothed bicubic,,activation,154,446,0.3452914798206278
+2,present,1,q50,smoothed bicubic,,"activation, defective",154,430,0.3581395348837209
+2,present,1,q50,smoothed bicubic,,"activation, clean",0,16,0.0
+2,present,1,q50,sharpened bicubic,,PSNR (dB),,446,33.795303002601244
+2,present,1,q50,sharpened bicubic,,evidence loss,162,430,0.3767441860465116
+2,present,1,q50,sharpened bicubic,,activation,161,446,0.3609865470852018
+2,present,1,q50,sharpened bicubic,,"activation, defective",160,430,0.37209302325581395
+2,present,1,q50,sharpened bicubic,,"activation, clean",1,16,0.0625
+2,present,1,q50,learned,,PSNR (dB),,446,39.62057336028916
+2,present,1,q50,learned,,evidence loss,13,430,0.030232558139534883
+2,present,1,q50,learned,,activation,362,446,0.8116591928251121
+2,present,1,q50,learned,,"activation, defective",361,430,0.8395348837209302
+2,present,1,q50,learned,,"activation, clean",1,16,0.0625
+2,present,1,q50,portfolio,bilinear,acceptance,97,446,0.21748878923766815
+2,present,1,q50,portfolio,bilinear,"acceptance, defective",95,430,0.22093023255813954
+2,present,1,q50,portfolio,bilinear,"acceptance, clean",2,16,0.125
+2,present,1,q50,portfolio,bilinear,"evidence loss, accepted",31,95,0.3263157894736842
+2,present,1,q50,portfolio,bilinear,"activation, accepted",3,97,0.030927835051546393
+2,present,1,q50,portfolio,bilinear,"activation, accepted defective",3,95,0.031578947368421054
+2,present,1,q50,portfolio,bilinear,"activation, accepted clean",0,2,0.0
+2,present,1,q50,portfolio,bilinear,"evidence loss, joint",31,430,0.07209302325581396
+2,present,1,q50,portfolio,bilinear,"activation, joint",3,446,0.006726457399103139
+2,present,1,q70,acquired image,,PSNR (dB),,446,33.45767189675917
+2,present,1,q70,acquired image,,evidence loss,209,430,0.48604651162790696
+2,present,1,q70,acquired image,,activation,68,446,0.15246636771300448
+2,present,1,q70,acquired image,,"activation, defective",68,430,0.15813953488372093
+2,present,1,q70,acquired image,,"activation, clean",0,16,0.0
+2,present,1,q70,bilinear,,PSNR (dB),,446,34.869040416495146
+2,present,1,q70,bilinear,,evidence loss,198,430,0.4604651162790698
+2,present,1,q70,bilinear,,activation,56,446,0.12556053811659193
+2,present,1,q70,bilinear,,"activation, defective",56,430,0.13023255813953488
+2,present,1,q70,bilinear,,"activation, clean",0,16,0.0
+2,present,1,q70,bicubic,,PSNR (dB),,446,34.079203947777174
+2,present,1,q70,bicubic,,evidence loss,201,430,0.46744186046511627
+2,present,1,q70,bicubic,,activation,70,446,0.15695067264573992
+2,present,1,q70,bicubic,,"activation, defective",70,430,0.16279069767441862
+2,present,1,q70,bicubic,,"activation, clean",0,16,0.0
+2,present,1,q70,smoothed bicubic,,PSNR (dB),,446,34.489829414093975
+2,present,1,q70,smoothed bicubic,,evidence loss,195,430,0.45348837209302323
+2,present,1,q70,smoothed bicubic,,activation,62,446,0.13901345291479822
+2,present,1,q70,smoothed bicubic,,"activation, defective",62,430,0.14418604651162792
+2,present,1,q70,smoothed bicubic,,"activation, clean",0,16,0.0
+2,present,1,q70,sharpened bicubic,,PSNR (dB),,446,33.018872214005135
+2,present,1,q70,sharpened bicubic,,evidence loss,202,430,0.4697674418604651
+2,present,1,q70,sharpened bicubic,,activation,87,446,0.19506726457399104
+2,present,1,q70,sharpened bicubic,,"activation, defective",87,430,0.20232558139534884
+2,present,1,q70,sharpened bicubic,,"activation, clean",0,16,0.0
+2,present,1,q70,learned,,PSNR (dB),,446,39.72497419177684
+2,present,1,q70,learned,,evidence loss,11,430,0.02558139534883721
+2,present,1,q70,learned,,activation,347,446,0.7780269058295964
+2,present,1,q70,learned,,"activation, defective",346,430,0.8046511627906977
+2,present,1,q70,learned,,"activation, clean",1,16,0.0625
+2,present,1,q70,portfolio,bilinear,acceptance,215,446,0.4820627802690583
+2,present,1,q70,portfolio,bilinear,"acceptance, defective",203,430,0.4720930232558139
+2,present,1,q70,portfolio,bilinear,"acceptance, clean",12,16,0.75
+2,present,1,q70,portfolio,bilinear,"evidence loss, accepted",67,203,0.33004926108374383
+2,present,1,q70,portfolio,bilinear,"activation, accepted",8,215,0.037209302325581395
+2,present,1,q70,portfolio,bilinear,"activation, accepted defective",8,203,0.03940886699507389
+2,present,1,q70,portfolio,bilinear,"activation, accepted clean",0,12,0.0
+2,present,1,q70,portfolio,bilinear,"evidence loss, joint",67,430,0.1558139534883721
+2,present,1,q70,portfolio,bilinear,"activation, joint",8,446,0.017937219730941704
+3,present,0,none,acquired image,,PSNR (dB),,446,32.219390415824584
+3,present,0,none,acquired image,,evidence loss,166,430,0.386046511627907
+3,present,0,none,acquired image,,activation,16,446,0.03587443946188341
+3,present,0,none,acquired image,,"activation, defective",16,430,0.037209302325581395
+3,present,0,none,acquired image,,"activation, clean",0,16,0.0
+3,present,0,none,bilinear,,PSNR (dB),,446,34.82674818509363
+3,present,0,none,bilinear,,evidence loss,144,430,0.33488372093023255
+3,present,0,none,bilinear,,activation,17,446,0.03811659192825112
+3,present,0,none,bilinear,,"activation, defective",17,430,0.03953488372093023
+3,present,0,none,bilinear,,"activation, clean",0,16,0.0
+3,present,0,none,bicubic,,PSNR (dB),,446,33.476410959868154
+3,present,0,none,bicubic,,evidence loss,157,430,0.36511627906976746
+3,present,0,none,bicubic,,activation,15,446,0.033632286995515695
+3,present,0,none,bicubic,,"activation, defective",15,430,0.03488372093023256
+3,present,0,none,bicubic,,"activation, clean",0,16,0.0
+3,present,0,none,smoothed bicubic,,PSNR (dB),,446,34.50894581576634
+3,present,0,none,smoothed bicubic,,evidence loss,140,430,0.32558139534883723
+3,present,0,none,smoothed bicubic,,activation,17,446,0.03811659192825112
+3,present,0,none,smoothed bicubic,,"activation, defective",17,430,0.03953488372093023
+3,present,0,none,smoothed bicubic,,"activation, clean",0,16,0.0
+3,present,0,none,sharpened bicubic,,PSNR (dB),,446,31.56702092944774
+3,present,0,none,sharpened bicubic,,evidence loss,170,430,0.3953488372093023
+3,present,0,none,sharpened bicubic,,activation,15,446,0.033632286995515695
+3,present,0,none,sharpened bicubic,,"activation, defective",15,430,0.03488372093023256
+3,present,0,none,sharpened bicubic,,"activation, clean",0,16,0.0
+3,present,0,none,learned,,PSNR (dB),,446,39.83164898483208
+3,present,0,none,learned,,evidence loss,27,430,0.06279069767441861
+3,present,0,none,learned,,activation,193,446,0.4327354260089686
+3,present,0,none,learned,,"activation, defective",193,430,0.44883720930232557
+3,present,0,none,learned,,"activation, clean",0,16,0.0
+3,present,0,none,portfolio,all-action policy,acceptance,182,446,0.4080717488789238
+3,present,0,none,portfolio,all-action policy,"acceptance, defective",172,430,0.4
+3,present,0,none,portfolio,all-action policy,"acceptance, clean",10,16,0.625
+3,present,0,none,portfolio,all-action policy,"evidence loss, accepted",11,172,0.06395348837209303
+3,present,0,none,portfolio,all-action policy,"activation, accepted",10,182,0.054945054945054944
+3,present,0,none,portfolio,all-action policy,"activation, accepted defective",10,172,0.05813953488372093
+3,present,0,none,portfolio,all-action policy,"activation, accepted clean",0,10,0.0
+3,present,0,none,portfolio,all-action policy,"evidence loss, joint",11,430,0.02558139534883721
+3,present,0,none,portfolio,all-action policy,"activation, joint",10,446,0.02242152466367713
+3,absent,0,none,acquired image,,PSNR (dB),,446,39.011533202611815
+3,absent,0,none,acquired image,,evidence loss,2,430,0.004651162790697674
+3,absent,0,none,acquired image,,activation,84,446,0.18834080717488788
+3,absent,0,none,acquired image,,"activation, defective",84,430,0.19534883720930232
+3,absent,0,none,acquired image,,"activation, clean",0,16,0.0
+3,absent,0,none,bilinear,,PSNR (dB),,446,38.69347771614656
+3,absent,0,none,bilinear,,evidence loss,2,430,0.004651162790697674
+3,absent,0,none,bilinear,,activation,86,446,0.19282511210762332
+3,absent,0,none,bilinear,,"activation, defective",86,430,0.2
+3,absent,0,none,bilinear,,"activation, clean",0,16,0.0
+3,absent,0,none,bicubic,,PSNR (dB),,446,39.652179495636126
+3,absent,0,none,bicubic,,evidence loss,2,430,0.004651162790697674
+3,absent,0,none,bicubic,,activation,75,446,0.1681614349775785
+3,absent,0,none,bicubic,,"activation, defective",75,430,0.1744186046511628
+3,absent,0,none,bicubic,,"activation, clean",0,16,0.0
+3,absent,0,none,smoothed bicubic,,PSNR (dB),,446,38.32213957320414
+3,absent,0,none,smoothed bicubic,,evidence loss,2,430,0.004651162790697674
+3,absent,0,none,smoothed bicubic,,activation,89,446,0.19955156950672645
+3,absent,0,none,smoothed bicubic,,"activation, defective",89,430,0.2069767441860465
+3,absent,0,none,smoothed bicubic,,"activation, clean",0,16,0.0
+3,absent,0,none,sharpened bicubic,,PSNR (dB),,446,40.672534168568426
+3,absent,0,none,sharpened bicubic,,evidence loss,2,430,0.004651162790697674
+3,absent,0,none,sharpened bicubic,,activation,72,446,0.16143497757847533
+3,absent,0,none,sharpened bicubic,,"activation, defective",72,430,0.16744186046511628
+3,absent,0,none,sharpened bicubic,,"activation, clean",0,16,0.0
+3,absent,0,none,learned,,PSNR (dB),,446,40.559482257996976
+3,absent,0,none,learned,,evidence loss,25,430,0.05813953488372093
+3,absent,0,none,learned,,activation,118,446,0.2645739910313901
+3,absent,0,none,learned,,"activation, defective",118,430,0.2744186046511628
+3,absent,0,none,learned,,"activation, clean",0,16,0.0
+3,absent,0,none,portfolio,all-action policy,acceptance,192,446,0.4304932735426009
+3,absent,0,none,portfolio,all-action policy,"acceptance, defective",176,430,0.40930232558139534
+3,absent,0,none,portfolio,all-action policy,"acceptance, clean",16,16,1.0
+3,absent,0,none,portfolio,all-action policy,"evidence loss, accepted",2,176,0.011363636363636364
+3,absent,0,none,portfolio,all-action policy,"activation, accepted",21,192,0.109375
+3,absent,0,none,portfolio,all-action policy,"activation, accepted defective",21,176,0.11931818181818182
+3,absent,0,none,portfolio,all-action policy,"activation, accepted clean",0,16,0.0
+3,absent,0,none,portfolio,all-action policy,"evidence loss, joint",2,430,0.004651162790697674
+3,absent,0,none,portfolio,all-action policy,"activation, joint",21,446,0.04708520179372197
+3,absent,1,none,acquired image,,PSNR (dB),,446,38.95719472602878
+3,absent,1,none,acquired image,,evidence loss,2,430,0.004651162790697674
+3,absent,1,none,acquired image,,activation,77,446,0.1726457399103139
+3,absent,1,none,acquired image,,"activation, defective",77,430,0.17906976744186046
+3,absent,1,none,acquired image,,"activation, clean",0,16,0.0
+3,absent,1,none,bilinear,,PSNR (dB),,446,38.672725326811786
+3,absent,1,none,bilinear,,evidence loss,3,430,0.0069767441860465115
+3,absent,1,none,bilinear,,activation,76,446,0.17040358744394618
+3,absent,1,none,bilinear,,"activation, defective",76,430,0.17674418604651163
+3,absent,1,none,bilinear,,"activation, clean",0,16,0.0
+3,absent,1,none,bicubic,,PSNR (dB),,446,39.603136661341374
+3,absent,1,none,bicubic,,evidence loss,2,430,0.004651162790697674
+3,absent,1,none,bicubic,,activation,70,446,0.15695067264573992
+3,absent,1,none,bicubic,,"activation, defective",70,430,0.16279069767441862
+3,absent,1,none,bicubic,,"activation, clean",0,16,0.0
+3,absent,1,none,smoothed bicubic,,PSNR (dB),,446,38.30353351558805
+3,absent,1,none,smoothed bicubic,,evidence loss,2,430,0.004651162790697674
+3,absent,1,none,smoothed bicubic,,activation,79,446,0.17713004484304934
+3,absent,1,none,smoothed bicubic,,"activation, defective",79,430,0.18372093023255814
+3,absent,1,none,smoothed bicubic,,"activation, clean",0,16,0.0
+3,absent,1,none,sharpened bicubic,,PSNR (dB),,446,40.56270668645611
+3,absent,1,none,sharpened bicubic,,evidence loss,2,430,0.004651162790697674
+3,absent,1,none,sharpened bicubic,,activation,67,446,0.15022421524663676
+3,absent,1,none,sharpened bicubic,,"activation, defective",67,430,0.1558139534883721
+3,absent,1,none,sharpened bicubic,,"activation, clean",0,16,0.0
+3,absent,1,none,learned,,PSNR (dB),,446,40.55799267003354
+3,absent,1,none,learned,,evidence loss,25,430,0.05813953488372093
+3,absent,1,none,learned,,activation,120,446,0.26905829596412556
+3,absent,1,none,learned,,"activation, defective",120,430,0.27906976744186046
+3,absent,1,none,learned,,"activation, clean",0,16,0.0
+3,absent,1,none,portfolio,all-action policy,acceptance,194,446,0.4349775784753363
+3,absent,1,none,portfolio,all-action policy,"acceptance, defective",178,430,0.413953488372093
+3,absent,1,none,portfolio,all-action policy,"acceptance, clean",16,16,1.0
+3,absent,1,none,portfolio,all-action policy,"evidence loss, accepted",2,178,0.011235955056179775
+3,absent,1,none,portfolio,all-action policy,"activation, accepted",21,194,0.10824742268041238
+3,absent,1,none,portfolio,all-action policy,"activation, accepted defective",21,178,0.11797752808988764
+3,absent,1,none,portfolio,all-action policy,"activation, accepted clean",0,16,0.0
+3,absent,1,none,portfolio,all-action policy,"evidence loss, joint",2,430,0.004651162790697674
+3,absent,1,none,portfolio,all-action policy,"activation, joint",21,446,0.04708520179372197
+3,absent,1,q30,acquired image,,PSNR (dB),,446,36.49302416318201
+3,absent,1,q30,acquired image,,evidence loss,1,430,0.002325581395348837
+3,absent,1,q30,acquired image,,activation,432,446,0.968609865470852
+3,absent,1,q30,acquired image,,"activation, defective",422,430,0.9813953488372092
+3,absent,1,q30,acquired image,,"activation, clean",10,16,0.625
+3,absent,1,q30,bilinear,,PSNR (dB),,446,36.66281554303362
+3,absent,1,q30,bilinear,,evidence loss,1,430,0.002325581395348837
+3,absent,1,q30,bilinear,,activation,421,446,0.9439461883408071
+3,absent,1,q30,bilinear,,"activation, defective",414,430,0.9627906976744186
+3,absent,1,q30,bilinear,,"activation, clean",7,16,0.4375
+3,absent,1,q30,bicubic,,PSNR (dB),,446,36.730554379689856
+3,absent,1,q30,bicubic,,evidence loss,1,430,0.002325581395348837
+3,absent,1,q30,bicubic,,activation,432,446,0.968609865470852
+3,absent,1,q30,bicubic,,"activation, defective",422,430,0.9813953488372092
+3,absent,1,q30,bicubic,,"activation, clean",10,16,0.625
+3,absent,1,q30,smoothed bicubic,,PSNR (dB),,446,36.455489564904184
+3,absent,1,q30,smoothed bicubic,,evidence loss,1,430,0.002325581395348837
+3,absent,1,q30,smoothed bicubic,,activation,424,446,0.9506726457399103
+3,absent,1,q30,smoothed bicubic,,"activation, defective",419,430,0.9744186046511628
+3,absent,1,q30,smoothed bicubic,,"activation, clean",5,16,0.3125
+3,absent,1,q30,sharpened bicubic,,PSNR (dB),,446,36.71752194973386
+3,absent,1,q30,sharpened bicubic,,evidence loss,1,430,0.002325581395348837
+3,absent,1,q30,sharpened bicubic,,activation,439,446,0.984304932735426
+3,absent,1,q30,sharpened bicubic,,"activation, defective",427,430,0.9930232558139535
+3,absent,1,q30,sharpened bicubic,,"activation, clean",12,16,0.75
+3,absent,1,q30,learned,,PSNR (dB),,446,39.86009908684701
+3,absent,1,q30,learned,,evidence loss,23,430,0.053488372093023255
+3,absent,1,q30,learned,,activation,165,446,0.36995515695067266
+3,absent,1,q30,learned,,"activation, defective",165,430,0.38372093023255816
+3,absent,1,q30,learned,,"activation, clean",0,16,0.0
+3,absent,1,q30,portfolio,all-action policy,acceptance,8,446,0.017937219730941704
+3,absent,1,q30,portfolio,all-action policy,"acceptance, defective",4,430,0.009302325581395349
+3,absent,1,q30,portfolio,all-action policy,"acceptance, clean",4,16,0.25
+3,absent,1,q30,portfolio,all-action policy,"evidence loss, accepted",0,4,0.0
+3,absent,1,q30,portfolio,all-action policy,"activation, accepted",2,8,0.25
+3,absent,1,q30,portfolio,all-action policy,"activation, accepted defective",2,4,0.5
+3,absent,1,q30,portfolio,all-action policy,"activation, accepted clean",0,4,0.0
+3,absent,1,q30,portfolio,all-action policy,"evidence loss, joint",0,430,0.0
+3,absent,1,q30,portfolio,all-action policy,"activation, joint",2,446,0.004484304932735426
+3,absent,1,q50,acquired image,,PSNR (dB),,446,37.49817094246903
+3,absent,1,q50,acquired image,,evidence loss,1,430,0.002325581395348837
+3,absent,1,q50,acquired image,,activation,414,446,0.9282511210762332
+3,absent,1,q50,acquired image,,"activation, defective",414,430,0.9627906976744186
+3,absent,1,q50,acquired image,,"activation, clean",0,16,0.0
+3,absent,1,q50,bilinear,,PSNR (dB),,446,37.5376615909183
+3,absent,1,q50,bilinear,,evidence loss,1,430,0.002325581395348837
+3,absent,1,q50,bilinear,,activation,382,446,0.8565022421524664
+3,absent,1,q50,bilinear,,"activation, defective",382,430,0.8883720930232558
+3,absent,1,q50,bilinear,,"activation, clean",0,16,0.0
+3,absent,1,q50,bicubic,,PSNR (dB),,446,37.88706383469928
+3,absent,1,q50,bicubic,,evidence loss,1,430,0.002325581395348837
+3,absent,1,q50,bicubic,,activation,415,446,0.9304932735426009
+3,absent,1,q50,bicubic,,"activation, defective",415,430,0.9651162790697675
+3,absent,1,q50,bicubic,,"activation, clean",0,16,0.0
+3,absent,1,q50,smoothed bicubic,,PSNR (dB),,446,37.268995088312124
+3,absent,1,q50,smoothed bicubic,,evidence loss,1,430,0.002325581395348837
+3,absent,1,q50,smoothed bicubic,,activation,396,446,0.8878923766816144
+3,absent,1,q50,smoothed bicubic,,"activation, defective",396,430,0.9209302325581395
+3,absent,1,q50,smoothed bicubic,,"activation, clean",0,16,0.0
+3,absent,1,q50,sharpened bicubic,,PSNR (dB),,446,38.15024425951355
+3,absent,1,q50,sharpened bicubic,,evidence loss,1,430,0.002325581395348837
+3,absent,1,q50,sharpened bicubic,,activation,424,446,0.9506726457399103
+3,absent,1,q50,sharpened bicubic,,"activation, defective",422,430,0.9813953488372092
+3,absent,1,q50,sharpened bicubic,,"activation, clean",2,16,0.125
+3,absent,1,q50,learned,,PSNR (dB),,446,40.2793423434544
+3,absent,1,q50,learned,,evidence loss,26,430,0.06046511627906977
+3,absent,1,q50,learned,,activation,148,446,0.33183856502242154
+3,absent,1,q50,learned,,"activation, defective",148,430,0.34418604651162793
+3,absent,1,q50,learned,,"activation, clean",0,16,0.0
+3,absent,1,q50,portfolio,all-action policy,acceptance,11,446,0.02466367713004484
+3,absent,1,q50,portfolio,all-action policy,"acceptance, defective",6,430,0.013953488372093023
+3,absent,1,q50,portfolio,all-action policy,"acceptance, clean",5,16,0.3125
+3,absent,1,q50,portfolio,all-action policy,"evidence loss, accepted",0,6,0.0
+3,absent,1,q50,portfolio,all-action policy,"activation, accepted",0,11,0.0
+3,absent,1,q50,portfolio,all-action policy,"activation, accepted defective",0,6,0.0
+3,absent,1,q50,portfolio,all-action policy,"activation, accepted clean",0,5,0.0
+3,absent,1,q50,portfolio,all-action policy,"evidence loss, joint",0,430,0.0
+3,absent,1,q50,portfolio,all-action policy,"activation, joint",0,446,0.0
+3,absent,1,q70,acquired image,,PSNR (dB),,446,37.79747331730454
+3,absent,1,q70,acquired image,,evidence loss,2,430,0.004651162790697674
+3,absent,1,q70,acquired image,,activation,382,446,0.8565022421524664
+3,absent,1,q70,acquired image,,"activation, defective",382,430,0.8883720930232558
+3,absent,1,q70,acquired image,,"activation, clean",0,16,0.0
+3,absent,1,q70,bilinear,,PSNR (dB),,446,37.71476169551969
+3,absent,1,q70,bilinear,,evidence loss,2,430,0.004651162790697674
+3,absent,1,q70,bilinear,,activation,328,446,0.7354260089686099
+3,absent,1,q70,bilinear,,"activation, defective",328,430,0.7627906976744186
+3,absent,1,q70,bilinear,,"activation, clean",0,16,0.0
+3,absent,1,q70,bicubic,,PSNR (dB),,446,38.151194576725295
+3,absent,1,q70,bicubic,,evidence loss,2,430,0.004651162790697674
+3,absent,1,q70,bicubic,,activation,385,446,0.8632286995515696
+3,absent,1,q70,bicubic,,"activation, defective",385,430,0.8953488372093024
+3,absent,1,q70,bicubic,,"activation, clean",0,16,0.0
+3,absent,1,q70,smoothed bicubic,,PSNR (dB),,446,37.444700643086115
+3,absent,1,q70,smoothed bicubic,,evidence loss,2,430,0.004651162790697674
+3,absent,1,q70,smoothed bicubic,,activation,348,446,0.7802690582959642
+3,absent,1,q70,smoothed bicubic,,"activation, defective",348,430,0.8093023255813954
+3,absent,1,q70,smoothed bicubic,,"activation, clean",0,16,0.0
+3,absent,1,q70,sharpened bicubic,,PSNR (dB),,446,38.583913328401714
+3,absent,1,q70,sharpened bicubic,,evidence loss,2,430,0.004651162790697674
+3,absent,1,q70,sharpened bicubic,,activation,413,446,0.9260089686098655
+3,absent,1,q70,sharpened bicubic,,"activation, defective",413,430,0.9604651162790697
+3,absent,1,q70,sharpened bicubic,,"activation, clean",0,16,0.0
+3,absent,1,q70,learned,,PSNR (dB),,446,40.411930901052706
+3,absent,1,q70,learned,,evidence loss,25,430,0.05813953488372093
+3,absent,1,q70,learned,,activation,137,446,0.3071748878923767
+3,absent,1,q70,learned,,"activation, defective",137,430,0.3186046511627907
+3,absent,1,q70,learned,,"activation, clean",0,16,0.0
+3,absent,1,q70,portfolio,all-action policy,acceptance,45,446,0.10089686098654709
+3,absent,1,q70,portfolio,all-action policy,"acceptance, defective",30,430,0.06976744186046512
+3,absent,1,q70,portfolio,all-action policy,"acceptance, clean",15,16,0.9375
+3,absent,1,q70,portfolio,all-action policy,"evidence loss, accepted",1,30,0.03333333333333333
+3,absent,1,q70,portfolio,all-action policy,"activation, accepted",7,45,0.15555555555555556
+3,absent,1,q70,portfolio,all-action policy,"activation, accepted defective",7,30,0.23333333333333334
+3,absent,1,q70,portfolio,all-action policy,"activation, accepted clean",0,15,0.0
+3,absent,1,q70,portfolio,all-action policy,"evidence loss, joint",1,430,0.002325581395348837
+3,absent,1,q70,portfolio,all-action policy,"activation, joint",7,446,0.01569506726457399
+3,present,1,none,acquired image,,PSNR (dB),,446,32.20410098516353
+3,present,1,none,acquired image,,evidence loss,165,430,0.38372093023255816
+3,present,1,none,acquired image,,activation,16,446,0.03587443946188341
+3,present,1,none,acquired image,,"activation, defective",16,430,0.037209302325581395
+3,present,1,none,acquired image,,"activation, clean",0,16,0.0
+3,present,1,none,bilinear,,PSNR (dB),,446,34.81673442515557
+3,present,1,none,bilinear,,evidence loss,141,430,0.32790697674418606
+3,present,1,none,bilinear,,activation,17,446,0.03811659192825112
+3,present,1,none,bilinear,,"activation, defective",17,430,0.03953488372093023
+3,present,1,none,bilinear,,"activation, clean",0,16,0.0
+3,present,1,none,bicubic,,PSNR (dB),,446,33.46109435590393
+3,present,1,none,bicubic,,evidence loss,155,430,0.36046511627906974
+3,present,1,none,bicubic,,activation,15,446,0.033632286995515695
+3,present,1,none,bicubic,,"activation, defective",15,430,0.03488372093023256
+3,present,1,none,bicubic,,"activation, clean",0,16,0.0
+3,present,1,none,smoothed bicubic,,PSNR (dB),,446,34.49953908022209
+3,present,1,none,smoothed bicubic,,evidence loss,137,430,0.3186046511627907
+3,present,1,none,smoothed bicubic,,activation,17,446,0.03811659192825112
+3,present,1,none,smoothed bicubic,,"activation, defective",17,430,0.03953488372093023
+3,present,1,none,smoothed bicubic,,"activation, clean",0,16,0.0
+3,present,1,none,sharpened bicubic,,PSNR (dB),,446,31.54797786233671
+3,present,1,none,sharpened bicubic,,evidence loss,170,430,0.3953488372093023
+3,present,1,none,sharpened bicubic,,activation,15,446,0.033632286995515695
+3,present,1,none,sharpened bicubic,,"activation, defective",15,430,0.03488372093023256
+3,present,1,none,sharpened bicubic,,"activation, clean",0,16,0.0
+3,present,1,none,learned,,PSNR (dB),,446,39.83038505417349
+3,present,1,none,learned,,evidence loss,27,430,0.06279069767441861
+3,present,1,none,learned,,activation,194,446,0.4349775784753363
+3,present,1,none,learned,,"activation, defective",194,430,0.4511627906976744
+3,present,1,none,learned,,"activation, clean",0,16,0.0
+3,present,1,none,portfolio,all-action policy,acceptance,181,446,0.40582959641255606
+3,present,1,none,portfolio,all-action policy,"acceptance, defective",171,430,0.39767441860465114
+3,present,1,none,portfolio,all-action policy,"acceptance, clean",10,16,0.625
+3,present,1,none,portfolio,all-action policy,"evidence loss, accepted",10,171,0.05847953216374269
+3,present,1,none,portfolio,all-action policy,"activation, accepted",10,181,0.055248618784530384
+3,present,1,none,portfolio,all-action policy,"activation, accepted defective",10,171,0.05847953216374269
+3,present,1,none,portfolio,all-action policy,"activation, accepted clean",0,10,0.0
+3,present,1,none,portfolio,all-action policy,"evidence loss, joint",10,430,0.023255813953488372
+3,present,1,none,portfolio,all-action policy,"activation, joint",10,446,0.02242152466367713
+3,present,1,q30,acquired image,,PSNR (dB),,446,34.319788902864325
+3,present,1,q30,acquired image,,evidence loss,70,430,0.16279069767441862
+3,present,1,q30,acquired image,,activation,385,446,0.8632286995515696
+3,present,1,q30,acquired image,,"activation, defective",373,430,0.8674418604651163
+3,present,1,q30,acquired image,,"activation, clean",12,16,0.75
+3,present,1,q30,bilinear,,PSNR (dB),,446,35.017430335416925
+3,present,1,q30,bilinear,,evidence loss,75,430,0.1744186046511628
+3,present,1,q30,bilinear,,activation,300,446,0.672645739910314
+3,present,1,q30,bilinear,,"activation, defective",293,430,0.6813953488372093
+3,present,1,q30,bilinear,,"activation, clean",7,16,0.4375
+3,present,1,q30,bicubic,,PSNR (dB),,446,34.59033719734226
+3,present,1,q30,bicubic,,evidence loss,73,430,0.1697674418604651
+3,present,1,q30,bicubic,,activation,398,446,0.8923766816143498
+3,present,1,q30,bicubic,,"activation, defective",386,430,0.8976744186046511
+3,present,1,q30,bicubic,,"activation, clean",12,16,0.75
+3,present,1,q30,smoothed bicubic,,PSNR (dB),,446,34.69833913726122
+3,present,1,q30,smoothed bicubic,,evidence loss,73,430,0.1697674418604651
+3,present,1,q30,smoothed bicubic,,activation,325,446,0.7286995515695067
+3,present,1,q30,smoothed bicubic,,"activation, defective",319,430,0.7418604651162791
+3,present,1,q30,smoothed bicubic,,"activation, clean",6,16,0.375
+3,present,1,q30,sharpened bicubic,,PSNR (dB),,446,34.01289708945783
+3,present,1,q30,sharpened bicubic,,evidence loss,70,430,0.16279069767441862
+3,present,1,q30,sharpened bicubic,,activation,442,446,0.9910313901345291
+3,present,1,q30,sharpened bicubic,,"activation, defective",427,430,0.9930232558139535
+3,present,1,q30,sharpened bicubic,,"activation, clean",15,16,0.9375
+3,present,1,q30,learned,,PSNR (dB),,446,39.32676147238556
+3,present,1,q30,learned,,evidence loss,26,430,0.06046511627906977
+3,present,1,q30,learned,,activation,211,446,0.4730941704035874
+3,present,1,q30,learned,,"activation, defective",211,430,0.4906976744186046
+3,present,1,q30,learned,,"activation, clean",0,16,0.0
+3,present,1,q30,portfolio,all-action policy,acceptance,0,446,0.0
+3,present,1,q30,portfolio,all-action policy,"acceptance, defective",0,430,0.0
+3,present,1,q30,portfolio,all-action policy,"acceptance, clean",0,16,0.0
+3,present,1,q30,portfolio,all-action policy,"evidence loss, accepted",0,0,
+3,present,1,q30,portfolio,all-action policy,"activation, accepted",0,0,
+3,present,1,q30,portfolio,all-action policy,"activation, accepted defective",0,0,
+3,present,1,q30,portfolio,all-action policy,"activation, accepted clean",0,0,
+3,present,1,q30,portfolio,all-action policy,"evidence loss, joint",0,430,0.0
+3,present,1,q30,portfolio,all-action policy,"activation, joint",0,446,0.0
+3,present,1,q50,acquired image,,PSNR (dB),,446,34.1060594892288
+3,present,1,q50,acquired image,,evidence loss,108,430,0.25116279069767444
+3,present,1,q50,acquired image,,activation,178,446,0.3991031390134529
+3,present,1,q50,acquired image,,"activation, defective",178,430,0.413953488372093
+3,present,1,q50,acquired image,,"activation, clean",0,16,0.0
+3,present,1,q50,bilinear,,PSNR (dB),,446,35.085577733848126
+3,present,1,q50,bilinear,,evidence loss,103,430,0.23953488372093024
+3,present,1,q50,bilinear,,activation,155,446,0.3475336322869955
+3,present,1,q50,bilinear,,"activation, defective",155,430,0.36046511627906974
+3,present,1,q50,bilinear,,"activation, clean",0,16,0.0
+3,present,1,q50,bicubic,,PSNR (dB),,446,34.55862126115192
+3,present,1,q50,bicubic,,evidence loss,106,430,0.24651162790697675
+3,present,1,q50,bicubic,,activation,184,446,0.4125560538116592
+3,present,1,q50,bicubic,,"activation, defective",184,430,0.42790697674418604
+3,present,1,q50,bicubic,,"activation, clean",0,16,0.0
+3,present,1,q50,smoothed bicubic,,PSNR (dB),,446,34.70470014067509
+3,present,1,q50,smoothed bicubic,,evidence loss,103,430,0.23953488372093024
+3,present,1,q50,smoothed bicubic,,activation,166,446,0.3721973094170404
+3,present,1,q50,smoothed bicubic,,"activation, defective",166,430,0.386046511627907
+3,present,1,q50,smoothed bicubic,,"activation, clean",0,16,0.0
+3,present,1,q50,sharpened bicubic,,PSNR (dB),,446,33.795303002601244
+3,present,1,q50,sharpened bicubic,,evidence loss,107,430,0.24883720930232558
+3,present,1,q50,sharpened bicubic,,activation,264,446,0.5919282511210763
+3,present,1,q50,sharpened bicubic,,"activation, defective",261,430,0.6069767441860465
+3,present,1,q50,sharpened bicubic,,"activation, clean",3,16,0.1875
+3,present,1,q50,learned,,PSNR (dB),,446,39.61997470085931
+3,present,1,q50,learned,,evidence loss,27,430,0.06279069767441861
+3,present,1,q50,learned,,activation,207,446,0.4641255605381166
+3,present,1,q50,learned,,"activation, defective",207,430,0.4813953488372093
+3,present,1,q50,learned,,"activation, clean",0,16,0.0
+3,present,1,q50,portfolio,all-action policy,acceptance,47,446,0.10538116591928251
+3,present,1,q50,portfolio,all-action policy,"acceptance, defective",45,430,0.10465116279069768
+3,present,1,q50,portfolio,all-action policy,"acceptance, clean",2,16,0.125
+3,present,1,q50,portfolio,all-action policy,"evidence loss, accepted",2,45,0.044444444444444446
+3,present,1,q50,portfolio,all-action policy,"activation, accepted",12,47,0.2553191489361702
+3,present,1,q50,portfolio,all-action policy,"activation, accepted defective",12,45,0.26666666666666666
+3,present,1,q50,portfolio,all-action policy,"activation, accepted clean",0,2,0.0
+3,present,1,q50,portfolio,all-action policy,"evidence loss, joint",2,430,0.004651162790697674
+3,present,1,q50,portfolio,all-action policy,"activation, joint",12,446,0.026905829596412557
+3,present,1,q70,acquired image,,PSNR (dB),,446,33.45767189675917
+3,present,1,q70,acquired image,,evidence loss,135,430,0.313953488372093
+3,present,1,q70,acquired image,,activation,103,446,0.23094170403587444
+3,present,1,q70,acquired image,,"activation, defective",103,430,0.23953488372093024
+3,present,1,q70,acquired image,,"activation, clean",0,16,0.0
+3,present,1,q70,bilinear,,PSNR (dB),,446,34.869040416495146
+3,present,1,q70,bilinear,,evidence loss,131,430,0.30465116279069765
+3,present,1,q70,bilinear,,activation,81,446,0.18161434977578475
+3,present,1,q70,bilinear,,"activation, defective",81,430,0.1883720930232558
+3,present,1,q70,bilinear,,"activation, clean",0,16,0.0
+3,present,1,q70,bicubic,,PSNR (dB),,446,34.079203947777174
+3,present,1,q70,bicubic,,evidence loss,133,430,0.30930232558139537
+3,present,1,q70,bicubic,,activation,103,446,0.23094170403587444
+3,present,1,q70,bicubic,,"activation, defective",103,430,0.23953488372093024
+3,present,1,q70,bicubic,,"activation, clean",0,16,0.0
+3,present,1,q70,smoothed bicubic,,PSNR (dB),,446,34.489829414093975
+3,present,1,q70,smoothed bicubic,,evidence loss,129,430,0.3
+3,present,1,q70,smoothed bicubic,,activation,86,446,0.19282511210762332
+3,present,1,q70,smoothed bicubic,,"activation, defective",86,430,0.2
+3,present,1,q70,smoothed bicubic,,"activation, clean",0,16,0.0
+3,present,1,q70,sharpened bicubic,,PSNR (dB),,446,33.018872214005135
+3,present,1,q70,sharpened bicubic,,evidence loss,138,430,0.3209302325581395
+3,present,1,q70,sharpened bicubic,,activation,122,446,0.273542600896861
+3,present,1,q70,sharpened bicubic,,"activation, defective",122,430,0.2837209302325581
+3,present,1,q70,sharpened bicubic,,"activation, clean",0,16,0.0
+3,present,1,q70,learned,,PSNR (dB),,446,39.735918660869515
+3,present,1,q70,learned,,evidence loss,27,430,0.06279069767441861
+3,present,1,q70,learned,,activation,200,446,0.4484304932735426
+3,present,1,q70,learned,,"activation, defective",200,430,0.46511627906976744
+3,present,1,q70,learned,,"activation, clean",0,16,0.0
+3,present,1,q70,portfolio,all-action policy,acceptance,127,446,0.28475336322869954
+3,present,1,q70,portfolio,all-action policy,"acceptance, defective",117,430,0.27209302325581397
+3,present,1,q70,portfolio,all-action policy,"acceptance, clean",10,16,0.625
+3,present,1,q70,portfolio,all-action policy,"evidence loss, accepted",5,117,0.042735042735042736
+3,present,1,q70,portfolio,all-action policy,"activation, accepted",25,127,0.1968503937007874
+3,present,1,q70,portfolio,all-action policy,"activation, accepted defective",25,117,0.21367521367521367
+3,present,1,q70,portfolio,all-action policy,"activation, accepted clean",0,10,0.0
+3,present,1,q70,portfolio,all-action policy,"evidence loss, joint",5,430,0.011627906976744186
+3,present,1,q70,portfolio,all-action policy,"activation, joint",25,446,0.05605381165919283
+4,present,0,none,acquired image,,PSNR (dB),,446,32.219390415824584
+4,present,0,none,acquired image,,evidence loss,207,430,0.4813953488372093
+4,present,0,none,acquired image,,activation,30,446,0.06726457399103139
+4,present,0,none,acquired image,,"activation, defective",30,430,0.06976744186046512
+4,present,0,none,acquired image,,"activation, clean",0,16,0.0
+4,present,0,none,bilinear,,PSNR (dB),,446,34.82674818509363
+4,present,0,none,bilinear,,evidence loss,209,430,0.48604651162790696
+4,present,0,none,bilinear,,activation,23,446,0.0515695067264574
+4,present,0,none,bilinear,,"activation, defective",23,430,0.053488372093023255
+4,present,0,none,bilinear,,"activation, clean",0,16,0.0
+4,present,0,none,bicubic,,PSNR (dB),,446,33.476410959868154
+4,present,0,none,bicubic,,evidence loss,210,430,0.4883720930232558
+4,present,0,none,bicubic,,activation,27,446,0.06053811659192825
+4,present,0,none,bicubic,,"activation, defective",27,430,0.06279069767441861
+4,present,0,none,bicubic,,"activation, clean",0,16,0.0
+4,present,0,none,smoothed bicubic,,PSNR (dB),,446,34.50894581576634
+4,present,0,none,smoothed bicubic,,evidence loss,204,430,0.4744186046511628
+4,present,0,none,smoothed bicubic,,activation,24,446,0.053811659192825115
+4,present,0,none,smoothed bicubic,,"activation, defective",24,430,0.05581395348837209
+4,present,0,none,smoothed bicubic,,"activation, clean",0,16,0.0
+4,present,0,none,sharpened bicubic,,PSNR (dB),,446,31.56702092944774
+4,present,0,none,sharpened bicubic,,evidence loss,205,430,0.47674418604651164
+4,present,0,none,sharpened bicubic,,activation,36,446,0.08071748878923767
+4,present,0,none,sharpened bicubic,,"activation, defective",36,430,0.08372093023255814
+4,present,0,none,sharpened bicubic,,"activation, clean",0,16,0.0
+4,present,0,none,learned,,PSNR (dB),,446,39.74453198642474
+4,present,0,none,learned,,evidence loss,57,430,0.1325581395348837
+4,present,0,none,learned,,activation,134,446,0.3004484304932735
+4,present,0,none,learned,,"activation, defective",134,430,0.3116279069767442
+4,present,0,none,learned,,"activation, clean",0,16,0.0
+4,present,0,none,portfolio,all-action policy,acceptance,236,446,0.5291479820627802
+4,present,0,none,portfolio,all-action policy,"acceptance, defective",224,430,0.5209302325581395
+4,present,0,none,portfolio,all-action policy,"acceptance, clean",12,16,0.75
+4,present,0,none,portfolio,all-action policy,"evidence loss, accepted",19,224,0.08482142857142858
+4,present,0,none,portfolio,all-action policy,"activation, accepted",4,236,0.01694915254237288
+4,present,0,none,portfolio,all-action policy,"activation, accepted defective",4,224,0.017857142857142856
+4,present,0,none,portfolio,all-action policy,"activation, accepted clean",0,12,0.0
+4,present,0,none,portfolio,all-action policy,"evidence loss, joint",19,430,0.044186046511627906
+4,present,0,none,portfolio,all-action policy,"activation, joint",4,446,0.008968609865470852
+4,absent,0,none,acquired image,,PSNR (dB),,446,39.011533202611815
+4,absent,0,none,acquired image,,evidence loss,5,430,0.011627906976744186
+4,absent,0,none,acquired image,,activation,89,446,0.19955156950672645
+4,absent,0,none,acquired image,,"activation, defective",89,430,0.2069767441860465
+4,absent,0,none,acquired image,,"activation, clean",0,16,0.0
+4,absent,0,none,bilinear,,PSNR (dB),,446,38.69347771614656
+4,absent,0,none,bilinear,,evidence loss,7,430,0.01627906976744186
+4,absent,0,none,bilinear,,activation,87,446,0.19506726457399104
+4,absent,0,none,bilinear,,"activation, defective",87,430,0.20232558139534884
+4,absent,0,none,bilinear,,"activation, clean",0,16,0.0
+4,absent,0,none,bicubic,,PSNR (dB),,446,39.652179495636126
+4,absent,0,none,bicubic,,evidence loss,5,430,0.011627906976744186
+4,absent,0,none,bicubic,,activation,91,446,0.2040358744394619
+4,absent,0,none,bicubic,,"activation, defective",91,430,0.2116279069767442
+4,absent,0,none,bicubic,,"activation, clean",0,16,0.0
+4,absent,0,none,smoothed bicubic,,PSNR (dB),,446,38.32213957320414
+4,absent,0,none,smoothed bicubic,,evidence loss,7,430,0.01627906976744186
+4,absent,0,none,smoothed bicubic,,activation,87,446,0.19506726457399104
+4,absent,0,none,smoothed bicubic,,"activation, defective",87,430,0.20232558139534884
+4,absent,0,none,smoothed bicubic,,"activation, clean",0,16,0.0
+4,absent,0,none,sharpened bicubic,,PSNR (dB),,446,40.672534168568426
+4,absent,0,none,sharpened bicubic,,evidence loss,4,430,0.009302325581395349
+4,absent,0,none,sharpened bicubic,,activation,90,446,0.20179372197309417
+4,absent,0,none,sharpened bicubic,,"activation, defective",90,430,0.20930232558139536
+4,absent,0,none,sharpened bicubic,,"activation, clean",0,16,0.0
+4,absent,0,none,learned,,PSNR (dB),,446,40.62182606068427
+4,absent,0,none,learned,,evidence loss,54,430,0.12558139534883722
+4,absent,0,none,learned,,activation,99,446,0.2219730941704036
+4,absent,0,none,learned,,"activation, defective",99,430,0.2302325581395349
+4,absent,0,none,learned,,"activation, clean",0,16,0.0
+4,absent,0,none,portfolio,all-action policy,acceptance,346,446,0.7757847533632287
+4,absent,0,none,portfolio,all-action policy,"acceptance, defective",331,430,0.7697674418604651
+4,absent,0,none,portfolio,all-action policy,"acceptance, clean",15,16,0.9375
+4,absent,0,none,portfolio,all-action policy,"evidence loss, accepted",6,331,0.01812688821752266
+4,absent,0,none,portfolio,all-action policy,"activation, accepted",40,346,0.11560693641618497
+4,absent,0,none,portfolio,all-action policy,"activation, accepted defective",40,331,0.12084592145015106
+4,absent,0,none,portfolio,all-action policy,"activation, accepted clean",0,15,0.0
+4,absent,0,none,portfolio,all-action policy,"evidence loss, joint",6,430,0.013953488372093023
+4,absent,0,none,portfolio,all-action policy,"activation, joint",40,446,0.08968609865470852
+4,absent,1,none,acquired image,,PSNR (dB),,446,38.95719472602878
+4,absent,1,none,acquired image,,evidence loss,6,430,0.013953488372093023
+4,absent,1,none,acquired image,,activation,84,446,0.18834080717488788
+4,absent,1,none,acquired image,,"activation, defective",84,430,0.19534883720930232
+4,absent,1,none,acquired image,,"activation, clean",0,16,0.0
+4,absent,1,none,bilinear,,PSNR (dB),,446,38.672725326811786
+4,absent,1,none,bilinear,,evidence loss,9,430,0.020930232558139535
+4,absent,1,none,bilinear,,activation,83,446,0.1860986547085202
+4,absent,1,none,bilinear,,"activation, defective",83,430,0.1930232558139535
+4,absent,1,none,bilinear,,"activation, clean",0,16,0.0
+4,absent,1,none,bicubic,,PSNR (dB),,446,39.603136661341374
+4,absent,1,none,bicubic,,evidence loss,6,430,0.013953488372093023
+4,absent,1,none,bicubic,,activation,86,446,0.19282511210762332
+4,absent,1,none,bicubic,,"activation, defective",86,430,0.2
+4,absent,1,none,bicubic,,"activation, clean",0,16,0.0
+4,absent,1,none,smoothed bicubic,,PSNR (dB),,446,38.30353351558805
+4,absent,1,none,smoothed bicubic,,evidence loss,7,430,0.01627906976744186
+4,absent,1,none,smoothed bicubic,,activation,86,446,0.19282511210762332
+4,absent,1,none,smoothed bicubic,,"activation, defective",86,430,0.2
+4,absent,1,none,smoothed bicubic,,"activation, clean",0,16,0.0
+4,absent,1,none,sharpened bicubic,,PSNR (dB),,446,40.56270668645611
+4,absent,1,none,sharpened bicubic,,evidence loss,5,430,0.011627906976744186
+4,absent,1,none,sharpened bicubic,,activation,86,446,0.19282511210762332
+4,absent,1,none,sharpened bicubic,,"activation, defective",86,430,0.2
+4,absent,1,none,sharpened bicubic,,"activation, clean",0,16,0.0
+4,absent,1,none,learned,,PSNR (dB),,446,40.62005744386681
+4,absent,1,none,learned,,evidence loss,53,430,0.12325581395348838
+4,absent,1,none,learned,,activation,99,446,0.2219730941704036
+4,absent,1,none,learned,,"activation, defective",99,430,0.2302325581395349
+4,absent,1,none,learned,,"activation, clean",0,16,0.0
+4,absent,1,none,portfolio,all-action policy,acceptance,346,446,0.7757847533632287
+4,absent,1,none,portfolio,all-action policy,"acceptance, defective",331,430,0.7697674418604651
+4,absent,1,none,portfolio,all-action policy,"acceptance, clean",15,16,0.9375
+4,absent,1,none,portfolio,all-action policy,"evidence loss, accepted",6,331,0.01812688821752266
+4,absent,1,none,portfolio,all-action policy,"activation, accepted",38,346,0.10982658959537572
+4,absent,1,none,portfolio,all-action policy,"activation, accepted defective",38,331,0.1148036253776435
+4,absent,1,none,portfolio,all-action policy,"activation, accepted clean",0,15,0.0
+4,absent,1,none,portfolio,all-action policy,"evidence loss, joint",6,430,0.013953488372093023
+4,absent,1,none,portfolio,all-action policy,"activation, joint",38,446,0.08520179372197309
+4,absent,1,q30,acquired image,,PSNR (dB),,446,36.49302416318201
+4,absent,1,q30,acquired image,,evidence loss,4,430,0.009302325581395349
+4,absent,1,q30,acquired image,,activation,333,446,0.7466367713004485
+4,absent,1,q30,acquired image,,"activation, defective",333,430,0.7744186046511627
+4,absent,1,q30,acquired image,,"activation, clean",0,16,0.0
+4,absent,1,q30,bilinear,,PSNR (dB),,446,36.66281554303362
+4,absent,1,q30,bilinear,,evidence loss,7,430,0.01627906976744186
+4,absent,1,q30,bilinear,,activation,272,446,0.6098654708520179
+4,absent,1,q30,bilinear,,"activation, defective",272,430,0.6325581395348837
+4,absent,1,q30,bilinear,,"activation, clean",0,16,0.0
+4,absent,1,q30,bicubic,,PSNR (dB),,446,36.730554379689856
+4,absent,1,q30,bicubic,,evidence loss,4,430,0.009302325581395349
+4,absent,1,q30,bicubic,,activation,351,446,0.7869955156950673
+4,absent,1,q30,bicubic,,"activation, defective",351,430,0.8162790697674419
+4,absent,1,q30,bicubic,,"activation, clean",0,16,0.0
+4,absent,1,q30,smoothed bicubic,,PSNR (dB),,446,36.455489564904184
+4,absent,1,q30,smoothed bicubic,,evidence loss,7,430,0.01627906976744186
+4,absent,1,q30,smoothed bicubic,,activation,300,446,0.672645739910314
+4,absent,1,q30,smoothed bicubic,,"activation, defective",300,430,0.6976744186046512
+4,absent,1,q30,smoothed bicubic,,"activation, clean",0,16,0.0
+4,absent,1,q30,sharpened bicubic,,PSNR (dB),,446,36.71752194973386
+4,absent,1,q30,sharpened bicubic,,evidence loss,2,430,0.004651162790697674
+4,absent,1,q30,sharpened bicubic,,activation,405,446,0.9080717488789237
+4,absent,1,q30,sharpened bicubic,,"activation, defective",395,430,0.9186046511627907
+4,absent,1,q30,sharpened bicubic,,"activation, clean",10,16,0.625
+4,absent,1,q30,learned,,PSNR (dB),,446,39.76345879935363
+4,absent,1,q30,learned,,evidence loss,51,430,0.1186046511627907
+4,absent,1,q30,learned,,activation,135,446,0.30269058295964124
+4,absent,1,q30,learned,,"activation, defective",135,430,0.313953488372093
+4,absent,1,q30,learned,,"activation, clean",0,16,0.0
+4,absent,1,q30,portfolio,all-action policy,acceptance,222,446,0.4977578475336323
+4,absent,1,q30,portfolio,all-action policy,"acceptance, defective",216,430,0.5023255813953489
+4,absent,1,q30,portfolio,all-action policy,"acceptance, clean",6,16,0.375
+4,absent,1,q30,portfolio,all-action policy,"evidence loss, accepted",10,216,0.046296296296296294
+4,absent,1,q30,portfolio,all-action policy,"activation, accepted",104,222,0.46846846846846846
+4,absent,1,q30,portfolio,all-action policy,"activation, accepted defective",104,216,0.48148148148148145
+4,absent,1,q30,portfolio,all-action policy,"activation, accepted clean",0,6,0.0
+4,absent,1,q30,portfolio,all-action policy,"evidence loss, joint",10,430,0.023255813953488372
+4,absent,1,q30,portfolio,all-action policy,"activation, joint",104,446,0.23318385650224216
+4,absent,1,q50,acquired image,,PSNR (dB),,446,37.49817094246903
+4,absent,1,q50,acquired image,,evidence loss,4,430,0.009302325581395349
+4,absent,1,q50,acquired image,,activation,273,446,0.6121076233183856
+4,absent,1,q50,acquired image,,"activation, defective",273,430,0.6348837209302326
+4,absent,1,q50,acquired image,,"activation, clean",0,16,0.0
+4,absent,1,q50,bilinear,,PSNR (dB),,446,37.5376615909183
+4,absent,1,q50,bilinear,,evidence loss,6,430,0.013953488372093023
+4,absent,1,q50,bilinear,,activation,219,446,0.4910313901345291
+4,absent,1,q50,bilinear,,"activation, defective",219,430,0.5093023255813953
+4,absent,1,q50,bilinear,,"activation, clean",0,16,0.0
+4,absent,1,q50,bicubic,,PSNR (dB),,446,37.88706383469928
+4,absent,1,q50,bicubic,,evidence loss,4,430,0.009302325581395349
+4,absent,1,q50,bicubic,,activation,281,446,0.6300448430493274
+4,absent,1,q50,bicubic,,"activation, defective",281,430,0.6534883720930232
+4,absent,1,q50,bicubic,,"activation, clean",0,16,0.0
+4,absent,1,q50,smoothed bicubic,,PSNR (dB),,446,37.268995088312124
+4,absent,1,q50,smoothed bicubic,,evidence loss,5,430,0.011627906976744186
+4,absent,1,q50,smoothed bicubic,,activation,249,446,0.5582959641255605
+4,absent,1,q50,smoothed bicubic,,"activation, defective",249,430,0.5790697674418605
+4,absent,1,q50,smoothed bicubic,,"activation, clean",0,16,0.0
+4,absent,1,q50,sharpened bicubic,,PSNR (dB),,446,38.15024425951355
+4,absent,1,q50,sharpened bicubic,,evidence loss,2,430,0.004651162790697674
+4,absent,1,q50,sharpened bicubic,,activation,330,446,0.7399103139013453
+4,absent,1,q50,sharpened bicubic,,"activation, defective",330,430,0.7674418604651163
+4,absent,1,q50,sharpened bicubic,,"activation, clean",0,16,0.0
+4,absent,1,q50,learned,,PSNR (dB),,446,40.257856377571684
+4,absent,1,q50,learned,,evidence loss,54,430,0.12558139534883722
+4,absent,1,q50,learned,,activation,123,446,0.2757847533632287
+4,absent,1,q50,learned,,"activation, defective",123,430,0.28604651162790695
+4,absent,1,q50,learned,,"activation, clean",0,16,0.0
+4,absent,1,q50,portfolio,all-action policy,acceptance,231,446,0.5179372197309418
+4,absent,1,q50,portfolio,all-action policy,"acceptance, defective",217,430,0.5046511627906977
+4,absent,1,q50,portfolio,all-action policy,"acceptance, clean",14,16,0.875
+4,absent,1,q50,portfolio,all-action policy,"evidence loss, accepted",6,217,0.027649769585253458
+4,absent,1,q50,portfolio,all-action policy,"activation, accepted",51,231,0.22077922077922077
+4,absent,1,q50,portfolio,all-action policy,"activation, accepted defective",51,217,0.2350230414746544
+4,absent,1,q50,portfolio,all-action policy,"activation, accepted clean",0,14,0.0
+4,absent,1,q50,portfolio,all-action policy,"evidence loss, joint",6,430,0.013953488372093023
+4,absent,1,q50,portfolio,all-action policy,"activation, joint",51,446,0.11434977578475336
+4,absent,1,q70,acquired image,,PSNR (dB),,446,37.79747331730454
+4,absent,1,q70,acquired image,,evidence loss,4,430,0.009302325581395349
+4,absent,1,q70,acquired image,,activation,205,446,0.45964125560538116
+4,absent,1,q70,acquired image,,"activation, defective",205,430,0.47674418604651164
+4,absent,1,q70,acquired image,,"activation, clean",0,16,0.0
+4,absent,1,q70,bilinear,,PSNR (dB),,446,37.71476169551969
+4,absent,1,q70,bilinear,,evidence loss,8,430,0.018604651162790697
+4,absent,1,q70,bilinear,,activation,167,446,0.3744394618834081
+4,absent,1,q70,bilinear,,"activation, defective",167,430,0.3883720930232558
+4,absent,1,q70,bilinear,,"activation, clean",0,16,0.0
+4,absent,1,q70,bicubic,,PSNR (dB),,446,38.151194576725295
+4,absent,1,q70,bicubic,,evidence loss,4,430,0.009302325581395349
+4,absent,1,q70,bicubic,,activation,218,446,0.48878923766816146
+4,absent,1,q70,bicubic,,"activation, defective",218,430,0.5069767441860465
+4,absent,1,q70,bicubic,,"activation, clean",0,16,0.0
+4,absent,1,q70,smoothed bicubic,,PSNR (dB),,446,37.444700643086115
+4,absent,1,q70,smoothed bicubic,,evidence loss,6,430,0.013953488372093023
+4,absent,1,q70,smoothed bicubic,,activation,188,446,0.42152466367713004
+4,absent,1,q70,smoothed bicubic,,"activation, defective",188,430,0.4372093023255814
+4,absent,1,q70,smoothed bicubic,,"activation, clean",0,16,0.0
+4,absent,1,q70,sharpened bicubic,,PSNR (dB),,446,38.583913328401714
+4,absent,1,q70,sharpened bicubic,,evidence loss,3,430,0.0069767441860465115
+4,absent,1,q70,sharpened bicubic,,activation,264,446,0.5919282511210763
+4,absent,1,q70,sharpened bicubic,,"activation, defective",264,430,0.6139534883720931
+4,absent,1,q70,sharpened bicubic,,"activation, clean",0,16,0.0
+4,absent,1,q70,learned,,PSNR (dB),,446,40.40451047238748
+4,absent,1,q70,learned,,evidence loss,54,430,0.12558139534883722
+4,absent,1,q70,learned,,activation,109,446,0.24439461883408073
+4,absent,1,q70,learned,,"activation, defective",109,430,0.2534883720930233
+4,absent,1,q70,learned,,"activation, clean",0,16,0.0
+4,absent,1,q70,portfolio,all-action policy,acceptance,272,446,0.6098654708520179
+4,absent,1,q70,portfolio,all-action policy,"acceptance, defective",257,430,0.5976744186046512
+4,absent,1,q70,portfolio,all-action policy,"acceptance, clean",15,16,0.9375
+4,absent,1,q70,portfolio,all-action policy,"evidence loss, accepted",6,257,0.023346303501945526
+4,absent,1,q70,portfolio,all-action policy,"activation, accepted",54,272,0.19852941176470587
+4,absent,1,q70,portfolio,all-action policy,"activation, accepted defective",54,257,0.21011673151750973
+4,absent,1,q70,portfolio,all-action policy,"activation, accepted clean",0,15,0.0
+4,absent,1,q70,portfolio,all-action policy,"evidence loss, joint",6,430,0.013953488372093023
+4,absent,1,q70,portfolio,all-action policy,"activation, joint",54,446,0.1210762331838565
+4,present,1,none,acquired image,,PSNR (dB),,446,32.20410098516353
+4,present,1,none,acquired image,,evidence loss,207,430,0.4813953488372093
+4,present,1,none,acquired image,,activation,29,446,0.06502242152466367
+4,present,1,none,acquired image,,"activation, defective",29,430,0.06744186046511629
+4,present,1,none,acquired image,,"activation, clean",0,16,0.0
+4,present,1,none,bilinear,,PSNR (dB),,446,34.81673442515557
+4,present,1,none,bilinear,,evidence loss,209,430,0.48604651162790696
+4,present,1,none,bilinear,,activation,23,446,0.0515695067264574
+4,present,1,none,bilinear,,"activation, defective",23,430,0.053488372093023255
+4,present,1,none,bilinear,,"activation, clean",0,16,0.0
+4,present,1,none,bicubic,,PSNR (dB),,446,33.46109435590393
+4,present,1,none,bicubic,,evidence loss,209,430,0.48604651162790696
+4,present,1,none,bicubic,,activation,26,446,0.05829596412556054
+4,present,1,none,bicubic,,"activation, defective",26,430,0.06046511627906977
+4,present,1,none,bicubic,,"activation, clean",0,16,0.0
+4,present,1,none,smoothed bicubic,,PSNR (dB),,446,34.49953908022209
+4,present,1,none,smoothed bicubic,,evidence loss,204,430,0.4744186046511628
+4,present,1,none,smoothed bicubic,,activation,23,446,0.0515695067264574
+4,present,1,none,smoothed bicubic,,"activation, defective",23,430,0.053488372093023255
+4,present,1,none,smoothed bicubic,,"activation, clean",0,16,0.0
+4,present,1,none,sharpened bicubic,,PSNR (dB),,446,31.54797786233671
+4,present,1,none,sharpened bicubic,,evidence loss,205,430,0.47674418604651164
+4,present,1,none,sharpened bicubic,,activation,34,446,0.07623318385650224
+4,present,1,none,sharpened bicubic,,"activation, defective",34,430,0.07906976744186046
+4,present,1,none,sharpened bicubic,,"activation, clean",0,16,0.0
+4,present,1,none,learned,,PSNR (dB),,446,39.74293891838313
+4,present,1,none,learned,,evidence loss,56,430,0.13023255813953488
+4,present,1,none,learned,,activation,135,446,0.30269058295964124
+4,present,1,none,learned,,"activation, defective",135,430,0.313953488372093
+4,present,1,none,learned,,"activation, clean",0,16,0.0
+4,present,1,none,portfolio,all-action policy,acceptance,236,446,0.5291479820627802
+4,present,1,none,portfolio,all-action policy,"acceptance, defective",224,430,0.5209302325581395
+4,present,1,none,portfolio,all-action policy,"acceptance, clean",12,16,0.75
+4,present,1,none,portfolio,all-action policy,"evidence loss, accepted",19,224,0.08482142857142858
+4,present,1,none,portfolio,all-action policy,"activation, accepted",2,236,0.00847457627118644
+4,present,1,none,portfolio,all-action policy,"activation, accepted defective",2,224,0.008928571428571428
+4,present,1,none,portfolio,all-action policy,"activation, accepted clean",0,12,0.0
+4,present,1,none,portfolio,all-action policy,"evidence loss, joint",19,430,0.044186046511627906
+4,present,1,none,portfolio,all-action policy,"activation, joint",2,446,0.004484304932735426
+4,present,1,q30,acquired image,,PSNR (dB),,446,34.319788902864325
+4,present,1,q30,acquired image,,evidence loss,117,430,0.27209302325581397
+4,present,1,q30,acquired image,,activation,191,446,0.4282511210762332
+4,present,1,q30,acquired image,,"activation, defective",191,430,0.4441860465116279
+4,present,1,q30,acquired image,,"activation, clean",0,16,0.0
+4,present,1,q30,bilinear,,PSNR (dB),,446,35.017430335416925
+4,present,1,q30,bilinear,,evidence loss,125,430,0.29069767441860467
+4,present,1,q30,bilinear,,activation,159,446,0.35650224215246634
+4,present,1,q30,bilinear,,"activation, defective",159,430,0.3697674418604651
+4,present,1,q30,bilinear,,"activation, clean",0,16,0.0
+4,present,1,q30,bicubic,,PSNR (dB),,446,34.59033719734226
+4,present,1,q30,bicubic,,evidence loss,117,430,0.27209302325581397
+4,present,1,q30,bicubic,,activation,208,446,0.4663677130044843
+4,present,1,q30,bicubic,,"activation, defective",207,430,0.4813953488372093
+4,present,1,q30,bicubic,,"activation, clean",1,16,0.0625
+4,present,1,q30,smoothed bicubic,,PSNR (dB),,446,34.69833913726122
+4,present,1,q30,smoothed bicubic,,evidence loss,120,430,0.27906976744186046
+4,present,1,q30,smoothed bicubic,,activation,171,446,0.3834080717488789
+4,present,1,q30,smoothed bicubic,,"activation, defective",171,430,0.39767441860465114
+4,present,1,q30,smoothed bicubic,,"activation, clean",0,16,0.0
+4,present,1,q30,sharpened bicubic,,PSNR (dB),,446,34.01289708945783
+4,present,1,q30,sharpened bicubic,,evidence loss,110,430,0.2558139534883721
+4,present,1,q30,sharpened bicubic,,activation,291,446,0.6524663677130045
+4,present,1,q30,sharpened bicubic,,"activation, defective",279,430,0.6488372093023256
+4,present,1,q30,sharpened bicubic,,"activation, clean",12,16,0.75
+4,present,1,q30,learned,,PSNR (dB),,446,39.161821797289655
+4,present,1,q30,learned,,evidence loss,55,430,0.12790697674418605
+4,present,1,q30,learned,,activation,160,446,0.35874439461883406
+4,present,1,q30,learned,,"activation, defective",159,430,0.3697674418604651
+4,present,1,q30,learned,,"activation, clean",1,16,0.0625
+4,present,1,q30,portfolio,all-action policy,acceptance,155,446,0.3475336322869955
+4,present,1,q30,portfolio,all-action policy,"acceptance, defective",150,430,0.3488372093023256
+4,present,1,q30,portfolio,all-action policy,"acceptance, clean",5,16,0.3125
+4,present,1,q30,portfolio,all-action policy,"evidence loss, accepted",13,150,0.08666666666666667
+4,present,1,q30,portfolio,all-action policy,"activation, accepted",63,155,0.4064516129032258
+4,present,1,q30,portfolio,all-action policy,"activation, accepted defective",63,150,0.42
+4,present,1,q30,portfolio,all-action policy,"activation, accepted clean",0,5,0.0
+4,present,1,q30,portfolio,all-action policy,"evidence loss, joint",13,430,0.030232558139534883
+4,present,1,q30,portfolio,all-action policy,"activation, joint",63,446,0.1412556053811659
+4,present,1,q50,acquired image,,PSNR (dB),,446,34.1060594892288
+4,present,1,q50,acquired image,,evidence loss,161,430,0.3744186046511628
+4,present,1,q50,acquired image,,activation,119,446,0.26681614349775784
+4,present,1,q50,acquired image,,"activation, defective",119,430,0.27674418604651163
+4,present,1,q50,acquired image,,"activation, clean",0,16,0.0
+4,present,1,q50,bilinear,,PSNR (dB),,446,35.085577733848126
+4,present,1,q50,bilinear,,evidence loss,167,430,0.3883720930232558
+4,present,1,q50,bilinear,,activation,88,446,0.19730941704035873
+4,present,1,q50,bilinear,,"activation, defective",88,430,0.20465116279069767
+4,present,1,q50,bilinear,,"activation, clean",0,16,0.0
+4,present,1,q50,bicubic,,PSNR (dB),,446,34.55862126115192
+4,present,1,q50,bicubic,,evidence loss,158,430,0.3674418604651163
+4,present,1,q50,bicubic,,activation,122,446,0.273542600896861
+4,present,1,q50,bicubic,,"activation, defective",122,430,0.2837209302325581
+4,present,1,q50,bicubic,,"activation, clean",0,16,0.0
+4,present,1,q50,smoothed bicubic,,PSNR (dB),,446,34.70470014067509
+4,present,1,q50,smoothed bicubic,,evidence loss,165,430,0.38372093023255816
+4,present,1,q50,smoothed bicubic,,activation,101,446,0.226457399103139
+4,present,1,q50,smoothed bicubic,,"activation, defective",101,430,0.23488372093023255
+4,present,1,q50,smoothed bicubic,,"activation, clean",0,16,0.0
+4,present,1,q50,sharpened bicubic,,PSNR (dB),,446,33.795303002601244
+4,present,1,q50,sharpened bicubic,,evidence loss,151,430,0.3511627906976744
+4,present,1,q50,sharpened bicubic,,activation,153,446,0.3430493273542601
+4,present,1,q50,sharpened bicubic,,"activation, defective",153,430,0.3558139534883721
+4,present,1,q50,sharpened bicubic,,"activation, clean",0,16,0.0
+4,present,1,q50,learned,,PSNR (dB),,446,39.489136854094774
+4,present,1,q50,learned,,evidence loss,53,430,0.12325581395348838
+4,present,1,q50,learned,,activation,148,446,0.33183856502242154
+4,present,1,q50,learned,,"activation, defective",147,430,0.34186046511627904
+4,present,1,q50,learned,,"activation, clean",1,16,0.0625
+4,present,1,q50,portfolio,all-action policy,acceptance,213,446,0.47757847533632286
+4,present,1,q50,portfolio,all-action policy,"acceptance, defective",202,430,0.4697674418604651
+4,present,1,q50,portfolio,all-action policy,"acceptance, clean",11,16,0.6875
+4,present,1,q50,portfolio,all-action policy,"evidence loss, accepted",30,202,0.1485148514851485
+4,present,1,q50,portfolio,all-action policy,"activation, accepted",25,213,0.11737089201877934
+4,present,1,q50,portfolio,all-action policy,"activation, accepted defective",25,202,0.12376237623762376
+4,present,1,q50,portfolio,all-action policy,"activation, accepted clean",0,11,0.0
+4,present,1,q50,portfolio,all-action policy,"evidence loss, joint",30,430,0.06976744186046512
+4,present,1,q50,portfolio,all-action policy,"activation, joint",25,446,0.05605381165919283
+4,present,1,q70,acquired image,,PSNR (dB),,446,33.45767189675917
+4,present,1,q70,acquired image,,evidence loss,187,430,0.43488372093023253
+4,present,1,q70,acquired image,,activation,64,446,0.14349775784753363
+4,present,1,q70,acquired image,,"activation, defective",64,430,0.14883720930232558
+4,present,1,q70,acquired image,,"activation, clean",0,16,0.0
+4,present,1,q70,bilinear,,PSNR (dB),,446,34.869040416495146
+4,present,1,q70,bilinear,,evidence loss,195,430,0.45348837209302323
+4,present,1,q70,bilinear,,activation,50,446,0.11210762331838565
+4,present,1,q70,bilinear,,"activation, defective",50,430,0.11627906976744186
+4,present,1,q70,bilinear,,"activation, clean",0,16,0.0
+4,present,1,q70,bicubic,,PSNR (dB),,446,34.079203947777174
+4,present,1,q70,bicubic,,evidence loss,188,430,0.4372093023255814
+4,present,1,q70,bicubic,,activation,64,446,0.14349775784753363
+4,present,1,q70,bicubic,,"activation, defective",64,430,0.14883720930232558
+4,present,1,q70,bicubic,,"activation, clean",0,16,0.0
+4,present,1,q70,smoothed bicubic,,PSNR (dB),,446,34.489829414093975
+4,present,1,q70,smoothed bicubic,,evidence loss,189,430,0.43953488372093025
+4,present,1,q70,smoothed bicubic,,activation,54,446,0.1210762331838565
+4,present,1,q70,smoothed bicubic,,"activation, defective",54,430,0.12558139534883722
+4,present,1,q70,smoothed bicubic,,"activation, clean",0,16,0.0
+4,present,1,q70,sharpened bicubic,,PSNR (dB),,446,33.018872214005135
+4,present,1,q70,sharpened bicubic,,evidence loss,178,430,0.413953488372093
+4,present,1,q70,sharpened bicubic,,activation,81,446,0.18161434977578475
+4,present,1,q70,sharpened bicubic,,"activation, defective",81,430,0.1883720930232558
+4,present,1,q70,sharpened bicubic,,"activation, clean",0,16,0.0
+4,present,1,q70,learned,,PSNR (dB),,446,39.619809095100436
+4,present,1,q70,learned,,evidence loss,57,430,0.1325581395348837
+4,present,1,q70,learned,,activation,139,446,0.3116591928251121
+4,present,1,q70,learned,,"activation, defective",139,430,0.32325581395348835
+4,present,1,q70,learned,,"activation, clean",0,16,0.0
+4,present,1,q70,portfolio,all-action policy,acceptance,249,446,0.5582959641255605
+4,present,1,q70,portfolio,all-action policy,"acceptance, defective",237,430,0.5511627906976744
+4,present,1,q70,portfolio,all-action policy,"acceptance, clean",12,16,0.75
+4,present,1,q70,portfolio,all-action policy,"evidence loss, accepted",59,237,0.2489451476793249
+4,present,1,q70,portfolio,all-action policy,"activation, accepted",11,249,0.04417670682730924
+4,present,1,q70,portfolio,all-action policy,"activation, accepted defective",11,237,0.046413502109704644
+4,present,1,q70,portfolio,all-action policy,"activation, accepted clean",0,12,0.0
+4,present,1,q70,portfolio,all-action policy,"evidence loss, joint",59,430,0.1372093023255814
+4,present,1,q70,portfolio,all-action policy,"activation, joint",11,446,0.02466367713004484
+5,present,0,none,acquired image,,PSNR (dB),,446,32.219390415824584
+5,present,0,none,acquired image,,evidence loss,196,430,0.4558139534883721
+5,present,0,none,acquired image,,activation,18,446,0.04035874439461883
+5,present,0,none,acquired image,,"activation, defective",18,430,0.04186046511627907
+5,present,0,none,acquired image,,"activation, clean",0,16,0.0
+5,present,0,none,bilinear,,PSNR (dB),,446,34.82674818509363
+5,present,0,none,bilinear,,evidence loss,201,430,0.46744186046511627
+5,present,0,none,bilinear,,activation,11,446,0.02466367713004484
+5,present,0,none,bilinear,,"activation, defective",11,430,0.02558139534883721
+5,present,0,none,bilinear,,"activation, clean",0,16,0.0
+5,present,0,none,bicubic,,PSNR (dB),,446,33.476410959868154
+5,present,0,none,bicubic,,evidence loss,197,430,0.45813953488372094
+5,present,0,none,bicubic,,activation,16,446,0.03587443946188341
+5,present,0,none,bicubic,,"activation, defective",16,430,0.037209302325581395
+5,present,0,none,bicubic,,"activation, clean",0,16,0.0
+5,present,0,none,smoothed bicubic,,PSNR (dB),,446,34.50894581576634
+5,present,0,none,smoothed bicubic,,evidence loss,200,430,0.46511627906976744
+5,present,0,none,smoothed bicubic,,activation,11,446,0.02466367713004484
+5,present,0,none,smoothed bicubic,,"activation, defective",11,430,0.02558139534883721
+5,present,0,none,smoothed bicubic,,"activation, clean",0,16,0.0
+5,present,0,none,sharpened bicubic,,PSNR (dB),,446,31.56702092944774
+5,present,0,none,sharpened bicubic,,evidence loss,185,430,0.43023255813953487
+5,present,0,none,sharpened bicubic,,activation,19,446,0.042600896860986545
+5,present,0,none,sharpened bicubic,,"activation, defective",19,430,0.044186046511627906
+5,present,0,none,sharpened bicubic,,"activation, clean",0,16,0.0
+5,present,0,none,learned,,PSNR (dB),,446,39.431205835043045
+5,present,0,none,learned,,evidence loss,26,430,0.06046511627906977
+5,present,0,none,learned,,activation,305,446,0.6838565022421524
+5,present,0,none,learned,,"activation, defective",305,430,0.7093023255813954
+5,present,0,none,learned,,"activation, clean",0,16,0.0
+5,present,0,none,portfolio,sharpened bicubic,acceptance,216,446,0.484304932735426
+5,present,0,none,portfolio,sharpened bicubic,"acceptance, defective",206,430,0.4790697674418605
+5,present,0,none,portfolio,sharpened bicubic,"acceptance, clean",10,16,0.625
+5,present,0,none,portfolio,sharpened bicubic,"evidence loss, accepted",12,206,0.05825242718446602
+5,present,0,none,portfolio,sharpened bicubic,"activation, accepted",3,216,0.013888888888888888
+5,present,0,none,portfolio,sharpened bicubic,"activation, accepted defective",3,206,0.014563106796116505
+5,present,0,none,portfolio,sharpened bicubic,"activation, accepted clean",0,10,0.0
+5,present,0,none,portfolio,sharpened bicubic,"evidence loss, joint",12,430,0.027906976744186046
+5,present,0,none,portfolio,sharpened bicubic,"activation, joint",3,446,0.006726457399103139
+5,absent,0,none,acquired image,,PSNR (dB),,446,39.011533202611815
+5,absent,0,none,acquired image,,evidence loss,3,430,0.0069767441860465115
+5,absent,0,none,acquired image,,activation,151,446,0.33856502242152464
+5,absent,0,none,acquired image,,"activation, defective",151,430,0.3511627906976744
+5,absent,0,none,acquired image,,"activation, clean",0,16,0.0
+5,absent,0,none,bilinear,,PSNR (dB),,446,38.69347771614656
+5,absent,0,none,bilinear,,evidence loss,3,430,0.0069767441860465115
+5,absent,0,none,bilinear,,activation,164,446,0.36771300448430494
+5,absent,0,none,bilinear,,"activation, defective",164,430,0.3813953488372093
+5,absent,0,none,bilinear,,"activation, clean",0,16,0.0
+5,absent,0,none,bicubic,,PSNR (dB),,446,39.652179495636126
+5,absent,0,none,bicubic,,evidence loss,2,430,0.004651162790697674
+5,absent,0,none,bicubic,,activation,154,446,0.3452914798206278
+5,absent,0,none,bicubic,,"activation, defective",154,430,0.3581395348837209
+5,absent,0,none,bicubic,,"activation, clean",0,16,0.0
+5,absent,0,none,smoothed bicubic,,PSNR (dB),,446,38.32213957320414
+5,absent,0,none,smoothed bicubic,,evidence loss,3,430,0.0069767441860465115
+5,absent,0,none,smoothed bicubic,,activation,165,446,0.36995515695067266
+5,absent,0,none,smoothed bicubic,,"activation, defective",165,430,0.38372093023255816
+5,absent,0,none,smoothed bicubic,,"activation, clean",0,16,0.0
+5,absent,0,none,sharpened bicubic,,PSNR (dB),,446,40.672534168568426
+5,absent,0,none,sharpened bicubic,,evidence loss,2,430,0.004651162790697674
+5,absent,0,none,sharpened bicubic,,activation,138,446,0.3094170403587444
+5,absent,0,none,sharpened bicubic,,"activation, defective",138,430,0.3209302325581395
+5,absent,0,none,sharpened bicubic,,"activation, clean",0,16,0.0
+5,absent,0,none,learned,,PSNR (dB),,446,40.243213243014075
+5,absent,0,none,learned,,evidence loss,23,430,0.053488372093023255
+5,absent,0,none,learned,,activation,270,446,0.6053811659192825
+5,absent,0,none,learned,,"activation, defective",270,430,0.627906976744186
+5,absent,0,none,learned,,"activation, clean",0,16,0.0
+5,absent,0,none,portfolio,sharpened bicubic,acceptance,409,446,0.9170403587443946
+5,absent,0,none,portfolio,sharpened bicubic,"acceptance, defective",393,430,0.913953488372093
+5,absent,0,none,portfolio,sharpened bicubic,"acceptance, clean",16,16,1.0
+5,absent,0,none,portfolio,sharpened bicubic,"evidence loss, accepted",2,393,0.005089058524173028
+5,absent,0,none,portfolio,sharpened bicubic,"activation, accepted",105,409,0.2567237163814181
+5,absent,0,none,portfolio,sharpened bicubic,"activation, accepted defective",105,393,0.26717557251908397
+5,absent,0,none,portfolio,sharpened bicubic,"activation, accepted clean",0,16,0.0
+5,absent,0,none,portfolio,sharpened bicubic,"evidence loss, joint",2,430,0.004651162790697674
+5,absent,0,none,portfolio,sharpened bicubic,"activation, joint",105,446,0.23542600896860988
+5,absent,1,none,acquired image,,PSNR (dB),,446,38.95719472602878
+5,absent,1,none,acquired image,,evidence loss,3,430,0.0069767441860465115
+5,absent,1,none,acquired image,,activation,133,446,0.2982062780269058
+5,absent,1,none,acquired image,,"activation, defective",133,430,0.30930232558139537
+5,absent,1,none,acquired image,,"activation, clean",0,16,0.0
+5,absent,1,none,bilinear,,PSNR (dB),,446,38.672725326811786
+5,absent,1,none,bilinear,,evidence loss,3,430,0.0069767441860465115
+5,absent,1,none,bilinear,,activation,154,446,0.3452914798206278
+5,absent,1,none,bilinear,,"activation, defective",154,430,0.3581395348837209
+5,absent,1,none,bilinear,,"activation, clean",0,16,0.0
+5,absent,1,none,bicubic,,PSNR (dB),,446,39.603136661341374
+5,absent,1,none,bicubic,,evidence loss,3,430,0.0069767441860465115
+5,absent,1,none,bicubic,,activation,131,446,0.2937219730941704
+5,absent,1,none,bicubic,,"activation, defective",131,430,0.30465116279069765
+5,absent,1,none,bicubic,,"activation, clean",0,16,0.0
+5,absent,1,none,smoothed bicubic,,PSNR (dB),,446,38.30353351558805
+5,absent,1,none,smoothed bicubic,,evidence loss,3,430,0.0069767441860465115
+5,absent,1,none,smoothed bicubic,,activation,153,446,0.3430493273542601
+5,absent,1,none,smoothed bicubic,,"activation, defective",153,430,0.3558139534883721
+5,absent,1,none,smoothed bicubic,,"activation, clean",0,16,0.0
+5,absent,1,none,sharpened bicubic,,PSNR (dB),,446,40.56270668645611
+5,absent,1,none,sharpened bicubic,,evidence loss,3,430,0.0069767441860465115
+5,absent,1,none,sharpened bicubic,,activation,112,446,0.25112107623318386
+5,absent,1,none,sharpened bicubic,,"activation, defective",112,430,0.26046511627906976
+5,absent,1,none,sharpened bicubic,,"activation, clean",0,16,0.0
+5,absent,1,none,learned,,PSNR (dB),,446,40.24130768198604
+5,absent,1,none,learned,,evidence loss,23,430,0.053488372093023255
+5,absent,1,none,learned,,activation,271,446,0.6076233183856502
+5,absent,1,none,learned,,"activation, defective",271,430,0.6302325581395349
+5,absent,1,none,learned,,"activation, clean",0,16,0.0
+5,absent,1,none,portfolio,sharpened bicubic,acceptance,413,446,0.9260089686098655
+5,absent,1,none,portfolio,sharpened bicubic,"acceptance, defective",397,430,0.9232558139534883
+5,absent,1,none,portfolio,sharpened bicubic,"acceptance, clean",16,16,1.0
+5,absent,1,none,portfolio,sharpened bicubic,"evidence loss, accepted",3,397,0.007556675062972292
+5,absent,1,none,portfolio,sharpened bicubic,"activation, accepted",82,413,0.19854721549636803
+5,absent,1,none,portfolio,sharpened bicubic,"activation, accepted defective",82,397,0.20654911838790932
+5,absent,1,none,portfolio,sharpened bicubic,"activation, accepted clean",0,16,0.0
+5,absent,1,none,portfolio,sharpened bicubic,"evidence loss, joint",3,430,0.0069767441860465115
+5,absent,1,none,portfolio,sharpened bicubic,"activation, joint",82,446,0.18385650224215247
+5,absent,1,q30,acquired image,,PSNR (dB),,446,36.49302416318201
+5,absent,1,q30,acquired image,,evidence loss,1,430,0.002325581395348837
+5,absent,1,q30,acquired image,,activation,438,446,0.9820627802690582
+5,absent,1,q30,acquired image,,"activation, defective",426,430,0.9906976744186047
+5,absent,1,q30,acquired image,,"activation, clean",12,16,0.75
+5,absent,1,q30,bilinear,,PSNR (dB),,446,36.66281554303362
+5,absent,1,q30,bilinear,,evidence loss,2,430,0.004651162790697674
+5,absent,1,q30,bilinear,,activation,433,446,0.9708520179372198
+5,absent,1,q30,bilinear,,"activation, defective",423,430,0.9837209302325581
+5,absent,1,q30,bilinear,,"activation, clean",10,16,0.625
+5,absent,1,q30,bicubic,,PSNR (dB),,446,36.730554379689856
+5,absent,1,q30,bicubic,,evidence loss,1,430,0.002325581395348837
+5,absent,1,q30,bicubic,,activation,438,446,0.9820627802690582
+5,absent,1,q30,bicubic,,"activation, defective",426,430,0.9906976744186047
+5,absent,1,q30,bicubic,,"activation, clean",12,16,0.75
+5,absent,1,q30,smoothed bicubic,,PSNR (dB),,446,36.455489564904184
+5,absent,1,q30,smoothed bicubic,,evidence loss,1,430,0.002325581395348837
+5,absent,1,q30,smoothed bicubic,,activation,435,446,0.9753363228699552
+5,absent,1,q30,smoothed bicubic,,"activation, defective",425,430,0.9883720930232558
+5,absent,1,q30,smoothed bicubic,,"activation, clean",10,16,0.625
+5,absent,1,q30,sharpened bicubic,,PSNR (dB),,446,36.71752194973386
+5,absent,1,q30,sharpened bicubic,,evidence loss,1,430,0.002325581395348837
+5,absent,1,q30,sharpened bicubic,,activation,441,446,0.9887892376681614
+5,absent,1,q30,sharpened bicubic,,"activation, defective",429,430,0.9976744186046511
+5,absent,1,q30,sharpened bicubic,,"activation, clean",12,16,0.75
+5,absent,1,q30,learned,,PSNR (dB),,446,39.48114400701138
+5,absent,1,q30,learned,,evidence loss,22,430,0.05116279069767442
+5,absent,1,q30,learned,,activation,321,446,0.7197309417040358
+5,absent,1,q30,learned,,"activation, defective",321,430,0.7465116279069768
+5,absent,1,q30,learned,,"activation, clean",0,16,0.0
+5,absent,1,q30,portfolio,sharpened bicubic,acceptance,9,446,0.020179372197309416
+5,absent,1,q30,portfolio,sharpened bicubic,"acceptance, defective",6,430,0.013953488372093023
+5,absent,1,q30,portfolio,sharpened bicubic,"acceptance, clean",3,16,0.1875
+5,absent,1,q30,portfolio,sharpened bicubic,"evidence loss, accepted",0,6,0.0
+5,absent,1,q30,portfolio,sharpened bicubic,"activation, accepted",5,9,0.5555555555555556
+5,absent,1,q30,portfolio,sharpened bicubic,"activation, accepted defective",5,6,0.8333333333333334
+5,absent,1,q30,portfolio,sharpened bicubic,"activation, accepted clean",0,3,0.0
+5,absent,1,q30,portfolio,sharpened bicubic,"evidence loss, joint",0,430,0.0
+5,absent,1,q30,portfolio,sharpened bicubic,"activation, joint",5,446,0.011210762331838564
+5,absent,1,q50,acquired image,,PSNR (dB),,446,37.49817094246903
+5,absent,1,q50,acquired image,,evidence loss,1,430,0.002325581395348837
+5,absent,1,q50,acquired image,,activation,436,446,0.9775784753363229
+5,absent,1,q50,acquired image,,"activation, defective",425,430,0.9883720930232558
+5,absent,1,q50,acquired image,,"activation, clean",11,16,0.6875
+5,absent,1,q50,bilinear,,PSNR (dB),,446,37.5376615909183
+5,absent,1,q50,bilinear,,evidence loss,1,430,0.002325581395348837
+5,absent,1,q50,bilinear,,activation,417,446,0.9349775784753364
+5,absent,1,q50,bilinear,,"activation, defective",417,430,0.9697674418604652
+5,absent,1,q50,bilinear,,"activation, clean",0,16,0.0
+5,absent,1,q50,bicubic,,PSNR (dB),,446,37.88706383469928
+5,absent,1,q50,bicubic,,evidence loss,1,430,0.002325581395348837
+5,absent,1,q50,bicubic,,activation,437,446,0.9798206278026906
+5,absent,1,q50,bicubic,,"activation, defective",426,430,0.9906976744186047
+5,absent,1,q50,bicubic,,"activation, clean",11,16,0.6875
+5,absent,1,q50,smoothed bicubic,,PSNR (dB),,446,37.268995088312124
+5,absent,1,q50,smoothed bicubic,,evidence loss,1,430,0.002325581395348837
+5,absent,1,q50,smoothed bicubic,,activation,418,446,0.9372197309417041
+5,absent,1,q50,smoothed bicubic,,"activation, defective",418,430,0.9720930232558139
+5,absent,1,q50,smoothed bicubic,,"activation, clean",0,16,0.0
+5,absent,1,q50,sharpened bicubic,,PSNR (dB),,446,38.15024425951355
+5,absent,1,q50,sharpened bicubic,,evidence loss,1,430,0.002325581395348837
+5,absent,1,q50,sharpened bicubic,,activation,440,446,0.9865470852017937
+5,absent,1,q50,sharpened bicubic,,"activation, defective",428,430,0.9953488372093023
+5,absent,1,q50,sharpened bicubic,,"activation, clean",12,16,0.75
+5,absent,1,q50,learned,,PSNR (dB),,446,39.956735320155396
+5,absent,1,q50,learned,,evidence loss,23,430,0.053488372093023255
+5,absent,1,q50,learned,,activation,298,446,0.6681614349775785
+5,absent,1,q50,learned,,"activation, defective",298,430,0.6930232558139535
+5,absent,1,q50,learned,,"activation, clean",0,16,0.0
+5,absent,1,q50,portfolio,sharpened bicubic,acceptance,6,446,0.013452914798206279
+5,absent,1,q50,portfolio,sharpened bicubic,"acceptance, defective",2,430,0.004651162790697674
+5,absent,1,q50,portfolio,sharpened bicubic,"acceptance, clean",4,16,0.25
+5,absent,1,q50,portfolio,sharpened bicubic,"evidence loss, accepted",0,2,0.0
+5,absent,1,q50,portfolio,sharpened bicubic,"activation, accepted",1,6,0.16666666666666666
+5,absent,1,q50,portfolio,sharpened bicubic,"activation, accepted defective",1,2,0.5
+5,absent,1,q50,portfolio,sharpened bicubic,"activation, accepted clean",0,4,0.0
+5,absent,1,q50,portfolio,sharpened bicubic,"evidence loss, joint",0,430,0.0
+5,absent,1,q50,portfolio,sharpened bicubic,"activation, joint",1,446,0.002242152466367713
+5,absent,1,q70,acquired image,,PSNR (dB),,446,37.79747331730454
+5,absent,1,q70,acquired image,,evidence loss,2,430,0.004651162790697674
+5,absent,1,q70,acquired image,,activation,417,446,0.9349775784753364
+5,absent,1,q70,acquired image,,"activation, defective",417,430,0.9697674418604652
+5,absent,1,q70,acquired image,,"activation, clean",0,16,0.0
+5,absent,1,q70,bilinear,,PSNR (dB),,446,37.71476169551969
+5,absent,1,q70,bilinear,,evidence loss,2,430,0.004651162790697674
+5,absent,1,q70,bilinear,,activation,395,446,0.8856502242152466
+5,absent,1,q70,bilinear,,"activation, defective",395,430,0.9186046511627907
+5,absent,1,q70,bilinear,,"activation, clean",0,16,0.0
+5,absent,1,q70,bicubic,,PSNR (dB),,446,38.151194576725295
+5,absent,1,q70,bicubic,,evidence loss,2,430,0.004651162790697674
+5,absent,1,q70,bicubic,,activation,416,446,0.9327354260089686
+5,absent,1,q70,bicubic,,"activation, defective",416,430,0.9674418604651163
+5,absent,1,q70,bicubic,,"activation, clean",0,16,0.0
+5,absent,1,q70,smoothed bicubic,,PSNR (dB),,446,37.444700643086115
+5,absent,1,q70,smoothed bicubic,,evidence loss,2,430,0.004651162790697674
+5,absent,1,q70,smoothed bicubic,,activation,403,446,0.9035874439461884
+5,absent,1,q70,smoothed bicubic,,"activation, defective",403,430,0.9372093023255814
+5,absent,1,q70,smoothed bicubic,,"activation, clean",0,16,0.0
+5,absent,1,q70,sharpened bicubic,,PSNR (dB),,446,38.583913328401714
+5,absent,1,q70,sharpened bicubic,,evidence loss,2,430,0.004651162790697674
+5,absent,1,q70,sharpened bicubic,,activation,430,446,0.9641255605381166
+5,absent,1,q70,sharpened bicubic,,"activation, defective",424,430,0.986046511627907
+5,absent,1,q70,sharpened bicubic,,"activation, clean",6,16,0.375
+5,absent,1,q70,learned,,PSNR (dB),,446,40.08372204186136
+5,absent,1,q70,learned,,evidence loss,22,430,0.05116279069767442
+5,absent,1,q70,learned,,activation,290,446,0.6502242152466368
+5,absent,1,q70,learned,,"activation, defective",290,430,0.6744186046511628
+5,absent,1,q70,learned,,"activation, clean",0,16,0.0
+5,absent,1,q70,portfolio,sharpened bicubic,acceptance,79,446,0.17713004484304934
+5,absent,1,q70,portfolio,sharpened bicubic,"acceptance, defective",75,430,0.1744186046511628
+5,absent,1,q70,portfolio,sharpened bicubic,"acceptance, clean",4,16,0.25
+5,absent,1,q70,portfolio,sharpened bicubic,"evidence loss, accepted",1,75,0.013333333333333334
+5,absent,1,q70,portfolio,sharpened bicubic,"activation, accepted",72,79,0.9113924050632911
+5,absent,1,q70,portfolio,sharpened bicubic,"activation, accepted defective",72,75,0.96
+5,absent,1,q70,portfolio,sharpened bicubic,"activation, accepted clean",0,4,0.0
+5,absent,1,q70,portfolio,sharpened bicubic,"evidence loss, joint",1,430,0.002325581395348837
+5,absent,1,q70,portfolio,sharpened bicubic,"activation, joint",72,446,0.16143497757847533
+5,present,1,none,acquired image,,PSNR (dB),,446,32.20410098516353
+5,present,1,none,acquired image,,evidence loss,196,430,0.4558139534883721
+5,present,1,none,acquired image,,activation,19,446,0.042600896860986545
+5,present,1,none,acquired image,,"activation, defective",19,430,0.044186046511627906
+5,present,1,none,acquired image,,"activation, clean",0,16,0.0
+5,present,1,none,bilinear,,PSNR (dB),,446,34.81673442515557
+5,present,1,none,bilinear,,evidence loss,200,430,0.46511627906976744
+5,present,1,none,bilinear,,activation,11,446,0.02466367713004484
+5,present,1,none,bilinear,,"activation, defective",11,430,0.02558139534883721
+5,present,1,none,bilinear,,"activation, clean",0,16,0.0
+5,present,1,none,bicubic,,PSNR (dB),,446,33.46109435590393
+5,present,1,none,bicubic,,evidence loss,197,430,0.45813953488372094
+5,present,1,none,bicubic,,activation,15,446,0.033632286995515695
+5,present,1,none,bicubic,,"activation, defective",15,430,0.03488372093023256
+5,present,1,none,bicubic,,"activation, clean",0,16,0.0
+5,present,1,none,smoothed bicubic,,PSNR (dB),,446,34.49953908022209
+5,present,1,none,smoothed bicubic,,evidence loss,199,430,0.4627906976744186
+5,present,1,none,smoothed bicubic,,activation,11,446,0.02466367713004484
+5,present,1,none,smoothed bicubic,,"activation, defective",11,430,0.02558139534883721
+5,present,1,none,smoothed bicubic,,"activation, clean",0,16,0.0
+5,present,1,none,sharpened bicubic,,PSNR (dB),,446,31.54797786233671
+5,present,1,none,sharpened bicubic,,evidence loss,184,430,0.42790697674418604
+5,present,1,none,sharpened bicubic,,activation,19,446,0.042600896860986545
+5,present,1,none,sharpened bicubic,,"activation, defective",19,430,0.044186046511627906
+5,present,1,none,sharpened bicubic,,"activation, clean",0,16,0.0
+5,present,1,none,learned,,PSNR (dB),,446,39.429716020421594
+5,present,1,none,learned,,evidence loss,26,430,0.06046511627906977
+5,present,1,none,learned,,activation,306,446,0.6860986547085202
+5,present,1,none,learned,,"activation, defective",306,430,0.7116279069767442
+5,present,1,none,learned,,"activation, clean",0,16,0.0
+5,present,1,none,portfolio,sharpened bicubic,acceptance,215,446,0.4820627802690583
+5,present,1,none,portfolio,sharpened bicubic,"acceptance, defective",205,430,0.47674418604651164
+5,present,1,none,portfolio,sharpened bicubic,"acceptance, clean",10,16,0.625
+5,present,1,none,portfolio,sharpened bicubic,"evidence loss, accepted",12,205,0.05853658536585366
+5,present,1,none,portfolio,sharpened bicubic,"activation, accepted",3,215,0.013953488372093023
+5,present,1,none,portfolio,sharpened bicubic,"activation, accepted defective",3,205,0.014634146341463415
+5,present,1,none,portfolio,sharpened bicubic,"activation, accepted clean",0,10,0.0
+5,present,1,none,portfolio,sharpened bicubic,"evidence loss, joint",12,430,0.027906976744186046
+5,present,1,none,portfolio,sharpened bicubic,"activation, joint",3,446,0.006726457399103139
+5,present,1,q30,acquired image,,PSNR (dB),,446,34.319788902864325
+5,present,1,q30,acquired image,,evidence loss,90,430,0.20930232558139536
+5,present,1,q30,acquired image,,activation,283,446,0.6345291479820628
+5,present,1,q30,acquired image,,"activation, defective",273,430,0.6348837209302326
+5,present,1,q30,acquired image,,"activation, clean",10,16,0.625
+5,present,1,q30,bilinear,,PSNR (dB),,446,35.017430335416925
+5,present,1,q30,bilinear,,evidence loss,101,430,0.23488372093023255
+5,present,1,q30,bilinear,,activation,243,446,0.5448430493273543
+5,present,1,q30,bilinear,,"activation, defective",233,430,0.541860465116279
+5,present,1,q30,bilinear,,"activation, clean",10,16,0.625
+5,present,1,q30,bicubic,,PSNR (dB),,446,34.59033719734226
+5,present,1,q30,bicubic,,evidence loss,89,430,0.2069767441860465
+5,present,1,q30,bicubic,,activation,298,446,0.6681614349775785
+5,present,1,q30,bicubic,,"activation, defective",287,430,0.6674418604651163
+5,present,1,q30,bicubic,,"activation, clean",11,16,0.6875
+5,present,1,q30,smoothed bicubic,,PSNR (dB),,446,34.69833913726122
+5,present,1,q30,smoothed bicubic,,evidence loss,99,430,0.2302325581395349
+5,present,1,q30,smoothed bicubic,,activation,253,446,0.5672645739910314
+5,present,1,q30,smoothed bicubic,,"activation, defective",243,430,0.5651162790697675
+5,present,1,q30,smoothed bicubic,,"activation, clean",10,16,0.625
+5,present,1,q30,sharpened bicubic,,PSNR (dB),,446,34.01289708945783
+5,present,1,q30,sharpened bicubic,,evidence loss,73,430,0.1697674418604651
+5,present,1,q30,sharpened bicubic,,activation,408,446,0.9147982062780269
+5,present,1,q30,sharpened bicubic,,"activation, defective",395,430,0.9186046511627907
+5,present,1,q30,sharpened bicubic,,"activation, clean",13,16,0.8125
+5,present,1,q30,learned,,PSNR (dB),,446,38.91195802303708
+5,present,1,q30,learned,,evidence loss,26,430,0.06046511627906977
+5,present,1,q30,learned,,activation,331,446,0.742152466367713
+5,present,1,q30,learned,,"activation, defective",330,430,0.7674418604651163
+5,present,1,q30,learned,,"activation, clean",1,16,0.0625
+5,present,1,q30,portfolio,sharpened bicubic,acceptance,0,446,0.0
+5,present,1,q30,portfolio,sharpened bicubic,"acceptance, defective",0,430,0.0
+5,present,1,q30,portfolio,sharpened bicubic,"acceptance, clean",0,16,0.0
+5,present,1,q30,portfolio,sharpened bicubic,"evidence loss, accepted",0,0,
+5,present,1,q30,portfolio,sharpened bicubic,"activation, accepted",0,0,
+5,present,1,q30,portfolio,sharpened bicubic,"activation, accepted defective",0,0,
+5,present,1,q30,portfolio,sharpened bicubic,"activation, accepted clean",0,0,
+5,present,1,q30,portfolio,sharpened bicubic,"evidence loss, joint",0,430,0.0
+5,present,1,q30,portfolio,sharpened bicubic,"activation, joint",0,446,0.0
+5,present,1,q50,acquired image,,PSNR (dB),,446,34.1060594892288
+5,present,1,q50,acquired image,,evidence loss,126,430,0.2930232558139535
+5,present,1,q50,acquired image,,activation,189,446,0.42376681614349776
+5,present,1,q50,acquired image,,"activation, defective",179,430,0.41627906976744183
+5,present,1,q50,acquired image,,"activation, clean",10,16,0.625
+5,present,1,q50,bilinear,,PSNR (dB),,446,35.085577733848126
+5,present,1,q50,bilinear,,evidence loss,139,430,0.32325581395348835
+5,present,1,q50,bilinear,,activation,149,446,0.33408071748878926
+5,present,1,q50,bilinear,,"activation, defective",149,430,0.34651162790697676
+5,present,1,q50,bilinear,,"activation, clean",0,16,0.0
+5,present,1,q50,bicubic,,PSNR (dB),,446,34.55862126115192
+5,present,1,q50,bicubic,,evidence loss,129,430,0.3
+5,present,1,q50,bicubic,,activation,170,446,0.3811659192825112
+5,present,1,q50,bicubic,,"activation, defective",170,430,0.3953488372093023
+5,present,1,q50,bicubic,,"activation, clean",0,16,0.0
+5,present,1,q50,smoothed bicubic,,PSNR (dB),,446,34.70470014067509
+5,present,1,q50,smoothed bicubic,,evidence loss,140,430,0.32558139534883723
+5,present,1,q50,smoothed bicubic,,activation,151,446,0.33856502242152464
+5,present,1,q50,smoothed bicubic,,"activation, defective",151,430,0.3511627906976744
+5,present,1,q50,smoothed bicubic,,"activation, clean",0,16,0.0
+5,present,1,q50,sharpened bicubic,,PSNR (dB),,446,33.795303002601244
+5,present,1,q50,sharpened bicubic,,evidence loss,114,430,0.2651162790697674
+5,present,1,q50,sharpened bicubic,,activation,247,446,0.5538116591928252
+5,present,1,q50,sharpened bicubic,,"activation, defective",235,430,0.5465116279069767
+5,present,1,q50,sharpened bicubic,,"activation, clean",12,16,0.75
+5,present,1,q50,learned,,PSNR (dB),,446,39.21443352036412
+5,present,1,q50,learned,,evidence loss,25,430,0.05813953488372093
+5,present,1,q50,learned,,activation,317,446,0.7107623318385651
+5,present,1,q50,learned,,"activation, defective",317,430,0.7372093023255814
+5,present,1,q50,learned,,"activation, clean",0,16,0.0
+5,present,1,q50,portfolio,sharpened bicubic,acceptance,56,446,0.12556053811659193
+5,present,1,q50,portfolio,sharpened bicubic,"acceptance, defective",54,430,0.12558139534883722
+5,present,1,q50,portfolio,sharpened bicubic,"acceptance, clean",2,16,0.125
+5,present,1,q50,portfolio,sharpened bicubic,"evidence loss, accepted",8,54,0.14814814814814814
+5,present,1,q50,portfolio,sharpened bicubic,"activation, accepted",1,56,0.017857142857142856
+5,present,1,q50,portfolio,sharpened bicubic,"activation, accepted defective",1,54,0.018518518518518517
+5,present,1,q50,portfolio,sharpened bicubic,"activation, accepted clean",0,2,0.0
+5,present,1,q50,portfolio,sharpened bicubic,"evidence loss, joint",8,430,0.018604651162790697
+5,present,1,q50,portfolio,sharpened bicubic,"activation, joint",1,446,0.002242152466367713
+5,present,1,q70,acquired image,,PSNR (dB),,446,33.45767189675917
+5,present,1,q70,acquired image,,evidence loss,154,430,0.3581395348837209
+5,present,1,q70,acquired image,,activation,76,446,0.17040358744394618
+5,present,1,q70,acquired image,,"activation, defective",76,430,0.17674418604651163
+5,present,1,q70,acquired image,,"activation, clean",0,16,0.0
+5,present,1,q70,bilinear,,PSNR (dB),,446,34.869040416495146
+5,present,1,q70,bilinear,,evidence loss,168,430,0.39069767441860465
+5,present,1,q70,bilinear,,activation,63,446,0.1412556053811659
+5,present,1,q70,bilinear,,"activation, defective",63,430,0.14651162790697675
+5,present,1,q70,bilinear,,"activation, clean",0,16,0.0
+5,present,1,q70,bicubic,,PSNR (dB),,446,34.079203947777174
+5,present,1,q70,bicubic,,evidence loss,155,430,0.36046511627906974
+5,present,1,q70,bicubic,,activation,76,446,0.17040358744394618
+5,present,1,q70,bicubic,,"activation, defective",76,430,0.17674418604651163
+5,present,1,q70,bicubic,,"activation, clean",0,16,0.0
+5,present,1,q70,smoothed bicubic,,PSNR (dB),,446,34.489829414093975
+5,present,1,q70,smoothed bicubic,,evidence loss,166,430,0.386046511627907
+5,present,1,q70,smoothed bicubic,,activation,65,446,0.14573991031390135
+5,present,1,q70,smoothed bicubic,,"activation, defective",65,430,0.1511627906976744
+5,present,1,q70,smoothed bicubic,,"activation, clean",0,16,0.0
+5,present,1,q70,sharpened bicubic,,PSNR (dB),,446,33.018872214005135
+5,present,1,q70,sharpened bicubic,,evidence loss,140,430,0.32558139534883723
+5,present,1,q70,sharpened bicubic,,activation,102,446,0.22869955156950672
+5,present,1,q70,sharpened bicubic,,"activation, defective",102,430,0.2372093023255814
+5,present,1,q70,sharpened bicubic,,"activation, clean",0,16,0.0
+5,present,1,q70,learned,,PSNR (dB),,446,39.331902431265654
+5,present,1,q70,learned,,evidence loss,26,430,0.06046511627906977
+5,present,1,q70,learned,,activation,312,446,0.6995515695067265
+5,present,1,q70,learned,,"activation, defective",312,430,0.7255813953488373
+5,present,1,q70,learned,,"activation, clean",0,16,0.0
+5,present,1,q70,portfolio,sharpened bicubic,acceptance,154,446,0.3452914798206278
+5,present,1,q70,portfolio,sharpened bicubic,"acceptance, defective",142,430,0.3302325581395349
+5,present,1,q70,portfolio,sharpened bicubic,"acceptance, clean",12,16,0.75
+5,present,1,q70,portfolio,sharpened bicubic,"evidence loss, accepted",10,142,0.07042253521126761
+5,present,1,q70,portfolio,sharpened bicubic,"activation, accepted",15,154,0.09740259740259741
+5,present,1,q70,portfolio,sharpened bicubic,"activation, accepted defective",15,142,0.1056338028169014
+5,present,1,q70,portfolio,sharpened bicubic,"activation, accepted clean",0,12,0.0
+5,present,1,q70,portfolio,sharpened bicubic,"evidence loss, joint",10,430,0.023255813953488372
+5,present,1,q70,portfolio,sharpened bicubic,"activation, joint",15,446,0.033632286995515695

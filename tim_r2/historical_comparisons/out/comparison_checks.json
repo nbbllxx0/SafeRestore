@@ -1,0 +1,47 @@
+{
+ "grid_carinthia_s": {
+  "rows": 540,
+  "columns": 91,
+  "largest_numeric_gap": 0.0,
+  "other_differences": 0
+ },
+ "grid_kolektor_sdd2": {
+  "rows": 540,
+  "columns": 91,
+  "largest_numeric_gap": 0.0,
+  "other_differences": 0
+ },
+ "sweep_carinthia_s": {
+  "rows": 130,
+  "columns": 91,
+  "largest_numeric_gap": 0.0,
+  "other_differences": 0
+ },
+ "sweep_kolektor_sdd2": {
+  "rows": 130,
+  "columns": 91,
+  "largest_numeric_gap": 0.0,
+  "other_differences": 0
+ },
+ "grid_cells_against_stored": {
+  "count_differences": 0,
+  "largest_acceptance_gap": 4.9800796812771164e-05,
+  "adverse_flag_differences": 0
+ },
+ "sweep_against_stored": {
+  "count_differences": 0,
+  "largest_acceptance_gap": 4.977578475340305e-05
+ },
+ "procedures_on_records": {
+  "differing_fields": 0,
+  "non_numeric": 0,
+  "largest_numeric_gap": 0.0,
+  "examples": []
+ },
+ "resampling": {
+  "differing_fields": 0,
+  "non_numeric": 0,
+  "largest_numeric_gap": 0.0,
+  "examples": []
+ }
+}

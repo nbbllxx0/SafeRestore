@@ -1,0 +1,46 @@
+code/scripts/run_dataset_pipeline.py:251:            negative_pixels = (~mask).flatten(1).sum(1).clamp_min(1)
+code/scripts/run_dataset_pipeline.py:258:            clean_fpr = false_positive.float() / negative_pixels
+code/scripts/run_v4_clean_proxy.py:190:                negative_pixels = zero_mask.numel()
+code/scripts/run_v4_clean_proxy.py:191:                clean_fpr = float(false_positive.item() / max(negative_pixels, 1))
+code/tim_rr/wp2/aggregate.py:2:markdown summary, and the stricter-requirement figure.
+code/tim_rr/wp5/exp_a_analysis.py:11:Labels: standard (ring excluded from the clean region, as published) and strict
+code/tim_rr/wp5/exp_a_analysis.py:31:LABELS = ("standard", "strict")
+code/tim_rr/wp5/exp_a_analysis.py:60:def ring_only_excess(ring_calls: int, clean_pixels: int, ring_pixels: int) -> bool:
+code/tim_rr/wp5/exp_a_analysis.py:62:    return ring_calls / max(clean_pixels + ring_pixels, 1) > F0
+code/tim_rr/wp5/exp_a_analysis.py:83:            "strict_act_pos_e": sum(int(r["strict_invention_error"]) for r in pos),
+code/tim_rr/wp5/exp_a_analysis.py:84:            "strict_act_clean_e": sum(int(r["strict_invention_error"]) for r in cln),
+code/tim_rr/wp5/exp_a_analysis.py:96:                ring_only_excess(int(r["ring_calls"]), int(r["clean_pixels"]), int(r["ring_pixels"]))
+code/tim_rr/wp5/exp_a_analysis.py:159:            pre = "strict_" if label == "strict" else ""
+code/tim_rr/wp5/make_figures.py:51:    series = (("act_pos_e", "n_pos", "positives (ring excluded)", AMBER, "o", "-"),
+code/tim_rr/wp5/make_figures.py:52:              ("strict_act_pos_e", "n_pos", "positives (strict: ring counts)", RED, "s", "--"),
+code/tim_rr/wp5/make_figures.py:72:    for label, color, marker, dx in (("standard", BLUE, "o", -0.25), ("strict", RED, "s", 0.25)):
+code/tim_rr/wp5/wp5_analysis.py:8:* ``label="strict"`` - at read time each row's ``invention_error`` is replaced
+code/tim_rr/wp5/wp5_analysis.py:9:  by the ``strict_invention_error`` column written by wp5_eval (every call
+code/tim_rr/wp5/wp5_analysis.py:11:  refitted on, and gates qualified against, the strict labels.
+code/tim_rr/wp5/wp5_analysis.py:12:* ``methods=(...)`` - restricts the action set (native-acquisition arm, where
+code/tim_rr/wp5/wp5_analysis.py:54:    if _STATE["label"] == "strict":
+code/tim_rr/wp5/wp5_analysis.py:57:            row["invention_error"] = int(row["strict_invention_error"])
+code/tim_rr/wp5/wp5_eval.py:84:BAND_COLUMNS = ("total_calls", "clean_calls", "ring_calls", "ring_pixels", "clean_pixels",
+code/tim_rr/wp5/wp5_eval.py:85:                "strict_clean_fpr", "strict_invention_error")
+code/tim_rr/wp5/wp5_eval.py:265:# ----------------------------------------------------------------------------- strict activation
+code/tim_rr/wp5/wp5_eval.py:267:def strict_activation(call: torch.Tensor, mask: torch.Tensor, invention_limit: float):
+code/tim_rr/wp5/wp5_eval.py:310:        excluded = {}
+code/tim_rr/wp5/wp5_eval.py:313:                excluded[r] = mask
+code/tim_rr/wp5/wp5_eval.py:315:                excluded[r] = F.max_pool2d(mask_float, kernel_size=2 * r + 1, stride=1, padding=r).bool()
+code/tim_rr/wp5/wp5_eval.py:334:            strict_fpr, strict_inv = strict_activation(call, mask, invention_limit)
+code/tim_rr/wp5/wp5_eval.py:341:                exc = excluded[r]
+code/tim_rr/wp5/wp5_eval.py:342:                negative_pixels = (~exc).flatten(1).sum(1).clamp_min(1)
+code/tim_rr/wp5/wp5_eval.py:343:                false_positive = (call & ~exc).flatten(1).sum(1)
+code/tim_rr/wp5/wp5_eval.py:344:                clean_fpr = false_positive.float() / negative_pixels
+code/tim_rr/wp5/wp5_eval.py:378:                        "clean_pixels": int(negative_pixels[item].cpu()),
+code/tim_rr/wp5/wp5_eval.py:379:                        "strict_clean_fpr": float(strict_fpr[item].cpu()),
+code/tim_rr/wp5/wp5_eval.py:380:                        "strict_invention_error": int(strict_inv[item].cpu()),
+code/tim_rr/wp6/confirm/common.py:45:TOLERANCE = 8        # annotation-boundary ring (px) excluded from the clean region
+code/tim_upgrade/scripts/familywise_certification.py:83:    excluded.  For each remaining gate the tuning empirical incident rates are
+code/tim_upgrade/scripts/run_ksdd2_pipeline.py:54:        help="Pixel radius of the annotation-boundary tolerance ring excluded "
+code/tim_upgrade/scripts/run_ksdd2_pipeline.py:194:            excluded = F.max_pool2d(
+code/tim_upgrade/scripts/run_ksdd2_pipeline.py:198:            excluded = mask
+code/tim_upgrade/scripts/run_ksdd2_pipeline.py:207:            negative_pixels = (~excluded).flatten(1).sum(1).clamp_min(1)
+code/tim_upgrade/scripts/run_ksdd2_pipeline.py:208:            false_positive = (call & ~excluded).flatten(1).sum(1)
+code/tim_upgrade/scripts/run_ksdd2_pipeline.py:214:            clean_fpr = false_positive.float() / negative_pixels
+code/tim_upgrade/scripts/run_ksdd2_pipeline.py:263:    """Dice restricted to defect-positive images.

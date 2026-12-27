@@ -1,0 +1,457 @@
+{
+ "reconciled": false,
+ "comparisons": 764,
+ "disagree": 45,
+ "disagreements": [
+  {
+   "repetition": 1,
+   "condition": "nominal",
+   "quantity": "class or incident labels that differ",
+   "stored": 0,
+   "reproduced": 1,
+   "difference": 1,
+   "criterion": "equal",
+   "agrees": 0
+  },
+  {
+   "repetition": 1,
+   "condition": "nominal",
+   "quantity": "largest absolute difference of one row: pixel_recall",
+   "stored": 0.0,
+   "reproduced": 0.004149377346038818,
+   "difference": 0.004149377346038818,
+   "criterion": "within 0.001",
+   "agrees": 0
+  },
+  {
+   "repetition": 1,
+   "condition": "nominal",
+   "quantity": "learned activation count",
+   "stored": 173,
+   "reproduced": 174,
+   "difference": 1,
+   "criterion": "equal",
+   "agrees": 0
+  },
+  {
+   "repetition": 1,
+   "condition": "jpeg30",
+   "quantity": "largest absolute difference of one row: pixel_recall",
+   "stored": 0.0,
+   "reproduced": 0.0018483996391296387,
+   "difference": 0.0018483996391296387,
+   "criterion": "within 0.001",
+   "agrees": 0
+  },
+  {
+   "repetition": 1,
+   "condition": "jpeg30",
+   "quantity": "largest absolute difference of one row: psnr",
+   "stored": 0.0,
+   "reproduced": 0.010532379150390625,
+   "difference": 0.010532379150390625,
+   "criterion": "within 0.001",
+   "agrees": 0
+  },
+  {
+   "repetition": 1,
+   "condition": "jpeg50",
+   "quantity": "largest absolute difference of one row: pixel_recall",
+   "stored": 0.0,
+   "reproduced": 0.010989010334014893,
+   "difference": 0.010989010334014893,
+   "criterion": "within 0.001",
+   "agrees": 0
+  },
+  {
+   "repetition": 1,
+   "condition": "jpeg50",
+   "quantity": "largest absolute difference of one row: psnr",
+   "stored": 0.0,
+   "reproduced": 0.0153961181640625,
+   "difference": 0.0153961181640625,
+   "criterion": "within 0.001",
+   "agrees": 0
+  },
+  {
+   "repetition": 1,
+   "condition": "jpeg70",
+   "quantity": "largest absolute difference of one row: pixel_recall",
+   "stored": 0.0,
+   "reproduced": 0.005494534969329834,
+   "difference": 0.005494534969329834,
+   "criterion": "within 0.001",
+   "agrees": 0
+  },
+  {
+   "repetition": 1,
+   "condition": "jpeg70",
+   "quantity": "largest absolute difference of one row: psnr",
+   "stored": 0.0,
+   "reproduced": 0.0029449462890625,
+   "difference": 0.0029449462890625,
+   "criterion": "within 0.001",
+   "agrees": 0
+  },
+  {
+   "repetition": 2,
+   "condition": "nominal",
+   "quantity": "largest absolute difference of one row: pixel_recall",
+   "stored": 0.0,
+   "reproduced": 0.0022624433040618896,
+   "difference": 0.0022624433040618896,
+   "criterion": "within 0.001",
+   "agrees": 0
+  },
+  {
+   "repetition": 2,
+   "condition": "jpeg30",
+   "quantity": "largest absolute difference of one row: pixel_recall",
+   "stored": 0.0,
+   "reproduced": 0.0020201802253723145,
+   "difference": 0.0020201802253723145,
+   "criterion": "within 0.001",
+   "agrees": 0
+  },
+  {
+   "repetition": 2,
+   "condition": "jpeg30",
+   "quantity": "largest absolute difference of one row: psnr",
+   "stored": 0.0,
+   "reproduced": 0.0102081298828125,
+   "difference": 0.0102081298828125,
+   "criterion": "within 0.001",
+   "agrees": 0
+  },
+  {
+   "repetition": 2,
+   "condition": "jpeg50",
+   "quantity": "largest absolute difference of one row: pixel_recall",
+   "stored": 0.0,
+   "reproduced": 0.0015325546264648438,
+   "difference": 0.0015325546264648438,
+   "criterion": "within 0.001",
+   "agrees": 0
+  },
+  {
+   "repetition": 2,
+   "condition": "jpeg50",
+   "quantity": "largest absolute difference of one row: psnr",
+   "stored": 0.0,
+   "reproduced": 0.018314361572265625,
+   "difference": 0.018314361572265625,
+   "criterion": "within 0.001",
+   "agrees": 0
+  },
+  {
+   "repetition": 2,
+   "condition": "jpeg70",
+   "quantity": "largest absolute difference of one row: pixel_recall",
+   "stored": 0.0,
+   "reproduced": 0.0021390318870544434,
+   "difference": 0.0021390318870544434,
+   "criterion": "within 0.001",
+   "agrees": 0
+  },
+  {
+   "repetition": 2,
+   "condition": "jpeg70",
+   "quantity": "largest absolute difference of one row: psnr",
+   "stored": 0.0,
+   "reproduced": 0.0029449462890625,
+   "difference": 0.0029449462890625,
+   "criterion": "within 0.001",
+   "agrees": 0
+  },
+  {
+   "repetition": 3,
+   "condition": "nominal",
+   "quantity": "class or incident labels that differ",
+   "stored": 0,
+   "reproduced": 1,
+   "difference": 1,
+   "criterion": "equal",
+   "agrees": 0
+  },
+  {
+   "repetition": 3,
+   "condition": "nominal",
+   "quantity": "largest absolute difference of one row: pixel_recall",
+   "stored": 0.0,
+   "reproduced": 0.005813956260681152,
+   "difference": 0.005813956260681152,
+   "criterion": "within 0.001",
+   "agrees": 0
+  },
+  {
+   "repetition": 3,
+   "condition": "nominal",
+   "quantity": "portfolio loss_e",
+   "stored": 10,
+   "reproduced": 11,
+   "difference": 1,
+   "criterion": "equal",
+   "agrees": 0
+  },
+  {
+   "repetition": 3,
+   "condition": "nominal",
+   "quantity": "raw_nearest loss count",
+   "stored": 165,
+   "reproduced": 166,
+   "difference": 1,
+   "criterion": "equal",
+   "agrees": 0
+  },
+  {
+   "repetition": 3,
+   "condition": "nominal",
+   "quantity": "single policy raw_nearest loss_e",
+   "stored": 6,
+   "reproduced": 7,
+   "difference": 1,
+   "criterion": "equal",
+   "agrees": 0
+  },
+  {
+   "repetition": 3,
+   "condition": "nominal",
+   "quantity": "single policy action_pool loss_e",
+   "stored": 10,
+   "reproduced": 11,
+   "difference": 1,
+   "criterion": "equal",
+   "agrees": 0
+  },
+  {
+   "repetition": 3,
+   "condition": "jpeg30",
+   "quantity": "largest absolute difference of one row: pixel_recall",
+   "stored": 0.0,
+   "reproduced": 0.002958536148071289,
+   "difference": 0.002958536148071289,
+   "criterion": "within 0.001",
+   "agrees": 0
+  },
+  {
+   "repetition": 3,
+   "condition": "jpeg30",
+   "quantity": "largest absolute difference of one row: psnr",
+   "stored": 0.0,
+   "reproduced": 0.0102081298828125,
+   "difference": 0.0102081298828125,
+   "criterion": "within 0.001",
+   "agrees": 0
+  },
+  {
+   "repetition": 3,
+   "condition": "jpeg50",
+   "quantity": "class or incident labels that differ",
+   "stored": 0,
+   "reproduced": 1,
+   "difference": 1,
+   "criterion": "equal",
+   "agrees": 0
+  },
+  {
+   "repetition": 3,
+   "condition": "jpeg50",
+   "quantity": "largest absolute difference of one row: pixel_recall",
+   "stored": 0.0,
+   "reproduced": 0.00362318754196167,
+   "difference": 0.00362318754196167,
+   "criterion": "within 0.001",
+   "agrees": 0
+  },
+  {
+   "repetition": 3,
+   "condition": "jpeg50",
+   "quantity": "largest absolute difference of one row: psnr",
+   "stored": 0.0,
+   "reproduced": 0.01850128173828125,
+   "difference": 0.01850128173828125,
+   "criterion": "within 0.001",
+   "agrees": 0
+  },
+  {
+   "repetition": 3,
+   "condition": "jpeg50",
+   "quantity": "learned activation count",
+   "stored": 147,
+   "reproduced": 148,
+   "difference": 1,
+   "criterion": "equal",
+   "agrees": 0
+  },
+  {
+   "repetition": 3,
+   "condition": "jpeg70",
+   "quantity": "largest absolute difference of one row: pixel_recall",
+   "stored": 0.0,
+   "reproduced": 0.00362318754196167,
+   "difference": 0.00362318754196167,
+   "criterion": "within 0.001",
+   "agrees": 0
+  },
+  {
+   "repetition": 3,
+   "condition": "jpeg70",
+   "quantity": "largest absolute difference of one row: psnr",
+   "stored": 0.0,
+   "reproduced": 0.0029449462890625,
+   "difference": 0.0029449462890625,
+   "criterion": "within 0.001",
+   "agrees": 0
+  },
+  {
+   "repetition": 4,
+   "condition": "nominal",
+   "quantity": "largest absolute difference of one row: pixel_recall",
+   "stored": 0.0,
+   "reproduced": 0.010638296604156494,
+   "difference": 0.010638296604156494,
+   "criterion": "within 0.001",
+   "agrees": 0
+  },
+  {
+   "repetition": 4,
+   "condition": "jpeg30",
+   "quantity": "largest absolute difference of one row: pixel_recall",
+   "stored": 0.0,
+   "reproduced": 0.003120124340057373,
+   "difference": 0.003120124340057373,
+   "criterion": "within 0.001",
+   "agrees": 0
+  },
+  {
+   "repetition": 4,
+   "condition": "jpeg30",
+   "quantity": "largest absolute difference of one row: psnr",
+   "stored": 0.0,
+   "reproduced": 0.0102081298828125,
+   "difference": 0.0102081298828125,
+   "criterion": "within 0.001",
+   "agrees": 0
+  },
+  {
+   "repetition": 4,
+   "condition": "jpeg30",
+   "quantity": "single policy smooth_bicubic accepted",
+   "stored": 161,
+   "reproduced": 160,
+   "difference": -1,
+   "criterion": "equal",
+   "agrees": 0
+  },
+  {
+   "repetition": 4,
+   "condition": "jpeg50",
+   "quantity": "largest absolute difference of one row: pixel_recall",
+   "stored": 0.0,
+   "reproduced": 0.008196711540222168,
+   "difference": 0.008196711540222168,
+   "criterion": "within 0.001",
+   "agrees": 0
+  },
+  {
+   "repetition": 4,
+   "condition": "jpeg50",
+   "quantity": "largest absolute difference of one row: psnr",
+   "stored": 0.0,
+   "reproduced": 0.01975250244140625,
+   "difference": 0.01975250244140625,
+   "criterion": "within 0.001",
+   "agrees": 0
+  },
+  {
+   "repetition": 4,
+   "condition": "jpeg70",
+   "quantity": "largest absolute difference of one row: pixel_recall",
+   "stored": 0.0,
+   "reproduced": 0.0032085776329040527,
+   "difference": 0.0032085776329040527,
+   "criterion": "within 0.001",
+   "agrees": 0
+  },
+  {
+   "repetition": 4,
+   "condition": "jpeg70",
+   "quantity": "largest absolute difference of one row: psnr",
+   "stored": 0.0,
+   "reproduced": 0.0029449462890625,
+   "difference": 0.0029449462890625,
+   "criterion": "within 0.001",
+   "agrees": 0
+  },
+  {
+   "repetition": 5,
+   "condition": "nominal",
+   "quantity": "largest absolute difference of one row: pixel_recall",
+   "stored": 0.0,
+   "reproduced": 0.010989012196660042,
+   "difference": 0.010989012196660042,
+   "criterion": "within 0.001",
+   "agrees": 0
+  },
+  {
+   "repetition": 5,
+   "condition": "jpeg30",
+   "quantity": "largest absolute difference of one row: pixel_recall",
+   "stored": 0.0,
+   "reproduced": 0.004545450210571289,
+   "difference": 0.004545450210571289,
+   "criterion": "within 0.001",
+   "agrees": 0
+  },
+  {
+   "repetition": 5,
+   "condition": "jpeg30",
+   "quantity": "largest absolute difference of one row: psnr",
+   "stored": 0.0,
+   "reproduced": 0.0102386474609375,
+   "difference": 0.0102386474609375,
+   "criterion": "within 0.001",
+   "agrees": 0
+  },
+  {
+   "repetition": 5,
+   "condition": "jpeg50",
+   "quantity": "largest absolute difference of one row: pixel_recall",
+   "stored": 0.0,
+   "reproduced": 0.0018483996391296387,
+   "difference": 0.0018483996391296387,
+   "criterion": "within 0.001",
+   "agrees": 0
+  },
+  {
+   "repetition": 5,
+   "condition": "jpeg50",
+   "quantity": "largest absolute difference of one row: psnr",
+   "stored": 0.0,
+   "reproduced": 0.022823333740234375,
+   "difference": 0.022823333740234375,
+   "criterion": "within 0.001",
+   "agrees": 0
+  },
+  {
+   "repetition": 5,
+   "condition": "jpeg70",
+   "quantity": "largest absolute difference of one row: pixel_recall",
+   "stored": 0.0,
+   "reproduced": 0.0014814883470535278,
+   "difference": 0.0014814883470535278,
+   "criterion": "within 0.001",
+   "agrees": 0
+  },
+  {
+   "repetition": 5,
+   "condition": "jpeg70",
+   "quantity": "largest absolute difference of one row: psnr",
+   "stored": 0.0,
+   "reproduced": 0.0029449462890625,
+   "difference": 0.0029449462890625,
+   "criterion": "within 0.001",
+   "agrees": 0
+  }
+ ]
+}

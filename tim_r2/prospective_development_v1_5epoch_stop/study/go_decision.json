@@ -1,0 +1,33 @@
+{
+ "go": false,
+ "designated": "degraded|1|0.15|portfolio_fixed_sequence",
+ "qualified_draws": 117,
+ "required": 180,
+ "draws": 200,
+ "largest_repetition_of_one_component": {
+  "tuning": {
+   "mean": 5.0,
+   "max": 7
+  },
+  "preview_source": {
+   "mean": 7.54,
+   "max": 11
+  }
+ },
+ "different_components_per_draw": {
+  "tuning": {
+   "mean": 222.48,
+   "units": 352
+  },
+  "preview_source": {
+   "mean": 352.03,
+   "units": 836
+  }
+ },
+ "components_available": {
+  "tuning, class 3": 350,
+  "tuning, class 6": 2,
+  "preview_source, class 3": 400,
+  "preview_source, class 6": 4
+ }
+}

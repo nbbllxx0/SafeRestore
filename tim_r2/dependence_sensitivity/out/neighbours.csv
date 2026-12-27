@@ -1,0 +1,481 @@
+threshold,repetition,role,rule,policy,endpoint,images,images_with_a_neighbour,positive_images,clean_images,incidents,observed_agreement,shuffle_reference,excess,shuffle_range_low,shuffle_range_high,shuffle_p,support
+0.98,1,tuning,acquired image,Acquired image,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,1,tuning,acquired image,Acquired image,evidence loss,positive,20,20,0,11,0.659762,0.478947,0.180815,0.255238,0.708119,0.128574,computed
+0.98,1,tuning,acquired image,Acquired image,activation,all,2,0,2,0,1.0,1.0,0.0,,,,no variation
+0.95,1,tuning,acquired image,Acquired image,activation,all,23,20,3,0,1.0,1.0,0.0,,,,no variation
+0.98,1,tuning,acquired image,Acquired image,activation,positive,0,0,0,0,,,,,,,none
+0.95,1,tuning,acquired image,Acquired image,activation,positive,20,20,0,0,1.0,1.0,0.0,,,,no variation
+0.98,1,tuning,acquired image,Acquired image,activation,clean,2,0,2,0,1.0,1.0,0.0,,,,no variation
+0.95,1,tuning,acquired image,Acquired image,activation,clean,3,0,3,0,1.0,1.0,0.0,,,,no variation
+0.98,1,tuning,learned restorer,Learned,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,1,tuning,learned restorer,Learned,evidence loss,positive,20,20,0,5,0.734762,0.605263,0.129499,0.460476,0.8,0.126575,computed
+0.98,1,tuning,learned restorer,Learned,activation,all,2,0,2,0,1.0,1.0,0.0,,,,no variation
+0.95,1,tuning,learned restorer,Learned,activation,all,23,20,3,0,1.0,1.0,0.0,,,,no variation
+0.98,1,tuning,learned restorer,Learned,activation,positive,0,0,0,0,,,,,,,none
+0.95,1,tuning,learned restorer,Learned,activation,positive,20,20,0,0,1.0,1.0,0.0,,,,no variation
+0.98,1,tuning,learned restorer,Learned,activation,clean,2,0,2,0,1.0,1.0,0.0,,,,no variation
+0.95,1,tuning,learned restorer,Learned,activation,clean,3,0,3,0,1.0,1.0,0.0,,,,no variation
+0.98,1,tuning,"selected portfolio rule, accepted cases",Sharpened bicubic,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,1,tuning,"selected portfolio rule, accepted cases",Sharpened bicubic,evidence loss,positive,4,4,0,0,1.0,1.0,0.0,,,,no variation
+0.98,1,tuning,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,all,0,0,0,0,,,,,,,none
+0.95,1,tuning,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,all,6,4,2,0,1.0,1.0,0.0,,,,no variation
+0.98,1,tuning,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,positive,0,0,0,0,,,,,,,none
+0.95,1,tuning,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,positive,4,4,0,0,1.0,1.0,0.0,,,,no variation
+0.98,1,tuning,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,clean,0,0,0,0,,,,,,,none
+0.95,1,tuning,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,clean,2,0,2,0,1.0,1.0,0.0,,,,no variation
+0.98,1,hold-out,acquired image,Acquired image,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,1,hold-out,acquired image,Acquired image,evidence loss,positive,54,54,0,39,0.472222,0.591195,-0.118973,0.466414,0.727756,0.076785,computed
+0.98,1,hold-out,acquired image,Acquired image,activation,all,19,0,19,0,1.0,1.0,0.0,,,,no variation
+0.95,1,hold-out,acquired image,Acquired image,activation,all,73,54,19,0,1.0,1.0,0.0,,,,no variation
+0.98,1,hold-out,acquired image,Acquired image,activation,positive,0,0,0,0,,,,,,,none
+0.95,1,hold-out,acquired image,Acquired image,activation,positive,54,54,0,0,1.0,1.0,0.0,,,,no variation
+0.98,1,hold-out,acquired image,Acquired image,activation,clean,19,0,19,0,1.0,1.0,0.0,,,,no variation
+0.95,1,hold-out,acquired image,Acquired image,activation,clean,19,0,19,0,1.0,1.0,0.0,,,,no variation
+0.98,1,hold-out,learned restorer,Learned,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,1,hold-out,learned restorer,Learned,evidence loss,positive,54,54,0,10,0.907407,0.692523,0.214885,0.611089,0.800926,0.0006,computed
+0.98,1,hold-out,learned restorer,Learned,activation,all,19,0,19,0,1.0,1.0,0.0,,,,no variation
+0.95,1,hold-out,learned restorer,Learned,activation,all,73,54,19,9,0.808219,0.790644,0.017576,0.734214,0.868803,0.718456,computed
+0.98,1,hold-out,learned restorer,Learned,activation,positive,0,0,0,0,,,,,,,none
+0.95,1,hold-out,learned restorer,Learned,activation,positive,54,54,0,9,0.740741,0.716981,0.02376,0.6414,0.824339,0.726855,computed
+0.98,1,hold-out,learned restorer,Learned,activation,clean,19,0,19,0,1.0,1.0,0.0,,,,no variation
+0.95,1,hold-out,learned restorer,Learned,activation,clean,19,0,19,0,1.0,1.0,0.0,,,,no variation
+0.98,1,hold-out,"selected portfolio rule, accepted cases",Sharpened bicubic,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,1,hold-out,"selected portfolio rule, accepted cases",Sharpened bicubic,evidence loss,positive,2,2,0,0,1.0,1.0,0.0,,,,no variation
+0.98,1,hold-out,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,all,9,0,9,0,1.0,1.0,0.0,,,,no variation
+0.95,1,hold-out,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,all,11,2,9,0,1.0,1.0,0.0,,,,no variation
+0.98,1,hold-out,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,positive,0,0,0,0,,,,,,,none
+0.95,1,hold-out,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,positive,2,2,0,0,1.0,1.0,0.0,,,,no variation
+0.98,1,hold-out,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,clean,9,0,9,0,1.0,1.0,0.0,,,,no variation
+0.95,1,hold-out,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,clean,9,0,9,0,1.0,1.0,0.0,,,,no variation
+0.98,1,test,acquired image,Acquired image,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,1,test,acquired image,Acquired image,evidence loss,positive,79,79,0,46,0.548534,0.507303,0.041231,0.389565,0.624795,0.493701,computed
+0.98,1,test,acquired image,Acquired image,activation,all,13,0,13,0,1.0,1.0,0.0,,,,no variation
+0.95,1,test,acquired image,Acquired image,activation,all,94,79,15,0,1.0,1.0,0.0,,,,no variation
+0.98,1,test,acquired image,Acquired image,activation,positive,0,0,0,0,,,,,,,none
+0.95,1,test,acquired image,Acquired image,activation,positive,79,79,0,0,1.0,1.0,0.0,,,,no variation
+0.98,1,test,acquired image,Acquired image,activation,clean,13,0,13,0,1.0,1.0,0.0,,,,no variation
+0.95,1,test,acquired image,Acquired image,activation,clean,15,0,15,0,1.0,1.0,0.0,,,,no variation
+0.98,1,test,learned restorer,Learned,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,1,test,learned restorer,Learned,evidence loss,positive,79,79,0,18,0.840668,0.643622,0.197046,0.560918,0.738339,0.0002,computed
+0.98,1,test,learned restorer,Learned,activation,all,13,0,13,0,1.0,1.0,0.0,,,,no variation
+0.95,1,test,learned restorer,Learned,activation,all,94,79,15,15,0.81383,0.738134,0.075696,0.680002,0.809716,0.022595,computed
+0.98,1,test,learned restorer,Learned,activation,positive,0,0,0,0,,,,,,,none
+0.95,1,test,learned restorer,Learned,activation,positive,79,79,0,15,0.778481,0.688413,0.090068,0.617687,0.775447,0.024795,computed
+0.98,1,test,learned restorer,Learned,activation,clean,13,0,13,0,1.0,1.0,0.0,,,,no variation
+0.95,1,test,learned restorer,Learned,activation,clean,15,0,15,0,1.0,1.0,0.0,,,,no variation
+0.98,1,test,"selected portfolio rule, accepted cases",Sharpened bicubic,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,1,test,"selected portfolio rule, accepted cases",Sharpened bicubic,evidence loss,positive,22,22,0,0,1.0,1.0,0.0,,,,no variation
+0.98,1,test,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,all,8,0,8,0,1.0,1.0,0.0,,,,no variation
+0.95,1,test,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,all,31,22,9,0,1.0,1.0,0.0,,,,no variation
+0.98,1,test,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,positive,0,0,0,0,,,,,,,none
+0.95,1,test,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,positive,22,22,0,0,1.0,1.0,0.0,,,,no variation
+0.98,1,test,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,clean,8,0,8,0,1.0,1.0,0.0,,,,no variation
+0.95,1,test,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,clean,9,0,9,0,1.0,1.0,0.0,,,,no variation
+0.98,1,three roles together,acquired image,Acquired image,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,1,three roles together,acquired image,Acquired image,evidence loss,positive,153,153,0,96,0.53614,0.533205,0.002935,0.451793,0.617397,0.945411,computed
+0.98,1,three roles together,acquired image,Acquired image,activation,all,34,0,34,0,1.0,1.0,0.0,,,,no variation
+0.95,1,three roles together,acquired image,Acquired image,activation,all,190,153,37,0,1.0,1.0,0.0,,,,no variation
+0.98,1,three roles together,acquired image,Acquired image,activation,positive,0,0,0,0,,,,,,,none
+0.95,1,three roles together,acquired image,Acquired image,activation,positive,153,153,0,0,1.0,1.0,0.0,,,,no variation
+0.98,1,three roles together,acquired image,Acquired image,activation,clean,34,0,34,0,1.0,1.0,0.0,,,,no variation
+0.95,1,three roles together,acquired image,Acquired image,activation,clean,37,0,37,0,1.0,1.0,0.0,,,,no variation
+0.98,1,three roles together,learned restorer,Learned,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,1,three roles together,learned restorer,Learned,evidence loss,positive,153,153,0,33,0.850379,0.655867,0.194512,0.598704,0.721252,0.0002,computed
+0.98,1,three roles together,learned restorer,Learned,activation,all,34,0,34,0,1.0,1.0,0.0,,,,no variation
+0.95,1,three roles together,learned restorer,Learned,activation,all,190,153,37,24,0.834211,0.790008,0.044202,0.752228,0.835053,0.034993,computed
+0.98,1,three roles together,learned restorer,Learned,activation,positive,0,0,0,0,,,,,,,none
+0.95,1,three roles together,learned restorer,Learned,activation,positive,153,153,0,24,0.794118,0.739226,0.054892,0.692384,0.794297,0.034793,computed
+0.98,1,three roles together,learned restorer,Learned,activation,clean,34,0,34,0,1.0,1.0,0.0,,,,no variation
+0.95,1,three roles together,learned restorer,Learned,activation,clean,37,0,37,0,1.0,1.0,0.0,,,,no variation
+0.98,1,three roles together,"selected portfolio rule, accepted cases",Sharpened bicubic,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,1,three roles together,"selected portfolio rule, accepted cases",Sharpened bicubic,evidence loss,positive,28,28,0,0,1.0,1.0,0.0,,,,no variation
+0.98,1,three roles together,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,all,17,0,17,0,1.0,1.0,0.0,,,,no variation
+0.95,1,three roles together,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,all,48,28,20,0,1.0,1.0,0.0,,,,no variation
+0.98,1,three roles together,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,positive,0,0,0,0,,,,,,,none
+0.95,1,three roles together,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,positive,28,28,0,0,1.0,1.0,0.0,,,,no variation
+0.98,1,three roles together,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,clean,17,0,17,0,1.0,1.0,0.0,,,,no variation
+0.95,1,three roles together,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,clean,20,0,20,0,1.0,1.0,0.0,,,,no variation
+0.98,2,tuning,acquired image,Acquired image,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,2,tuning,acquired image,Acquired image,evidence loss,positive,20,20,0,12,0.559762,0.494737,0.065025,0.284286,0.726905,0.586483,computed
+0.98,2,tuning,acquired image,Acquired image,activation,all,2,0,2,0,1.0,1.0,0.0,,,,no variation
+0.95,2,tuning,acquired image,Acquired image,activation,all,23,20,3,0,1.0,1.0,0.0,,,,no variation
+0.98,2,tuning,acquired image,Acquired image,activation,positive,0,0,0,0,,,,,,,none
+0.95,2,tuning,acquired image,Acquired image,activation,positive,20,20,0,0,1.0,1.0,0.0,,,,no variation
+0.98,2,tuning,acquired image,Acquired image,activation,clean,2,0,2,0,1.0,1.0,0.0,,,,no variation
+0.95,2,tuning,acquired image,Acquired image,activation,clean,3,0,3,0,1.0,1.0,0.0,,,,no variation
+0.98,2,tuning,learned restorer,Learned,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,2,tuning,learned restorer,Learned,evidence loss,positive,20,20,0,2,0.80619,0.810526,-0.004336,0.75,0.9,0.961208,computed
+0.98,2,tuning,learned restorer,Learned,activation,all,2,0,2,0,1.0,1.0,0.0,,,,no variation
+0.95,2,tuning,learned restorer,Learned,activation,all,23,20,3,6,0.913043,0.615561,0.297483,0.461491,0.788199,0.002,computed
+0.98,2,tuning,learned restorer,Learned,activation,positive,0,0,0,0,,,,,,,none
+0.95,2,tuning,learned restorer,Learned,activation,positive,20,20,0,6,0.9,0.557895,0.342105,0.380714,0.756429,0.002599,computed
+0.98,2,tuning,learned restorer,Learned,activation,clean,2,0,2,0,1.0,1.0,0.0,,,,no variation
+0.95,2,tuning,learned restorer,Learned,activation,clean,3,0,3,0,1.0,1.0,0.0,,,,no variation
+0.98,2,tuning,"selected portfolio rule, accepted cases",Bilinear,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,2,tuning,"selected portfolio rule, accepted cases",Bilinear,evidence loss,positive,4,4,0,0,1.0,1.0,0.0,,,,no variation
+0.98,2,tuning,"selected portfolio rule, accepted cases",Bilinear,activation,all,0,0,0,0,,,,,,,none
+0.95,2,tuning,"selected portfolio rule, accepted cases",Bilinear,activation,all,6,4,2,0,1.0,1.0,0.0,,,,no variation
+0.98,2,tuning,"selected portfolio rule, accepted cases",Bilinear,activation,positive,0,0,0,0,,,,,,,none
+0.95,2,tuning,"selected portfolio rule, accepted cases",Bilinear,activation,positive,4,4,0,0,1.0,1.0,0.0,,,,no variation
+0.98,2,tuning,"selected portfolio rule, accepted cases",Bilinear,activation,clean,0,0,0,0,,,,,,,none
+0.95,2,tuning,"selected portfolio rule, accepted cases",Bilinear,activation,clean,2,0,2,0,1.0,1.0,0.0,,,,no variation
+0.98,2,hold-out,acquired image,Acquired image,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,2,hold-out,acquired image,Acquired image,evidence loss,positive,54,54,0,37,0.537037,0.560447,-0.02341,0.423742,0.713562,0.755649,computed
+0.98,2,hold-out,acquired image,Acquired image,activation,all,19,0,19,0,1.0,1.0,0.0,,,,no variation
+0.95,2,hold-out,acquired image,Acquired image,activation,all,73,54,19,0,1.0,1.0,0.0,,,,no variation
+0.98,2,hold-out,acquired image,Acquired image,activation,positive,0,0,0,0,,,,,,,none
+0.95,2,hold-out,acquired image,Acquired image,activation,positive,54,54,0,0,1.0,1.0,0.0,,,,no variation
+0.98,2,hold-out,acquired image,Acquired image,activation,clean,19,0,19,0,1.0,1.0,0.0,,,,no variation
+0.95,2,hold-out,acquired image,Acquired image,activation,clean,19,0,19,0,1.0,1.0,0.0,,,,no variation
+0.98,2,hold-out,learned restorer,Learned,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,2,hold-out,learned restorer,Learned,evidence loss,positive,54,54,0,6,0.889264,0.798742,0.090522,0.743805,0.873073,0.012997,computed
+0.98,2,hold-out,learned restorer,Learned,activation,all,19,0,19,0,1.0,1.0,0.0,,,,no variation
+0.95,2,hold-out,learned restorer,Learned,activation,all,73,54,19,35,0.917808,0.656242,0.261566,0.545075,0.769488,0.0002,computed
+0.98,2,hold-out,learned restorer,Learned,activation,positive,0,0,0,0,,,,,,,none
+0.95,2,hold-out,learned restorer,Learned,activation,positive,54,54,0,35,0.888889,0.53529,0.353599,0.387154,0.690101,0.0002,computed
+0.98,2,hold-out,learned restorer,Learned,activation,clean,19,0,19,0,1.0,1.0,0.0,,,,no variation
+0.95,2,hold-out,learned restorer,Learned,activation,clean,19,0,19,0,1.0,1.0,0.0,,,,no variation
+0.98,2,hold-out,"selected portfolio rule, accepted cases",Bilinear,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,2,hold-out,"selected portfolio rule, accepted cases",Bilinear,evidence loss,positive,6,6,0,1,0.666667,0.666667,0.0,0.666667,0.666667,1.0,computed
+0.98,2,hold-out,"selected portfolio rule, accepted cases",Bilinear,activation,all,8,0,8,0,1.0,1.0,0.0,,,,no variation
+0.95,2,hold-out,"selected portfolio rule, accepted cases",Bilinear,activation,all,14,6,8,0,1.0,1.0,0.0,,,,no variation
+0.98,2,hold-out,"selected portfolio rule, accepted cases",Bilinear,activation,positive,0,0,0,0,,,,,,,none
+0.95,2,hold-out,"selected portfolio rule, accepted cases",Bilinear,activation,positive,6,6,0,0,1.0,1.0,0.0,,,,no variation
+0.98,2,hold-out,"selected portfolio rule, accepted cases",Bilinear,activation,clean,8,0,8,0,1.0,1.0,0.0,,,,no variation
+0.95,2,hold-out,"selected portfolio rule, accepted cases",Bilinear,activation,clean,8,0,8,0,1.0,1.0,0.0,,,,no variation
+0.98,2,test,acquired image,Acquired image,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,2,test,acquired image,Acquired image,evidence loss,positive,79,79,0,45,0.573851,0.503408,0.070443,0.384737,0.619452,0.242551,computed
+0.98,2,test,acquired image,Acquired image,activation,all,13,0,13,0,1.0,1.0,0.0,,,,no variation
+0.95,2,test,acquired image,Acquired image,activation,all,94,79,15,0,1.0,1.0,0.0,,,,no variation
+0.98,2,test,acquired image,Acquired image,activation,positive,0,0,0,0,,,,,,,none
+0.95,2,test,acquired image,Acquired image,activation,positive,79,79,0,0,1.0,1.0,0.0,,,,no variation
+0.98,2,test,acquired image,Acquired image,activation,clean,13,0,13,0,1.0,1.0,0.0,,,,no variation
+0.95,2,test,acquired image,Acquired image,activation,clean,15,0,15,0,1.0,1.0,0.0,,,,no variation
+0.98,2,test,learned restorer,Learned,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,2,test,learned restorer,Learned,evidence loss,positive,79,79,0,7,0.84982,0.836417,0.013403,0.797297,0.890796,0.523095,computed
+0.98,2,test,learned restorer,Learned,activation,all,13,0,13,0,1.0,1.0,0.0,,,,no variation
+0.95,2,test,learned restorer,Learned,activation,all,94,79,15,36,0.87234,0.577741,0.294599,0.476885,0.678791,0.0002,computed
+0.98,2,test,learned restorer,Learned,activation,positive,0,0,0,0,,,,,,,none
+0.95,2,test,learned restorer,Learned,activation,positive,79,79,0,36,0.848101,0.497566,0.350536,0.376672,0.621635,0.0002,computed
+0.98,2,test,learned restorer,Learned,activation,clean,13,0,13,0,1.0,1.0,0.0,,,,no variation
+0.95,2,test,learned restorer,Learned,activation,clean,15,0,15,0,1.0,1.0,0.0,,,,no variation
+0.98,2,test,"selected portfolio rule, accepted cases",Bilinear,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,2,test,"selected portfolio rule, accepted cases",Bilinear,evidence loss,positive,24,24,0,0,1.0,1.0,0.0,,,,no variation
+0.98,2,test,"selected portfolio rule, accepted cases",Bilinear,activation,all,8,0,8,0,1.0,1.0,0.0,,,,no variation
+0.95,2,test,"selected portfolio rule, accepted cases",Bilinear,activation,all,33,24,9,0,1.0,1.0,0.0,,,,no variation
+0.98,2,test,"selected portfolio rule, accepted cases",Bilinear,activation,positive,0,0,0,0,,,,,,,none
+0.95,2,test,"selected portfolio rule, accepted cases",Bilinear,activation,positive,24,24,0,0,1.0,1.0,0.0,,,,no variation
+0.98,2,test,"selected portfolio rule, accepted cases",Bilinear,activation,clean,8,0,8,0,1.0,1.0,0.0,,,,no variation
+0.95,2,test,"selected portfolio rule, accepted cases",Bilinear,activation,clean,9,0,9,0,1.0,1.0,0.0,,,,no variation
+0.98,2,three roles together,acquired image,Acquired image,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,2,three roles together,acquired image,Acquired image,evidence loss,positive,153,153,0,94,0.559016,0.522406,0.03661,0.437355,0.609025,0.410518,computed
+0.98,2,three roles together,acquired image,Acquired image,activation,all,34,0,34,0,1.0,1.0,0.0,,,,no variation
+0.95,2,three roles together,acquired image,Acquired image,activation,all,190,153,37,0,1.0,1.0,0.0,,,,no variation
+0.98,2,three roles together,acquired image,Acquired image,activation,positive,0,0,0,0,,,,,,,none
+0.95,2,three roles together,acquired image,Acquired image,activation,positive,153,153,0,0,1.0,1.0,0.0,,,,no variation
+0.98,2,three roles together,acquired image,Acquired image,activation,clean,34,0,34,0,1.0,1.0,0.0,,,,no variation
+0.95,2,three roles together,acquired image,Acquired image,activation,clean,37,0,37,0,1.0,1.0,0.0,,,,no variation
+0.98,2,three roles together,learned restorer,Learned,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,2,three roles together,learned restorer,Learned,evidence loss,positive,153,153,0,15,0.858038,0.819735,0.038302,0.790046,0.859468,0.031594,computed
+0.98,2,three roles together,learned restorer,Learned,activation,all,34,0,34,0,1.0,1.0,0.0,,,,no variation
+0.95,2,three roles together,learned restorer,Learned,activation,all,190,153,37,77,0.894737,0.61248,0.282257,0.544695,0.683649,0.0002,computed
+0.98,2,three roles together,learned restorer,Learned,activation,positive,0,0,0,0,,,,,,,none
+0.95,2,three roles together,learned restorer,Learned,activation,positive,153,153,0,77,0.869281,0.518766,0.350515,0.436317,0.604805,0.0002,computed
+0.98,2,three roles together,learned restorer,Learned,activation,clean,34,0,34,0,1.0,1.0,0.0,,,,no variation
+0.95,2,three roles together,learned restorer,Learned,activation,clean,37,0,37,0,1.0,1.0,0.0,,,,no variation
+0.98,2,three roles together,"selected portfolio rule, accepted cases",Bilinear,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,2,three roles together,"selected portfolio rule, accepted cases",Bilinear,evidence loss,positive,34,34,0,1,0.941176,0.941176,-0.0,0.941176,0.941176,1.0,computed
+0.98,2,three roles together,"selected portfolio rule, accepted cases",Bilinear,activation,all,16,0,16,0,1.0,1.0,0.0,,,,no variation
+0.95,2,three roles together,"selected portfolio rule, accepted cases",Bilinear,activation,all,53,34,19,0,1.0,1.0,0.0,,,,no variation
+0.98,2,three roles together,"selected portfolio rule, accepted cases",Bilinear,activation,positive,0,0,0,0,,,,,,,none
+0.95,2,three roles together,"selected portfolio rule, accepted cases",Bilinear,activation,positive,34,34,0,0,1.0,1.0,0.0,,,,no variation
+0.98,2,three roles together,"selected portfolio rule, accepted cases",Bilinear,activation,clean,16,0,16,0,1.0,1.0,0.0,,,,no variation
+0.95,2,three roles together,"selected portfolio rule, accepted cases",Bilinear,activation,clean,19,0,19,0,1.0,1.0,0.0,,,,no variation
+0.98,3,tuning,acquired image,Acquired image,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,3,tuning,acquired image,Acquired image,evidence loss,positive,20,20,0,8,0.384762,0.494737,-0.109975,0.285238,0.729286,0.358528,computed
+0.98,3,tuning,acquired image,Acquired image,activation,all,2,0,2,0,1.0,1.0,0.0,,,,no variation
+0.95,3,tuning,acquired image,Acquired image,activation,all,23,20,3,0,1.0,1.0,0.0,,,,no variation
+0.98,3,tuning,acquired image,Acquired image,activation,positive,0,0,0,0,,,,,,,none
+0.95,3,tuning,acquired image,Acquired image,activation,positive,20,20,0,0,1.0,1.0,0.0,,,,no variation
+0.98,3,tuning,acquired image,Acquired image,activation,clean,2,0,2,0,1.0,1.0,0.0,,,,no variation
+0.95,3,tuning,acquired image,Acquired image,activation,clean,3,0,3,0,1.0,1.0,0.0,,,,no variation
+0.98,3,tuning,learned restorer,Learned,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,3,tuning,learned restorer,Learned,evidence loss,positive,20,20,0,5,0.734762,0.605263,0.129499,0.45619,0.801905,0.134773,computed
+0.98,3,tuning,learned restorer,Learned,activation,all,2,0,2,0,1.0,1.0,0.0,,,,no variation
+0.95,3,tuning,learned restorer,Learned,activation,all,23,20,3,2,0.782609,0.83524,-0.052632,0.782195,0.913043,0.123375,computed
+0.98,3,tuning,learned restorer,Learned,activation,positive,0,0,0,0,,,,,,,none
+0.95,3,tuning,learned restorer,Learned,activation,positive,20,20,0,2,0.75,0.810526,-0.060526,0.749524,0.925,0.129774,computed
+0.98,3,tuning,learned restorer,Learned,activation,clean,2,0,2,0,1.0,1.0,0.0,,,,no variation
+0.95,3,tuning,learned restorer,Learned,activation,clean,3,0,3,0,1.0,1.0,0.0,,,,no variation
+0.98,3,tuning,"selected portfolio rule, accepted cases",All-action policy,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,3,tuning,"selected portfolio rule, accepted cases",All-action policy,evidence loss,positive,4,4,0,0,1.0,1.0,0.0,,,,no variation
+0.98,3,tuning,"selected portfolio rule, accepted cases",All-action policy,activation,all,0,0,0,0,,,,,,,none
+0.95,3,tuning,"selected portfolio rule, accepted cases",All-action policy,activation,all,6,4,2,0,1.0,1.0,0.0,,,,no variation
+0.98,3,tuning,"selected portfolio rule, accepted cases",All-action policy,activation,positive,0,0,0,0,,,,,,,none
+0.95,3,tuning,"selected portfolio rule, accepted cases",All-action policy,activation,positive,4,4,0,0,1.0,1.0,0.0,,,,no variation
+0.98,3,tuning,"selected portfolio rule, accepted cases",All-action policy,activation,clean,0,0,0,0,,,,,,,none
+0.95,3,tuning,"selected portfolio rule, accepted cases",All-action policy,activation,clean,2,0,2,0,1.0,1.0,0.0,,,,no variation
+0.98,3,hold-out,acquired image,Acquired image,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,3,hold-out,acquired image,Acquired image,evidence loss,positive,54,54,0,26,0.414572,0.491265,-0.076693,0.324713,0.66063,0.391122,computed
+0.98,3,hold-out,acquired image,Acquired image,activation,all,19,0,19,0,1.0,1.0,0.0,,,,no variation
+0.95,3,hold-out,acquired image,Acquired image,activation,all,73,54,19,0,1.0,1.0,0.0,,,,no variation
+0.98,3,hold-out,acquired image,Acquired image,activation,positive,0,0,0,0,,,,,,,none
+0.95,3,hold-out,acquired image,Acquired image,activation,positive,54,54,0,0,1.0,1.0,0.0,,,,no variation
+0.98,3,hold-out,acquired image,Acquired image,activation,clean,19,0,19,0,1.0,1.0,0.0,,,,no variation
+0.95,3,hold-out,acquired image,Acquired image,activation,clean,19,0,19,0,1.0,1.0,0.0,,,,no variation
+0.98,3,hold-out,learned restorer,Learned,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,3,hold-out,learned restorer,Learned,evidence loss,positive,54,54,0,10,0.907407,0.692523,0.214885,0.611309,0.801679,0.0002,computed
+0.98,3,hold-out,learned restorer,Learned,activation,all,19,0,19,0,1.0,1.0,0.0,,,,no variation
+0.95,3,hold-out,learned restorer,Learned,activation,all,73,54,19,17,0.69863,0.674851,0.023779,0.574185,0.783776,0.666667,computed
+0.98,3,hold-out,learned restorer,Learned,activation,positive,0,0,0,0,,,,,,,none
+0.95,3,hold-out,learned restorer,Learned,activation,positive,54,54,0,17,0.592593,0.560447,0.032145,0.421666,0.707706,0.664467,computed
+0.98,3,hold-out,learned restorer,Learned,activation,clean,19,0,19,0,1.0,1.0,0.0,,,,no variation
+0.95,3,hold-out,learned restorer,Learned,activation,clean,19,0,19,0,1.0,1.0,0.0,,,,no variation
+0.98,3,hold-out,"selected portfolio rule, accepted cases",All-action policy,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,3,hold-out,"selected portfolio rule, accepted cases",All-action policy,evidence loss,positive,6,6,0,0,1.0,1.0,0.0,,,,no variation
+0.98,3,hold-out,"selected portfolio rule, accepted cases",All-action policy,activation,all,8,0,8,0,1.0,1.0,0.0,,,,no variation
+0.95,3,hold-out,"selected portfolio rule, accepted cases",All-action policy,activation,all,14,6,8,0,1.0,1.0,0.0,,,,no variation
+0.98,3,hold-out,"selected portfolio rule, accepted cases",All-action policy,activation,positive,0,0,0,0,,,,,,,none
+0.95,3,hold-out,"selected portfolio rule, accepted cases",All-action policy,activation,positive,6,6,0,0,1.0,1.0,0.0,,,,no variation
+0.98,3,hold-out,"selected portfolio rule, accepted cases",All-action policy,activation,clean,8,0,8,0,1.0,1.0,0.0,,,,no variation
+0.95,3,hold-out,"selected portfolio rule, accepted cases",All-action policy,activation,clean,8,0,8,0,1.0,1.0,0.0,,,,no variation
+0.98,3,test,acquired image,Acquired image,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,3,test,acquired image,Acquired image,evidence loss,positive,79,79,0,37,0.518089,0.495618,0.02247,0.373568,0.613753,0.720856,computed
+0.98,3,test,acquired image,Acquired image,activation,all,13,0,13,0,1.0,1.0,0.0,,,,no variation
+0.95,3,test,acquired image,Acquired image,activation,all,94,79,15,0,1.0,1.0,0.0,,,,no variation
+0.98,3,test,acquired image,Acquired image,activation,positive,0,0,0,0,,,,,,,none
+0.95,3,test,acquired image,Acquired image,activation,positive,79,79,0,0,1.0,1.0,0.0,,,,no variation
+0.98,3,test,acquired image,Acquired image,activation,clean,13,0,13,0,1.0,1.0,0.0,,,,no variation
+0.95,3,test,acquired image,Acquired image,activation,clean,15,0,15,0,1.0,1.0,0.0,,,,no variation
+0.98,3,test,learned restorer,Learned,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,3,test,learned restorer,Learned,evidence loss,positive,79,79,0,22,0.844803,0.592989,0.251813,0.500095,0.699605,0.0002,computed
+0.98,3,test,learned restorer,Learned,activation,all,13,0,13,0,1.0,1.0,0.0,,,,no variation
+0.95,3,test,learned restorer,Learned,activation,all,94,79,15,16,0.829787,0.725041,0.104746,0.660925,0.796759,0.002799,computed
+0.98,3,test,learned restorer,Learned,activation,positive,0,0,0,0,,,,,,,none
+0.95,3,test,learned restorer,Learned,activation,positive,79,79,0,16,0.797468,0.672833,0.124635,0.598192,0.759244,0.003599,computed
+0.98,3,test,learned restorer,Learned,activation,clean,13,0,13,0,1.0,1.0,0.0,,,,no variation
+0.95,3,test,learned restorer,Learned,activation,clean,15,0,15,0,1.0,1.0,0.0,,,,no variation
+0.98,3,test,"selected portfolio rule, accepted cases",All-action policy,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,3,test,"selected portfolio rule, accepted cases",All-action policy,evidence loss,positive,24,24,0,1,0.916667,0.916667,0.0,0.854167,0.947917,1.0,computed
+0.98,3,test,"selected portfolio rule, accepted cases",All-action policy,activation,all,8,0,8,0,1.0,1.0,0.0,,,,no variation
+0.95,3,test,"selected portfolio rule, accepted cases",All-action policy,activation,all,33,24,9,0,1.0,1.0,0.0,,,,no variation
+0.98,3,test,"selected portfolio rule, accepted cases",All-action policy,activation,positive,0,0,0,0,,,,,,,none
+0.95,3,test,"selected portfolio rule, accepted cases",All-action policy,activation,positive,24,24,0,0,1.0,1.0,0.0,,,,no variation
+0.98,3,test,"selected portfolio rule, accepted cases",All-action policy,activation,clean,8,0,8,0,1.0,1.0,0.0,,,,no variation
+0.95,3,test,"selected portfolio rule, accepted cases",All-action policy,activation,clean,9,0,9,0,1.0,1.0,0.0,,,,no variation
+0.98,3,three roles together,acquired image,Acquired image,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,3,three roles together,acquired image,Acquired image,evidence loss,positive,153,153,0,71,0.464125,0.493967,-0.029841,0.406593,0.584452,0.517696,computed
+0.98,3,three roles together,acquired image,Acquired image,activation,all,34,0,34,0,1.0,1.0,0.0,,,,no variation
+0.95,3,three roles together,acquired image,Acquired image,activation,all,190,153,37,0,1.0,1.0,0.0,,,,no variation
+0.98,3,three roles together,acquired image,Acquired image,activation,positive,0,0,0,0,,,,,,,none
+0.95,3,three roles together,acquired image,Acquired image,activation,positive,153,153,0,0,1.0,1.0,0.0,,,,no variation
+0.98,3,three roles together,acquired image,Acquired image,activation,clean,34,0,34,0,1.0,1.0,0.0,,,,no variation
+0.95,3,three roles together,acquired image,Acquired image,activation,clean,37,0,37,0,1.0,1.0,0.0,,,,no variation
+0.98,3,three roles together,learned restorer,Learned,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,3,three roles together,learned restorer,Learned,evidence loss,positive,153,153,0,37,0.852514,0.629723,0.222791,0.566139,0.698429,0.0002,computed
+0.98,3,three roles together,learned restorer,Learned,activation,all,34,0,34,0,1.0,1.0,0.0,,,,no variation
+0.95,3,three roles together,learned restorer,Learned,activation,all,190,153,37,35,0.773684,0.719097,0.054587,0.667097,0.77513,0.046991,computed
+0.98,3,three roles together,learned restorer,Learned,activation,positive,0,0,0,0,,,,,,,none
+0.95,3,three roles together,learned restorer,Learned,activation,positive,153,153,0,35,0.718954,0.651167,0.067787,0.587386,0.718722,0.041992,computed
+0.98,3,three roles together,learned restorer,Learned,activation,clean,34,0,34,0,1.0,1.0,0.0,,,,no variation
+0.95,3,three roles together,learned restorer,Learned,activation,clean,37,0,37,0,1.0,1.0,0.0,,,,no variation
+0.98,3,three roles together,"selected portfolio rule, accepted cases",All-action policy,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,3,three roles together,"selected portfolio rule, accepted cases",All-action policy,evidence loss,positive,34,34,0,1,0.941176,0.941176,-0.0,0.897059,0.963235,1.0,computed
+0.98,3,three roles together,"selected portfolio rule, accepted cases",All-action policy,activation,all,16,0,16,0,1.0,1.0,0.0,,,,no variation
+0.95,3,three roles together,"selected portfolio rule, accepted cases",All-action policy,activation,all,53,34,19,0,1.0,1.0,0.0,,,,no variation
+0.98,3,three roles together,"selected portfolio rule, accepted cases",All-action policy,activation,positive,0,0,0,0,,,,,,,none
+0.95,3,three roles together,"selected portfolio rule, accepted cases",All-action policy,activation,positive,34,34,0,0,1.0,1.0,0.0,,,,no variation
+0.98,3,three roles together,"selected portfolio rule, accepted cases",All-action policy,activation,clean,16,0,16,0,1.0,1.0,0.0,,,,no variation
+0.95,3,three roles together,"selected portfolio rule, accepted cases",All-action policy,activation,clean,19,0,19,0,1.0,1.0,0.0,,,,no variation
+0.98,4,tuning,acquired image,Acquired image,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,4,tuning,acquired image,Acquired image,evidence loss,positive,20,20,0,12,0.435952,0.494737,-0.058784,0.284286,0.730714,0.626475,computed
+0.98,4,tuning,acquired image,Acquired image,activation,all,2,0,2,0,1.0,1.0,0.0,,,,no variation
+0.95,4,tuning,acquired image,Acquired image,activation,all,23,20,3,0,1.0,1.0,0.0,,,,no variation
+0.98,4,tuning,acquired image,Acquired image,activation,positive,0,0,0,0,,,,,,,none
+0.95,4,tuning,acquired image,Acquired image,activation,positive,20,20,0,0,1.0,1.0,0.0,,,,no variation
+0.98,4,tuning,acquired image,Acquired image,activation,clean,2,0,2,0,1.0,1.0,0.0,,,,no variation
+0.95,4,tuning,acquired image,Acquired image,activation,clean,3,0,3,0,1.0,1.0,0.0,,,,no variation
+0.98,4,tuning,learned restorer,Learned,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,4,tuning,learned restorer,Learned,evidence loss,positive,20,20,0,7,0.651905,0.521053,0.130852,0.32881,0.734762,0.226155,computed
+0.98,4,tuning,learned restorer,Learned,activation,all,2,0,2,0,1.0,1.0,0.0,,,,no variation
+0.95,4,tuning,learned restorer,Learned,activation,all,23,20,3,0,1.0,1.0,0.0,,,,no variation
+0.98,4,tuning,learned restorer,Learned,activation,positive,0,0,0,0,,,,,,,none
+0.95,4,tuning,learned restorer,Learned,activation,positive,20,20,0,0,1.0,1.0,0.0,,,,no variation
+0.98,4,tuning,learned restorer,Learned,activation,clean,2,0,2,0,1.0,1.0,0.0,,,,no variation
+0.95,4,tuning,learned restorer,Learned,activation,clean,3,0,3,0,1.0,1.0,0.0,,,,no variation
+0.98,4,tuning,"selected portfolio rule, accepted cases",All-action policy,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,4,tuning,"selected portfolio rule, accepted cases",All-action policy,evidence loss,positive,8,8,0,0,1.0,1.0,0.0,,,,no variation
+0.98,4,tuning,"selected portfolio rule, accepted cases",All-action policy,activation,all,0,0,0,0,,,,,,,none
+0.95,4,tuning,"selected portfolio rule, accepted cases",All-action policy,activation,all,10,8,2,0,1.0,1.0,0.0,,,,no variation
+0.98,4,tuning,"selected portfolio rule, accepted cases",All-action policy,activation,positive,0,0,0,0,,,,,,,none
+0.95,4,tuning,"selected portfolio rule, accepted cases",All-action policy,activation,positive,8,8,0,0,1.0,1.0,0.0,,,,no variation
+0.98,4,tuning,"selected portfolio rule, accepted cases",All-action policy,activation,clean,0,0,0,0,,,,,,,none
+0.95,4,tuning,"selected portfolio rule, accepted cases",All-action policy,activation,clean,2,0,2,0,1.0,1.0,0.0,,,,no variation
+0.98,4,hold-out,acquired image,Acquired image,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,4,hold-out,acquired image,Acquired image,evidence loss,positive,54,54,0,34,0.590278,0.524808,0.06547,0.372949,0.682354,0.410318,computed
+0.98,4,hold-out,acquired image,Acquired image,activation,all,19,0,19,0,1.0,1.0,0.0,,,,no variation
+0.95,4,hold-out,acquired image,Acquired image,activation,all,73,54,19,0,1.0,1.0,0.0,,,,no variation
+0.98,4,hold-out,acquired image,Acquired image,activation,positive,0,0,0,0,,,,,,,none
+0.95,4,hold-out,acquired image,Acquired image,activation,positive,54,54,0,0,1.0,1.0,0.0,,,,no variation
+0.98,4,hold-out,acquired image,Acquired image,activation,clean,19,0,19,0,1.0,1.0,0.0,,,,no variation
+0.95,4,hold-out,acquired image,Acquired image,activation,clean,19,0,19,0,1.0,1.0,0.0,,,,no variation
+0.98,4,hold-out,learned restorer,Learned,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,4,hold-out,learned restorer,Learned,evidence loss,positive,54,54,0,13,0.805556,0.627533,0.178022,0.518011,0.761984,0.005999,computed
+0.98,4,hold-out,learned restorer,Learned,activation,all,19,0,19,0,1.0,1.0,0.0,,,,no variation
+0.95,4,hold-out,learned restorer,Learned,activation,all,73,54,19,6,0.890411,0.851124,0.039287,0.810209,0.904114,0.162368,computed
+0.98,4,hold-out,learned restorer,Learned,activation,positive,0,0,0,0,,,,,,,none
+0.95,4,hold-out,learned restorer,Learned,activation,positive,54,54,0,6,0.851852,0.798742,0.05311,0.743408,0.870635,0.170766,computed
+0.98,4,hold-out,learned restorer,Learned,activation,clean,19,0,19,0,1.0,1.0,0.0,,,,no variation
+0.95,4,hold-out,learned restorer,Learned,activation,clean,19,0,19,0,1.0,1.0,0.0,,,,no variation
+0.98,4,hold-out,"selected portfolio rule, accepted cases",All-action policy,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,4,hold-out,"selected portfolio rule, accepted cases",All-action policy,evidence loss,positive,13,13,0,4,0.846154,0.538462,0.307692,0.384615,0.846154,0.04919,computed
+0.98,4,hold-out,"selected portfolio rule, accepted cases",All-action policy,activation,all,11,0,11,0,1.0,1.0,0.0,,,,no variation
+0.95,4,hold-out,"selected portfolio rule, accepted cases",All-action policy,activation,all,24,13,11,0,1.0,1.0,0.0,,,,no variation
+0.98,4,hold-out,"selected portfolio rule, accepted cases",All-action policy,activation,positive,0,0,0,0,,,,,,,none
+0.95,4,hold-out,"selected portfolio rule, accepted cases",All-action policy,activation,positive,13,13,0,0,1.0,1.0,0.0,,,,no variation
+0.98,4,hold-out,"selected portfolio rule, accepted cases",All-action policy,activation,clean,11,0,11,0,1.0,1.0,0.0,,,,no variation
+0.95,4,hold-out,"selected portfolio rule, accepted cases",All-action policy,activation,clean,11,0,11,0,1.0,1.0,0.0,,,,no variation
+0.98,4,test,acquired image,Acquired image,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,4,test,acquired image,Acquired image,evidence loss,positive,79,79,0,45,0.573851,0.503408,0.070443,0.386238,0.622392,0.24955,computed
+0.98,4,test,acquired image,Acquired image,activation,all,13,0,13,0,1.0,1.0,0.0,,,,no variation
+0.95,4,test,acquired image,Acquired image,activation,all,94,79,15,1,0.978723,0.978723,-0.0,0.968085,0.987234,1.0,computed
+0.98,4,test,acquired image,Acquired image,activation,positive,0,0,0,0,,,,,,,none
+0.95,4,test,acquired image,Acquired image,activation,positive,79,79,0,1,0.974684,0.974684,0.0,0.962025,0.985031,1.0,computed
+0.98,4,test,acquired image,Acquired image,activation,clean,13,0,13,0,1.0,1.0,0.0,,,,no variation
+0.95,4,test,acquired image,Acquired image,activation,clean,15,0,15,0,1.0,1.0,0.0,,,,no variation
+0.98,4,test,learned restorer,Learned,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,4,test,learned restorer,Learned,evidence loss,positive,79,79,0,31,0.698067,0.51704,0.181027,0.40525,0.631899,0.0014,computed
+0.98,4,test,learned restorer,Learned,activation,all,13,0,13,0,1.0,1.0,0.0,,,,no variation
+0.95,4,test,learned restorer,Learned,activation,all,94,79,15,9,0.893617,0.828151,0.065466,0.788877,0.879809,0.009198,computed
+0.98,4,test,learned restorer,Learned,activation,positive,0,0,0,0,,,,,,,none
+0.95,4,test,learned restorer,Learned,activation,positive,79,79,0,9,0.873418,0.795521,0.077897,0.750132,0.856899,0.010398,computed
+0.98,4,test,learned restorer,Learned,activation,clean,13,0,13,0,1.0,1.0,0.0,,,,no variation
+0.95,4,test,learned restorer,Learned,activation,clean,15,0,15,0,1.0,1.0,0.0,,,,no variation
+0.98,4,test,"selected portfolio rule, accepted cases",All-action policy,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,4,test,"selected portfolio rule, accepted cases",All-action policy,evidence loss,positive,34,34,0,4,0.840196,0.786096,0.0541,0.718382,0.897059,0.181364,computed
+0.98,4,test,"selected portfolio rule, accepted cases",All-action policy,activation,all,9,0,9,0,1.0,1.0,0.0,,,,no variation
+0.95,4,test,"selected portfolio rule, accepted cases",All-action policy,activation,all,45,34,11,0,1.0,1.0,0.0,,,,no variation
+0.98,4,test,"selected portfolio rule, accepted cases",All-action policy,activation,positive,0,0,0,0,,,,,,,none
+0.95,4,test,"selected portfolio rule, accepted cases",All-action policy,activation,positive,34,34,0,0,1.0,1.0,0.0,,,,no variation
+0.98,4,test,"selected portfolio rule, accepted cases",All-action policy,activation,clean,9,0,9,0,1.0,1.0,0.0,,,,no variation
+0.95,4,test,"selected portfolio rule, accepted cases",All-action policy,activation,clean,11,0,11,0,1.0,1.0,0.0,,,,no variation
+0.98,4,three roles together,acquired image,Acquired image,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,4,three roles together,acquired image,Acquired image,evidence loss,positive,153,153,0,91,0.561622,0.509827,0.051795,0.423232,0.600586,0.245351,computed
+0.98,4,three roles together,acquired image,Acquired image,activation,all,34,0,34,0,1.0,1.0,0.0,,,,no variation
+0.95,4,three roles together,acquired image,Acquired image,activation,all,190,153,37,1,0.989474,0.989474,-0.0,0.984211,0.993684,1.0,computed
+0.98,4,three roles together,acquired image,Acquired image,activation,positive,0,0,0,0,,,,,,,none
+0.95,4,three roles together,acquired image,Acquired image,activation,positive,153,153,0,1,0.986928,0.986928,0.0,0.980392,0.992157,1.0,computed
+0.98,4,three roles together,acquired image,Acquired image,activation,clean,34,0,34,0,1.0,1.0,0.0,,,,no variation
+0.95,4,three roles together,acquired image,Acquired image,activation,clean,37,0,37,0,1.0,1.0,0.0,,,,no variation
+0.98,4,three roles together,learned restorer,Learned,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,4,three roles together,learned restorer,Learned,evidence loss,positive,153,153,0,51,0.72997,0.556562,0.173408,0.477784,0.639028,0.0002,computed
+0.98,4,three roles together,learned restorer,Learned,activation,all,34,0,34,0,1.0,1.0,0.0,,,,no variation
+0.95,4,three roles together,learned restorer,Learned,activation,all,190,153,37,15,0.905263,0.85778,0.047483,0.832856,0.890453,0.004399,computed
+0.98,4,three roles together,learned restorer,Learned,activation,positive,0,0,0,0,,,,,,,none
+0.95,4,three roles together,learned restorer,Learned,activation,positive,153,153,0,15,0.882353,0.823387,0.058966,0.792191,0.864853,0.004999,computed
+0.98,4,three roles together,learned restorer,Learned,activation,clean,34,0,34,0,1.0,1.0,0.0,,,,no variation
+0.95,4,three roles together,learned restorer,Learned,activation,clean,37,0,37,0,1.0,1.0,0.0,,,,no variation
+0.98,4,three roles together,"selected portfolio rule, accepted cases",All-action policy,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,4,three roles together,"selected portfolio rule, accepted cases",All-action policy,evidence loss,positive,55,55,0,8,0.864848,0.758678,0.106171,0.687413,0.861386,0.019596,computed
+0.98,4,three roles together,"selected portfolio rule, accepted cases",All-action policy,activation,all,20,0,20,0,1.0,1.0,0.0,,,,no variation
+0.95,4,three roles together,"selected portfolio rule, accepted cases",All-action policy,activation,all,79,55,24,0,1.0,1.0,0.0,,,,no variation
+0.98,4,three roles together,"selected portfolio rule, accepted cases",All-action policy,activation,positive,0,0,0,0,,,,,,,none
+0.95,4,three roles together,"selected portfolio rule, accepted cases",All-action policy,activation,positive,55,55,0,0,1.0,1.0,0.0,,,,no variation
+0.98,4,three roles together,"selected portfolio rule, accepted cases",All-action policy,activation,clean,20,0,20,0,1.0,1.0,0.0,,,,no variation
+0.95,4,three roles together,"selected portfolio rule, accepted cases",All-action policy,activation,clean,24,0,24,0,1.0,1.0,0.0,,,,no variation
+0.98,5,tuning,acquired image,Acquired image,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,5,tuning,acquired image,Acquired image,evidence loss,positive,20,20,0,13,0.535952,0.521053,0.0149,0.326905,0.749524,0.894821,computed
+0.98,5,tuning,acquired image,Acquired image,activation,all,2,0,2,0,1.0,1.0,0.0,,,,no variation
+0.95,5,tuning,acquired image,Acquired image,activation,all,23,20,3,0,1.0,1.0,0.0,,,,no variation
+0.98,5,tuning,acquired image,Acquired image,activation,positive,0,0,0,0,,,,,,,none
+0.95,5,tuning,acquired image,Acquired image,activation,positive,20,20,0,0,1.0,1.0,0.0,,,,no variation
+0.98,5,tuning,acquired image,Acquired image,activation,clean,2,0,2,0,1.0,1.0,0.0,,,,no variation
+0.95,5,tuning,acquired image,Acquired image,activation,clean,3,0,3,0,1.0,1.0,0.0,,,,no variation
+0.98,5,tuning,learned restorer,Learned,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,5,tuning,learned restorer,Learned,evidence loss,positive,20,20,0,5,0.734762,0.605263,0.129499,0.45381,0.805238,0.137972,computed
+0.98,5,tuning,learned restorer,Learned,activation,all,2,0,2,0,1.0,1.0,0.0,,,,no variation
+0.95,5,tuning,learned restorer,Learned,activation,all,23,20,3,5,0.826087,0.656751,0.169336,0.525052,0.826087,0.029594,computed
+0.98,5,tuning,learned restorer,Learned,activation,positive,0,0,0,0,,,,,,,none
+0.95,5,tuning,learned restorer,Learned,activation,positive,20,20,0,5,0.8,0.605263,0.194737,0.45381,0.806208,0.033993,computed
+0.98,5,tuning,learned restorer,Learned,activation,clean,2,0,2,0,1.0,1.0,0.0,,,,no variation
+0.95,5,tuning,learned restorer,Learned,activation,clean,3,0,3,0,1.0,1.0,0.0,,,,no variation
+0.98,5,tuning,"selected portfolio rule, accepted cases",Sharpened bicubic,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,5,tuning,"selected portfolio rule, accepted cases",Sharpened bicubic,evidence loss,positive,4,4,0,0,1.0,1.0,0.0,,,,no variation
+0.98,5,tuning,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,all,0,0,0,0,,,,,,,none
+0.95,5,tuning,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,all,6,4,2,0,1.0,1.0,0.0,,,,no variation
+0.98,5,tuning,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,positive,0,0,0,0,,,,,,,none
+0.95,5,tuning,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,positive,4,4,0,0,1.0,1.0,0.0,,,,no variation
+0.98,5,tuning,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,clean,0,0,0,0,,,,,,,none
+0.95,5,tuning,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,clean,2,0,2,0,1.0,1.0,0.0,,,,no variation
+0.98,5,hold-out,acquired image,Acquired image,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,5,hold-out,acquired image,Acquired image,evidence loss,positive,54,54,0,30,0.574074,0.496855,0.077219,0.3333,0.666188,0.356529,computed
+0.98,5,hold-out,acquired image,Acquired image,activation,all,19,0,19,0,1.0,1.0,0.0,,,,no variation
+0.95,5,hold-out,acquired image,Acquired image,activation,all,73,54,19,0,1.0,1.0,0.0,,,,no variation
+0.98,5,hold-out,acquired image,Acquired image,activation,positive,0,0,0,0,,,,,,,none
+0.95,5,hold-out,acquired image,Acquired image,activation,positive,54,54,0,0,1.0,1.0,0.0,,,,no variation
+0.98,5,hold-out,acquired image,Acquired image,activation,clean,19,0,19,0,1.0,1.0,0.0,,,,no variation
+0.95,5,hold-out,acquired image,Acquired image,activation,clean,19,0,19,0,1.0,1.0,0.0,,,,no variation
+0.98,5,hold-out,learned restorer,Learned,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,5,hold-out,learned restorer,Learned,evidence loss,positive,54,54,0,10,0.907407,0.692523,0.214885,0.611111,0.800926,0.0002,computed
+0.98,5,hold-out,learned restorer,Learned,activation,all,19,0,19,0,1.0,1.0,0.0,,,,no variation
+0.95,5,hold-out,learned restorer,Learned,activation,all,73,54,19,30,0.890411,0.627811,0.2626,0.503271,0.751137,0.0002,computed
+0.98,5,hold-out,learned restorer,Learned,activation,positive,0,0,0,0,,,,,,,none
+0.95,5,hold-out,learned restorer,Learned,activation,positive,54,54,0,30,0.851852,0.496855,0.354997,0.337255,0.662572,0.0002,computed
+0.98,5,hold-out,learned restorer,Learned,activation,clean,19,0,19,0,1.0,1.0,0.0,,,,no variation
+0.95,5,hold-out,learned restorer,Learned,activation,clean,19,0,19,0,1.0,1.0,0.0,,,,no variation
+0.98,5,hold-out,"selected portfolio rule, accepted cases",Sharpened bicubic,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,5,hold-out,"selected portfolio rule, accepted cases",Sharpened bicubic,evidence loss,positive,4,4,0,0,1.0,1.0,0.0,,,,no variation
+0.98,5,hold-out,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,all,8,0,8,0,1.0,1.0,0.0,,,,no variation
+0.95,5,hold-out,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,all,12,4,8,0,1.0,1.0,0.0,,,,no variation
+0.98,5,hold-out,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,positive,0,0,0,0,,,,,,,none
+0.95,5,hold-out,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,positive,4,4,0,0,1.0,1.0,0.0,,,,no variation
+0.98,5,hold-out,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,clean,8,0,8,0,1.0,1.0,0.0,,,,no variation
+0.95,5,hold-out,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,clean,8,0,8,0,1.0,1.0,0.0,,,,no variation
+0.98,5,test,acquired image,Acquired image,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,5,test,acquired image,Acquired image,evidence loss,positive,79,79,0,43,0.573851,0.497566,0.076285,0.375345,0.618407,0.210958,computed
+0.98,5,test,acquired image,Acquired image,activation,all,13,0,13,0,1.0,1.0,0.0,,,,no variation
+0.95,5,test,acquired image,Acquired image,activation,all,94,79,15,1,0.978723,0.978723,-0.0,0.968085,0.98742,1.0,computed
+0.98,5,test,acquired image,Acquired image,activation,positive,0,0,0,0,,,,,,,none
+0.95,5,test,acquired image,Acquired image,activation,positive,79,79,0,1,0.974684,0.974684,0.0,0.962025,0.98481,1.0,computed
+0.98,5,test,acquired image,Acquired image,activation,clean,13,0,13,0,1.0,1.0,0.0,,,,no variation
+0.95,5,test,acquired image,Acquired image,activation,clean,15,0,15,0,1.0,1.0,0.0,,,,no variation
+0.98,5,test,learned restorer,Learned,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,5,test,learned restorer,Learned,evidence loss,positive,79,79,0,21,0.838505,0.604674,0.233831,0.512443,0.703578,0.0002,computed
+0.98,5,test,learned restorer,Learned,activation,all,13,0,13,0,1.0,1.0,0.0,,,,no variation
+0.95,5,test,learned restorer,Learned,activation,all,94,79,15,34,0.87234,0.582651,0.289689,0.481853,0.686772,0.0002,computed
+0.98,5,test,learned restorer,Learned,activation,positive,0,0,0,0,,,,,,,none
+0.95,5,test,learned restorer,Learned,activation,positive,79,79,0,34,0.848101,0.503408,0.344693,0.384667,0.62172,0.0002,computed
+0.98,5,test,learned restorer,Learned,activation,clean,13,0,13,0,1.0,1.0,0.0,,,,no variation
+0.95,5,test,learned restorer,Learned,activation,clean,15,0,15,0,1.0,1.0,0.0,,,,no variation
+0.98,5,test,"selected portfolio rule, accepted cases",Sharpened bicubic,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,5,test,"selected portfolio rule, accepted cases",Sharpened bicubic,evidence loss,positive,24,24,0,0,1.0,1.0,0.0,,,,no variation
+0.98,5,test,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,all,8,0,8,0,1.0,1.0,0.0,,,,no variation
+0.95,5,test,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,all,33,24,9,0,1.0,1.0,0.0,,,,no variation
+0.98,5,test,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,positive,0,0,0,0,,,,,,,none
+0.95,5,test,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,positive,24,24,0,0,1.0,1.0,0.0,,,,no variation
+0.98,5,test,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,clean,8,0,8,0,1.0,1.0,0.0,,,,no variation
+0.95,5,test,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,clean,9,0,9,0,1.0,1.0,0.0,,,,no variation
+0.98,5,three roles together,acquired image,Acquired image,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,5,three roles together,acquired image,Acquired image,evidence loss,positive,153,153,0,86,0.568975,0.500385,0.06859,0.4086,0.592374,0.138972,computed
+0.98,5,three roles together,acquired image,Acquired image,activation,all,34,0,34,0,1.0,1.0,0.0,,,,no variation
+0.95,5,three roles together,acquired image,Acquired image,activation,all,190,153,37,1,0.989474,0.989474,-0.0,0.984211,0.993776,1.0,computed
+0.98,5,three roles together,acquired image,Acquired image,activation,positive,0,0,0,0,,,,,,,none
+0.95,5,three roles together,acquired image,Acquired image,activation,positive,153,153,0,1,0.986928,0.986928,0.0,0.980392,0.992271,1.0,computed
+0.98,5,three roles together,acquired image,Acquired image,activation,clean,34,0,34,0,1.0,1.0,0.0,,,,no variation
+0.95,5,three roles together,acquired image,Acquired image,activation,clean,37,0,37,0,1.0,1.0,0.0,,,,no variation
+0.98,5,three roles together,learned restorer,Learned,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,5,three roles together,learned restorer,Learned,evidence loss,positive,153,153,0,36,0.849262,0.635756,0.213506,0.573037,0.702286,0.0002,computed
+0.98,5,three roles together,learned restorer,Learned,activation,all,34,0,34,0,1.0,1.0,0.0,,,,no variation
+0.95,5,three roles together,learned restorer,Learned,activation,all,190,153,37,69,0.873684,0.608972,0.264712,0.539167,0.679112,0.0002,computed
+0.98,5,three roles together,learned restorer,Learned,activation,positive,0,0,0,0,,,,,,,none
+0.95,5,three roles together,learned restorer,Learned,activation,positive,153,153,0,69,0.843137,0.51441,0.328728,0.425785,0.605463,0.0002,computed
+0.98,5,three roles together,learned restorer,Learned,activation,clean,34,0,34,0,1.0,1.0,0.0,,,,no variation
+0.95,5,three roles together,learned restorer,Learned,activation,clean,37,0,37,0,1.0,1.0,0.0,,,,no variation
+0.98,5,three roles together,"selected portfolio rule, accepted cases",Sharpened bicubic,evidence loss,positive,0,0,0,0,,,,,,,none
+0.95,5,three roles together,"selected portfolio rule, accepted cases",Sharpened bicubic,evidence loss,positive,32,32,0,0,1.0,1.0,0.0,,,,no variation
+0.98,5,three roles together,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,all,16,0,16,0,1.0,1.0,0.0,,,,no variation
+0.95,5,three roles together,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,all,51,32,19,0,1.0,1.0,0.0,,,,no variation
+0.98,5,three roles together,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,positive,0,0,0,0,,,,,,,none
+0.95,5,three roles together,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,positive,32,32,0,0,1.0,1.0,0.0,,,,no variation
+0.98,5,three roles together,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,clean,16,0,16,0,1.0,1.0,0.0,,,,no variation
+0.95,5,three roles together,"selected portfolio rule, accepted cases",Sharpened bicubic,activation,clean,19,0,19,0,1.0,1.0,0.0,,,,no variation

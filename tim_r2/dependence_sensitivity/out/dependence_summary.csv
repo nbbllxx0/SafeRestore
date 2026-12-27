@@ -1,0 +1,193 @@
+measure,threshold,role,rule,endpoint,images,support_by_repetition,informative,incidents,repetitions_with_variation,excess_over_shuffle_min,excess_over_shuffle_max,above_shuffle_range,below_shuffle_range,p_below_0.05_excess_positive,p_below_0.05_excess_negative,smallest_p
+groups,0.98,tuning,acquired image,evidence loss,positive,none; none; none; none; none,0-0,0-0,0,,,0,0,0,0,
+groups,0.95,tuning,acquired image,evidence loss,positive,few groups; few groups; few groups; few groups; few groups,2-2,19-33,5,-0.02,0.01,0,0,0,0,0.4239
+groups,0.98,tuning,acquired image,activation,all,no variation; no variation; no variation; no variation; no variation,1-1,0-0,0,,,0,0,0,0,
+groups,0.95,tuning,acquired image,activation,all,no variation; no variation; no variation; few groups; no variation,3-3,0-1,1,0.008,0.008,0,0,0,0,1.0
+groups,0.98,tuning,acquired image,activation,positive,none; none; none; none; none,0-0,0-0,0,,,0,0,0,0,
+groups,0.95,tuning,acquired image,activation,positive,no variation; no variation; no variation; few groups; no variation,2-2,0-1,1,0.011,0.011,0,0,0,0,1.0
+groups,0.98,tuning,acquired image,activation,clean,no variation; no variation; no variation; no variation; no variation,1-1,0-0,0,,,0,0,0,0,
+groups,0.95,tuning,acquired image,activation,clean,no variation; no variation; no variation; no variation; no variation,1-1,0-0,0,,,0,0,0,0,
+groups,0.98,tuning,learned restorer,evidence loss,positive,none; none; none; none; none,0-0,0-0,0,,,0,0,0,0,
+groups,0.95,tuning,learned restorer,evidence loss,positive,few groups; few groups; few groups; few groups; few groups,2-2,2-8,5,-0.052,-0.032,0,0,0,0,0.0716
+groups,0.98,tuning,learned restorer,activation,all,no variation; no variation; no variation; no variation; no variation,1-1,0-0,0,,,0,0,0,0,
+groups,0.95,tuning,learned restorer,activation,all,few groups; few groups; few groups; few groups; few groups,3-3,5-33,5,0.038,0.241,3,0,3,0,0.0002
+groups,0.98,tuning,learned restorer,activation,positive,none; none; none; none; none,0-0,0-0,0,,,0,0,0,0,
+groups,0.95,tuning,learned restorer,activation,positive,few groups; few groups; few groups; few groups; few groups,2-2,5-33,5,0.057,0.362,3,0,3,0,0.0002
+groups,0.98,tuning,learned restorer,activation,clean,no variation; no variation; no variation; no variation; no variation,1-1,0-0,0,,,0,0,0,0,
+groups,0.95,tuning,learned restorer,activation,clean,no variation; no variation; no variation; no variation; no variation,1-1,0-0,0,,,0,0,0,0,
+groups,0.98,tuning,"selected portfolio rule, accepted cases",evidence loss,positive,none; none; none; none; none,0-0,0-0,0,,,0,0,0,0,
+groups,0.95,tuning,"selected portfolio rule, accepted cases",evidence loss,positive,no variation; no variation; no variation; few groups; few groups,2-2,0-1,2,0.021,0.036,0,0,0,0,1.0
+groups,0.98,tuning,"selected portfolio rule, accepted cases",activation,all,no variation; no variation; no variation; no variation; no variation,1-1,0-0,0,,,0,0,0,0,
+groups,0.95,tuning,"selected portfolio rule, accepted cases",activation,all,no variation; no variation; no variation; few groups; no variation,3-3,0-1,1,0.014,0.014,0,0,0,0,1.0
+groups,0.98,tuning,"selected portfolio rule, accepted cases",activation,positive,none; none; none; none; none,0-0,0-0,0,,,0,0,0,0,
+groups,0.95,tuning,"selected portfolio rule, accepted cases",activation,positive,no variation; no variation; no variation; few groups; no variation,2-2,0-1,1,0.021,0.021,0,0,0,0,1.0
+groups,0.98,tuning,"selected portfolio rule, accepted cases",activation,clean,no variation; no variation; no variation; no variation; no variation,1-1,0-0,0,,,0,0,0,0,
+groups,0.95,tuning,"selected portfolio rule, accepted cases",activation,clean,no variation; no variation; no variation; no variation; no variation,1-1,0-0,0,,,0,0,0,0,
+groups,0.98,hold-out,acquired image,evidence loss,positive,none; none; none; none; none,0-0,0-0,0,,,0,0,0,0,
+groups,0.95,hold-out,acquired image,evidence loss,positive,few groups; few groups; few groups; few groups; few groups,4-4,66-84,5,-0.252,-0.009,0,0,0,0,0.2304
+groups,0.98,hold-out,acquired image,activation,all,no variation; no variation; no variation; no variation; no variation,1-1,0-0,0,,,0,0,0,0,
+groups,0.95,hold-out,acquired image,activation,all,no variation; no variation; no variation; no variation; no variation,5-5,0-0,0,,,0,0,0,0,
+groups,0.98,hold-out,acquired image,activation,positive,none; none; none; none; none,0-0,0-0,0,,,0,0,0,0,
+groups,0.95,hold-out,acquired image,activation,positive,no variation; no variation; no variation; no variation; no variation,4-4,0-0,0,,,0,0,0,0,
+groups,0.98,hold-out,acquired image,activation,clean,no variation; no variation; no variation; no variation; no variation,1-1,0-0,0,,,0,0,0,0,
+groups,0.95,hold-out,acquired image,activation,clean,no variation; no variation; no variation; no variation; no variation,1-1,0-0,0,,,0,0,0,0,
+groups,0.98,hold-out,learned restorer,evidence loss,positive,none; none; none; none; none,0-0,0-0,0,,,0,0,0,0,
+groups,0.95,hold-out,learned restorer,evidence loss,positive,few groups; few groups; few groups; few groups; few groups,4-4,7-20,5,-0.011,0.131,0,0,0,0,0.4583
+groups,0.98,hold-out,learned restorer,activation,all,no variation; no variation; no variation; no variation; no variation,1-1,0-0,0,,,0,0,0,0,
+groups,0.95,hold-out,learned restorer,activation,all,few groups; few groups; few groups; few groups; few groups,5-5,16-79,5,-0.117,0.294,3,0,2,0,0.0002
+groups,0.98,hold-out,learned restorer,activation,positive,none; none; none; none; none,0-0,0-0,0,,,0,0,0,0,
+groups,0.95,hold-out,learned restorer,activation,positive,few groups; few groups; few groups; few groups; few groups,4-4,16-79,5,-0.146,0.368,4,0,2,0,0.0002
+groups,0.98,hold-out,learned restorer,activation,clean,no variation; no variation; no variation; no variation; no variation,1-1,0-0,0,,,0,0,0,0,
+groups,0.95,hold-out,learned restorer,activation,clean,no variation; no variation; no variation; no variation; no variation,1-1,0-0,0,,,0,0,0,0,
+groups,0.98,hold-out,"selected portfolio rule, accepted cases",evidence loss,positive,none; none; none; none; none,0-0,0-0,0,,,0,0,0,0,
+groups,0.95,hold-out,"selected portfolio rule, accepted cases",evidence loss,positive,few groups; few groups; few groups; few groups; few groups,2-3,1-4,5,-0.278,0.076,0,1,0,1,0.0128
+groups,0.98,hold-out,"selected portfolio rule, accepted cases",activation,all,no variation; no variation; no variation; no variation; no variation,1-1,0-0,0,,,0,0,0,0,
+groups,0.95,hold-out,"selected portfolio rule, accepted cases",activation,all,no variation; no variation; few groups; no variation; no variation,3-4,0-2,1,0.026,0.026,0,0,0,0,1.0
+groups,0.98,hold-out,"selected portfolio rule, accepted cases",activation,positive,none; none; none; none; none,0-0,0-0,0,,,0,0,0,0,
+groups,0.95,hold-out,"selected portfolio rule, accepted cases",activation,positive,no variation; no variation; few groups; no variation; no variation,2-3,0-2,1,0.04,0.04,0,0,0,0,1.0
+groups,0.98,hold-out,"selected portfolio rule, accepted cases",activation,clean,no variation; no variation; no variation; no variation; no variation,1-1,0-0,0,,,0,0,0,0,
+groups,0.95,hold-out,"selected portfolio rule, accepted cases",activation,clean,no variation; no variation; no variation; no variation; no variation,1-1,0-0,0,,,0,0,0,0,
+groups,0.98,test,acquired image,evidence loss,positive,few groups; few groups; few groups; few groups; few groups,1-1,2-3,5,0.0,0.0,0,0,0,0,1.0
+groups,0.95,test,acquired image,evidence loss,positive,few groups; few groups; few groups; few groups; few groups,5-5,76-108,5,0.094,0.304,2,0,1,0,0.02
+groups,0.98,test,acquired image,activation,all,no variation; no variation; no variation; no variation; no variation,2-2,0-0,0,,,0,0,0,0,
+groups,0.95,test,acquired image,activation,all,no variation; no variation; no variation; few groups; few groups,6-6,0-3,2,-0.157,-0.144,0,0,0,1,0.035
+groups,0.98,test,acquired image,activation,positive,no variation; no variation; no variation; no variation; no variation,1-1,0-0,0,,,0,0,0,0,
+groups,0.95,test,acquired image,activation,positive,no variation; no variation; no variation; few groups; few groups,5-5,0-3,2,-0.189,-0.172,0,0,0,1,0.0354
+groups,0.98,test,acquired image,activation,clean,no variation; no variation; no variation; no variation; no variation,1-1,0-0,0,,,0,0,0,0,
+groups,0.95,test,acquired image,activation,clean,no variation; no variation; no variation; no variation; no variation,1-1,0-0,0,,,0,0,0,0,
+groups,0.98,test,learned restorer,evidence loss,positive,few groups; few groups; few groups; no variation; few groups,1-1,2-4,4,0.0,0.0,0,0,0,0,1.0
+groups,0.95,test,learned restorer,evidence loss,positive,few groups; few groups; few groups; few groups; few groups,5-5,7-35,5,0.01,0.206,1,0,0,0,0.1568
+groups,0.98,test,learned restorer,activation,all,no variation; no variation; no variation; no variation; no variation,2-2,0-0,0,,,0,0,0,0,
+groups,0.95,test,learned restorer,activation,all,few groups; few groups; few groups; few groups; few groups,6-6,29-112,5,0.01,0.276,2,0,1,0,0.0476
+groups,0.98,test,learned restorer,activation,positive,no variation; no variation; no variation; no variation; no variation,1-1,0-0,0,,,0,0,0,0,
+groups,0.95,test,learned restorer,activation,positive,few groups; few groups; few groups; few groups; few groups,5-5,29-112,5,0.012,0.332,2,0,1,0,0.0478
+groups,0.98,test,learned restorer,activation,clean,no variation; no variation; no variation; no variation; no variation,1-1,0-0,0,,,0,0,0,0,
+groups,0.95,test,learned restorer,activation,clean,no variation; no variation; no variation; no variation; no variation,1-1,0-0,0,,,0,0,0,0,
+groups,0.98,test,"selected portfolio rule, accepted cases",evidence loss,positive,none; none; none; none; none,0-0,0-0,0,,,0,0,0,0,
+groups,0.95,test,"selected portfolio rule, accepted cases",evidence loss,positive,few groups; few groups; few groups; few groups; few groups,2-2,2-7,5,-0.1,0.052,0,1,0,1,0.0032
+groups,0.98,test,"selected portfolio rule, accepted cases",activation,all,no variation; no variation; no variation; no variation; no variation,1-1,0-0,0,,,0,0,0,0,
+groups,0.95,test,"selected portfolio rule, accepted cases",activation,all,no variation; no variation; few groups; few groups; no variation,3-3,0-3,2,0.005,0.018,0,0,0,0,1.0
+groups,0.98,test,"selected portfolio rule, accepted cases",activation,positive,none; none; none; none; none,0-0,0-0,0,,,0,0,0,0,
+groups,0.95,test,"selected portfolio rule, accepted cases",activation,positive,no variation; no variation; few groups; few groups; no variation,2-2,0-3,2,0.008,0.027,0,0,0,0,1.0
+groups,0.98,test,"selected portfolio rule, accepted cases",activation,clean,no variation; no variation; no variation; no variation; no variation,1-1,0-0,0,,,0,0,0,0,
+groups,0.95,test,"selected portfolio rule, accepted cases",activation,clean,no variation; no variation; no variation; no variation; no variation,1-1,0-0,0,,,0,0,0,0,
+groups,0.98,three roles together,acquired image,evidence loss,positive,few groups; few groups; few groups; few groups; few groups,1-1,2-4,5,-0.0,-0.0,0,0,0,0,1.0
+groups,0.95,three roles together,acquired image,evidence loss,positive,supported; supported; supported; supported; supported,15-15,165-234,5,0.098,0.21,1,0,0,0,0.055
+groups,0.98,three roles together,acquired image,activation,all,no variation; no variation; no variation; no variation; no variation,2-2,0-0,0,,,0,0,0,0,
+groups,0.95,three roles together,acquired image,activation,all,no variation; no variation; no variation; supported; supported,16-16,0-5,2,-0.102,-0.058,0,0,0,1,0.0336
+groups,0.98,three roles together,acquired image,activation,positive,no variation; no variation; no variation; no variation; no variation,1-1,0-0,0,,,0,0,0,0,
+groups,0.95,three roles together,acquired image,activation,positive,no variation; no variation; no variation; supported; supported,15-15,0-5,2,-0.109,-0.062,0,0,0,1,0.0348
+groups,0.98,three roles together,acquired image,activation,clean,no variation; no variation; no variation; no variation; no variation,1-1,0-0,0,,,0,0,0,0,
+groups,0.95,three roles together,acquired image,activation,clean,no variation; no variation; no variation; no variation; no variation,1-1,0-0,0,,,0,0,0,0,
+groups,0.98,three roles together,learned restorer,evidence loss,positive,few groups; few groups; few groups; no variation; few groups,1-1,2-5,4,-0.0,-0.0,0,0,0,0,1.0
+groups,0.95,three roles together,learned restorer,evidence loss,positive,supported; supported; supported; supported; supported,15-15,16-64,5,0.061,0.184,0,0,0,0,0.075
+groups,0.98,three roles together,learned restorer,activation,all,no variation; no variation; no variation; no variation; no variation,2-2,0-0,0,,,0,0,0,0,
+groups,0.95,three roles together,learned restorer,activation,all,supported; supported; supported; supported; supported,16-16,57-238,5,0.104,0.337,2,0,2,0,0.001
+groups,0.98,three roles together,learned restorer,activation,positive,no variation; no variation; no variation; no variation; no variation,1-1,0-0,0,,,0,0,0,0,
+groups,0.95,three roles together,learned restorer,activation,positive,supported; supported; supported; supported; supported,15-15,57-238,5,0.111,0.359,2,0,2,0,0.0012
+groups,0.98,three roles together,learned restorer,activation,clean,no variation; no variation; no variation; no variation; no variation,1-1,0-0,0,,,0,0,0,0,
+groups,0.95,three roles together,learned restorer,activation,clean,no variation; no variation; no variation; no variation; no variation,1-1,0-0,0,,,0,0,0,0,
+groups,0.98,three roles together,"selected portfolio rule, accepted cases",evidence loss,positive,none; none; none; none; none,0-0,0-0,0,,,0,0,0,0,
+groups,0.95,three roles together,"selected portfolio rule, accepted cases",evidence loss,positive,few groups; few groups; few groups; few groups; few groups,3-5,4-12,5,-0.156,0.079,0,0,0,0,0.1352
+groups,0.98,three roles together,"selected portfolio rule, accepted cases",activation,all,no variation; no variation; no variation; no variation; no variation,1-1,0-0,0,,,0,0,0,0,
+groups,0.95,three roles together,"selected portfolio rule, accepted cases",activation,all,no variation; no variation; few groups; few groups; no variation,4-6,0-5,2,0.016,0.03,0,0,0,0,0.5249
+groups,0.98,three roles together,"selected portfolio rule, accepted cases",activation,positive,none; none; none; none; none,0-0,0-0,0,,,0,0,0,0,
+groups,0.95,three roles together,"selected portfolio rule, accepted cases",activation,positive,no variation; no variation; few groups; few groups; no variation,3-5,0-5,2,0.019,0.041,0,0,0,0,0.5351
+groups,0.98,three roles together,"selected portfolio rule, accepted cases",activation,clean,no variation; no variation; no variation; no variation; no variation,1-1,0-0,0,,,0,0,0,0,
+groups,0.95,three roles together,"selected portfolio rule, accepted cases",activation,clean,no variation; no variation; no variation; no variation; no variation,1-1,0-0,0,,,0,0,0,0,
+direct neighbours,0.98,tuning,acquired image,evidence loss,positive,none; none; none; none; none,0-0,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,tuning,acquired image,evidence loss,positive,computed; computed; computed; computed; computed,20-20,8-13,5,-0.11,0.181,0,0,0,0,0.1286
+direct neighbours,0.98,tuning,acquired image,activation,all,no variation; no variation; no variation; no variation; no variation,2-2,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,tuning,acquired image,activation,all,no variation; no variation; no variation; no variation; no variation,23-23,0-0,0,,,0,0,0,0,
+direct neighbours,0.98,tuning,acquired image,activation,positive,none; none; none; none; none,0-0,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,tuning,acquired image,activation,positive,no variation; no variation; no variation; no variation; no variation,20-20,0-0,0,,,0,0,0,0,
+direct neighbours,0.98,tuning,acquired image,activation,clean,no variation; no variation; no variation; no variation; no variation,2-2,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,tuning,acquired image,activation,clean,no variation; no variation; no variation; no variation; no variation,3-3,0-0,0,,,0,0,0,0,
+direct neighbours,0.98,tuning,learned restorer,evidence loss,positive,none; none; none; none; none,0-0,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,tuning,learned restorer,evidence loss,positive,computed; computed; computed; computed; computed,20-20,2-7,5,-0.004,0.131,0,0,0,0,0.1266
+direct neighbours,0.98,tuning,learned restorer,activation,all,no variation; no variation; no variation; no variation; no variation,2-2,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,tuning,learned restorer,activation,all,no variation; computed; computed; no variation; computed,23-23,0-6,3,-0.053,0.297,1,0,2,0,0.002
+direct neighbours,0.98,tuning,learned restorer,activation,positive,none; none; none; none; none,0-0,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,tuning,learned restorer,activation,positive,no variation; computed; computed; no variation; computed,20-20,0-6,3,-0.061,0.342,1,0,2,0,0.0026
+direct neighbours,0.98,tuning,learned restorer,activation,clean,no variation; no variation; no variation; no variation; no variation,2-2,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,tuning,learned restorer,activation,clean,no variation; no variation; no variation; no variation; no variation,3-3,0-0,0,,,0,0,0,0,
+direct neighbours,0.98,tuning,"selected portfolio rule, accepted cases",evidence loss,positive,none; none; none; none; none,0-0,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,tuning,"selected portfolio rule, accepted cases",evidence loss,positive,no variation; no variation; no variation; no variation; no variation,4-8,0-0,0,,,0,0,0,0,
+direct neighbours,0.98,tuning,"selected portfolio rule, accepted cases",activation,all,none; none; none; none; none,0-0,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,tuning,"selected portfolio rule, accepted cases",activation,all,no variation; no variation; no variation; no variation; no variation,6-10,0-0,0,,,0,0,0,0,
+direct neighbours,0.98,tuning,"selected portfolio rule, accepted cases",activation,positive,none; none; none; none; none,0-0,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,tuning,"selected portfolio rule, accepted cases",activation,positive,no variation; no variation; no variation; no variation; no variation,4-8,0-0,0,,,0,0,0,0,
+direct neighbours,0.98,tuning,"selected portfolio rule, accepted cases",activation,clean,none; none; none; none; none,0-0,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,tuning,"selected portfolio rule, accepted cases",activation,clean,no variation; no variation; no variation; no variation; no variation,2-2,0-0,0,,,0,0,0,0,
+direct neighbours,0.98,hold-out,acquired image,evidence loss,positive,none; none; none; none; none,0-0,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,hold-out,acquired image,evidence loss,positive,computed; computed; computed; computed; computed,54-54,26-39,5,-0.119,0.077,0,0,0,0,0.0768
+direct neighbours,0.98,hold-out,acquired image,activation,all,no variation; no variation; no variation; no variation; no variation,19-19,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,hold-out,acquired image,activation,all,no variation; no variation; no variation; no variation; no variation,73-73,0-0,0,,,0,0,0,0,
+direct neighbours,0.98,hold-out,acquired image,activation,positive,none; none; none; none; none,0-0,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,hold-out,acquired image,activation,positive,no variation; no variation; no variation; no variation; no variation,54-54,0-0,0,,,0,0,0,0,
+direct neighbours,0.98,hold-out,acquired image,activation,clean,no variation; no variation; no variation; no variation; no variation,19-19,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,hold-out,acquired image,activation,clean,no variation; no variation; no variation; no variation; no variation,19-19,0-0,0,,,0,0,0,0,
+direct neighbours,0.98,hold-out,learned restorer,evidence loss,positive,none; none; none; none; none,0-0,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,hold-out,learned restorer,evidence loss,positive,computed; computed; computed; computed; computed,54-54,6-13,5,0.091,0.215,5,0,5,0,0.0002
+direct neighbours,0.98,hold-out,learned restorer,activation,all,no variation; no variation; no variation; no variation; no variation,19-19,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,hold-out,learned restorer,activation,all,computed; computed; computed; computed; computed,73-73,6-35,5,0.018,0.263,2,0,2,0,0.0002
+direct neighbours,0.98,hold-out,learned restorer,activation,positive,none; none; none; none; none,0-0,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,hold-out,learned restorer,activation,positive,computed; computed; computed; computed; computed,54-54,6-35,5,0.024,0.355,2,0,2,0,0.0002
+direct neighbours,0.98,hold-out,learned restorer,activation,clean,no variation; no variation; no variation; no variation; no variation,19-19,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,hold-out,learned restorer,activation,clean,no variation; no variation; no variation; no variation; no variation,19-19,0-0,0,,,0,0,0,0,
+direct neighbours,0.98,hold-out,"selected portfolio rule, accepted cases",evidence loss,positive,none; none; none; none; none,0-0,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,hold-out,"selected portfolio rule, accepted cases",evidence loss,positive,no variation; computed; no variation; computed; no variation,2-13,0-4,2,0.0,0.308,0,0,1,0,0.0492
+direct neighbours,0.98,hold-out,"selected portfolio rule, accepted cases",activation,all,no variation; no variation; no variation; no variation; no variation,8-11,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,hold-out,"selected portfolio rule, accepted cases",activation,all,no variation; no variation; no variation; no variation; no variation,11-24,0-0,0,,,0,0,0,0,
+direct neighbours,0.98,hold-out,"selected portfolio rule, accepted cases",activation,positive,none; none; none; none; none,0-0,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,hold-out,"selected portfolio rule, accepted cases",activation,positive,no variation; no variation; no variation; no variation; no variation,2-13,0-0,0,,,0,0,0,0,
+direct neighbours,0.98,hold-out,"selected portfolio rule, accepted cases",activation,clean,no variation; no variation; no variation; no variation; no variation,8-11,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,hold-out,"selected portfolio rule, accepted cases",activation,clean,no variation; no variation; no variation; no variation; no variation,8-11,0-0,0,,,0,0,0,0,
+direct neighbours,0.98,test,acquired image,evidence loss,positive,none; none; none; none; none,0-0,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,test,acquired image,evidence loss,positive,computed; computed; computed; computed; computed,79-79,37-46,5,0.022,0.076,0,0,0,0,0.211
+direct neighbours,0.98,test,acquired image,activation,all,no variation; no variation; no variation; no variation; no variation,13-13,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,test,acquired image,activation,all,no variation; no variation; no variation; computed; computed,94-94,0-1,2,-0.0,-0.0,0,0,0,0,1.0
+direct neighbours,0.98,test,acquired image,activation,positive,none; none; none; none; none,0-0,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,test,acquired image,activation,positive,no variation; no variation; no variation; computed; computed,79-79,0-1,2,0.0,0.0,0,0,0,0,1.0
+direct neighbours,0.98,test,acquired image,activation,clean,no variation; no variation; no variation; no variation; no variation,13-13,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,test,acquired image,activation,clean,no variation; no variation; no variation; no variation; no variation,15-15,0-0,0,,,0,0,0,0,
+direct neighbours,0.98,test,learned restorer,evidence loss,positive,none; none; none; none; none,0-0,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,test,learned restorer,evidence loss,positive,computed; computed; computed; computed; computed,79-79,7-31,5,0.013,0.252,4,0,4,0,0.0002
+direct neighbours,0.98,test,learned restorer,activation,all,no variation; no variation; no variation; no variation; no variation,13-13,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,test,learned restorer,activation,all,computed; computed; computed; computed; computed,94-94,9-36,5,0.065,0.295,5,0,5,0,0.0002
+direct neighbours,0.98,test,learned restorer,activation,positive,none; none; none; none; none,0-0,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,test,learned restorer,activation,positive,computed; computed; computed; computed; computed,79-79,9-36,5,0.078,0.351,5,0,5,0,0.0002
+direct neighbours,0.98,test,learned restorer,activation,clean,no variation; no variation; no variation; no variation; no variation,13-13,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,test,learned restorer,activation,clean,no variation; no variation; no variation; no variation; no variation,15-15,0-0,0,,,0,0,0,0,
+direct neighbours,0.98,test,"selected portfolio rule, accepted cases",evidence loss,positive,none; none; none; none; none,0-0,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,test,"selected portfolio rule, accepted cases",evidence loss,positive,no variation; no variation; computed; computed; no variation,22-34,0-4,2,0.0,0.054,0,0,0,0,0.1814
+direct neighbours,0.98,test,"selected portfolio rule, accepted cases",activation,all,no variation; no variation; no variation; no variation; no variation,8-9,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,test,"selected portfolio rule, accepted cases",activation,all,no variation; no variation; no variation; no variation; no variation,31-45,0-0,0,,,0,0,0,0,
+direct neighbours,0.98,test,"selected portfolio rule, accepted cases",activation,positive,none; none; none; none; none,0-0,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,test,"selected portfolio rule, accepted cases",activation,positive,no variation; no variation; no variation; no variation; no variation,22-34,0-0,0,,,0,0,0,0,
+direct neighbours,0.98,test,"selected portfolio rule, accepted cases",activation,clean,no variation; no variation; no variation; no variation; no variation,8-9,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,test,"selected portfolio rule, accepted cases",activation,clean,no variation; no variation; no variation; no variation; no variation,9-11,0-0,0,,,0,0,0,0,
+direct neighbours,0.98,three roles together,acquired image,evidence loss,positive,none; none; none; none; none,0-0,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,three roles together,acquired image,evidence loss,positive,computed; computed; computed; computed; computed,153-153,71-96,5,-0.03,0.069,0,0,0,0,0.139
+direct neighbours,0.98,three roles together,acquired image,activation,all,no variation; no variation; no variation; no variation; no variation,34-34,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,three roles together,acquired image,activation,all,no variation; no variation; no variation; computed; computed,190-190,0-1,2,-0.0,-0.0,0,0,0,0,1.0
+direct neighbours,0.98,three roles together,acquired image,activation,positive,none; none; none; none; none,0-0,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,three roles together,acquired image,activation,positive,no variation; no variation; no variation; computed; computed,153-153,0-1,2,0.0,0.0,0,0,0,0,1.0
+direct neighbours,0.98,three roles together,acquired image,activation,clean,no variation; no variation; no variation; no variation; no variation,34-34,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,three roles together,acquired image,activation,clean,no variation; no variation; no variation; no variation; no variation,37-37,0-0,0,,,0,0,0,0,
+direct neighbours,0.98,three roles together,learned restorer,evidence loss,positive,none; none; none; none; none,0-0,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,three roles together,learned restorer,evidence loss,positive,computed; computed; computed; computed; computed,153-153,15-51,5,0.038,0.223,4,0,5,0,0.0002
+direct neighbours,0.98,three roles together,learned restorer,activation,all,no variation; no variation; no variation; no variation; no variation,34-34,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,three roles together,learned restorer,activation,all,computed; computed; computed; computed; computed,190-190,15-77,5,0.044,0.282,3,0,5,0,0.0002
+direct neighbours,0.98,three roles together,learned restorer,activation,positive,none; none; none; none; none,0-0,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,three roles together,learned restorer,activation,positive,computed; computed; computed; computed; computed,153-153,15-77,5,0.055,0.351,4,0,5,0,0.0002
+direct neighbours,0.98,three roles together,learned restorer,activation,clean,no variation; no variation; no variation; no variation; no variation,34-34,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,three roles together,learned restorer,activation,clean,no variation; no variation; no variation; no variation; no variation,37-37,0-0,0,,,0,0,0,0,
+direct neighbours,0.98,three roles together,"selected portfolio rule, accepted cases",evidence loss,positive,none; none; none; none; none,0-0,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,three roles together,"selected portfolio rule, accepted cases",evidence loss,positive,no variation; computed; computed; computed; no variation,28-55,0-8,3,-0.0,0.106,1,0,1,0,0.0196
+direct neighbours,0.98,three roles together,"selected portfolio rule, accepted cases",activation,all,no variation; no variation; no variation; no variation; no variation,16-20,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,three roles together,"selected portfolio rule, accepted cases",activation,all,no variation; no variation; no variation; no variation; no variation,48-79,0-0,0,,,0,0,0,0,
+direct neighbours,0.98,three roles together,"selected portfolio rule, accepted cases",activation,positive,none; none; none; none; none,0-0,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,three roles together,"selected portfolio rule, accepted cases",activation,positive,no variation; no variation; no variation; no variation; no variation,28-55,0-0,0,,,0,0,0,0,
+direct neighbours,0.98,three roles together,"selected portfolio rule, accepted cases",activation,clean,no variation; no variation; no variation; no variation; no variation,16-20,0-0,0,,,0,0,0,0,
+direct neighbours,0.95,three roles together,"selected portfolio rule, accepted cases",activation,clean,no variation; no variation; no variation; no variation; no variation,19-24,0-0,0,,,0,0,0,0,

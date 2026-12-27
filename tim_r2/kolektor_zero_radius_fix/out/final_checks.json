@@ -1,0 +1,36 @@
+{
+ "regenerated_vs_corrected_max_level_difference": 0.01155262829992354,
+ "regenerated_vs_corrected_qualification_identical": true,
+ "marginal_gates_passing_any_radius": 0,
+ "level_shift_strict_minus_tolerant_8px": [
+  0.2067,
+  0.2443,
+  0.1101,
+  0.1695,
+  0.2014
+ ],
+ "level_shift_8px_minus_0px_feature_strict": [
+  0.003,
+  0.0184,
+  0.0,
+  -0.0007,
+  0.0
+ ],
+ "level_shift_8px_minus_0px_feature_strict_same_run": [
+  0.0012,
+  0.0182,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "max_level_shift_8px_vs_0px_feature_strict_unrounded": 0.018423685806734258,
+ "zero_px_levels": [
+  0.3322,
+  0.3699,
+  0.3878,
+  0.3463,
+  0.3661
+ ],
+ "component_count_rows_differing_from_stored_0px": 286,
+ "max_abs_feature_difference": 0.0005333423614501953
+}

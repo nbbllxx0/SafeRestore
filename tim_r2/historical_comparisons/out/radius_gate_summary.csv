@@ -1,0 +1,1121 @@
+radius,labels,repetition,policy,allocation,tuning_selected_policy,qualifies,first_failure_position,minimum_level,later_feasible_gates,ordering_miss
+0,tolerant,1,Acquired image,"single policy, full delta",0,0,1,0.3446259456610564,0,0
+0,tolerant,1,Acquired image,"portfolio, delta/8",0,0,1,0.38583538606837015,0,0
+0,tolerant,1,Bilinear,"single policy, full delta",0,0,1,0.34823392016327703,0,0
+0,tolerant,1,Bilinear,"portfolio, delta/8",0,0,1,0.3883795652885314,0,0
+0,tolerant,1,Bicubic,"single policy, full delta",0,0,1,0.33218160072386255,0,0
+0,tolerant,1,Bicubic,"portfolio, delta/8",0,0,1,0.37468899165434283,0,0
+0,tolerant,1,Smoothed bicubic,"single policy, full delta",0,0,1,0.36094357006712136,0,0
+0,tolerant,1,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.41316231797781333,0,0
+0,tolerant,1,Sharpened bicubic,"single policy, full delta",1,0,1,0.33983660073315103,0,0
+0,tolerant,1,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.384987958646363,0,0
+0,tolerant,1,Learned,"single policy, full delta",0,0,1,0.366088796822517,0,0
+0,tolerant,1,Learned,"portfolio, delta/8",0,0,1,0.41879438493649745,0,0
+0,tolerant,1,Restoration-only pool,"single policy, full delta",0,0,1,0.33517757446370805,0,0
+0,tolerant,1,Restoration-only pool,"portfolio, delta/8",0,0,1,0.3803655493194228,0,0
+0,tolerant,1,All-action policy,"single policy, full delta",0,0,1,0.3507607979173012,0,0
+0,tolerant,1,All-action policy,"portfolio, delta/8",0,0,1,0.39128284312200223,0,0
+0,tolerant,2,Acquired image,"single policy, full delta",0,0,1,0.42699923672800383,0,0
+0,tolerant,2,Acquired image,"portfolio, delta/8",0,0,1,0.48098651944930193,0,0
+0,tolerant,2,Bilinear,"single policy, full delta",0,0,1,0.41346032932701116,0,0
+0,tolerant,2,Bilinear,"portfolio, delta/8",0,0,1,0.4653728189333543,0,0
+0,tolerant,2,Bicubic,"single policy, full delta",1,0,1,0.4113200778270719,0,0
+0,tolerant,2,Bicubic,"portfolio, delta/8",1,0,1,0.4718782480489703,0,0
+0,tolerant,2,Smoothed bicubic,"single policy, full delta",0,0,1,0.4195786359518114,0,0
+0,tolerant,2,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.4835438704216725,0,0
+0,tolerant,2,Sharpened bicubic,"single policy, full delta",0,0,1,0.4104050056318182,0,0
+0,tolerant,2,Sharpened bicubic,"portfolio, delta/8",0,0,1,0.4643568025740327,0,0
+0,tolerant,2,Learned,"single policy, full delta",0,0,1,0.3950351844155977,0,0
+0,tolerant,2,Learned,"portfolio, delta/8",0,0,1,0.45330784857086265,0,0
+0,tolerant,2,Restoration-only pool,"single policy, full delta",0,0,1,0.37682779987656295,0,0
+0,tolerant,2,Restoration-only pool,"portfolio, delta/8",0,0,1,0.43052315167271343,0,0
+0,tolerant,2,All-action policy,"single policy, full delta",0,0,1,0.36993959685648287,0,0
+0,tolerant,2,All-action policy,"portfolio, delta/8",0,0,1,0.4258792047393956,0,0
+0,tolerant,3,Acquired image,"single policy, full delta",0,0,1,0.4104050056318182,0,0
+0,tolerant,3,Acquired image,"portfolio, delta/8",0,0,1,0.4635264545973781,0,0
+0,tolerant,3,Bilinear,"single policy, full delta",0,0,1,0.38776992102297275,0,0
+0,tolerant,3,Bilinear,"portfolio, delta/8",0,0,1,0.4372489833638999,0,0
+0,tolerant,3,Bicubic,"single policy, full delta",0,0,1,0.409138847346688,0,0
+0,tolerant,3,Bicubic,"portfolio, delta/8",0,0,1,0.46182594820123374,0,0
+0,tolerant,3,Smoothed bicubic,"single policy, full delta",0,0,1,0.3931939582051438,0,0
+0,tolerant,3,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.4457824513536585,0,0
+0,tolerant,3,Sharpened bicubic,"single policy, full delta",1,0,1,0.4088420773296559,0,0
+0,tolerant,3,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.46036174404375885,0,0
+0,tolerant,3,Learned,"single policy, full delta",0,0,1,0.42699923672800383,0,0
+0,tolerant,3,Learned,"portfolio, delta/8",0,0,1,0.4807093978637494,0,0
+0,tolerant,3,Restoration-only pool,"single policy, full delta",0,0,1,0.41647751717358833,0,0
+0,tolerant,3,Restoration-only pool,"portfolio, delta/8",0,0,1,0.4708886264253885,0,0
+0,tolerant,3,All-action policy,"single policy, full delta",0,0,1,0.41647751717358833,0,0
+0,tolerant,3,All-action policy,"portfolio, delta/8",0,0,1,0.4708886264253885,0,0
+0,tolerant,4,Acquired image,"single policy, full delta",0,0,1,0.40029087715277334,0,0
+0,tolerant,4,Acquired image,"portfolio, delta/8",0,0,1,0.45602274560630673,0,0
+0,tolerant,4,Bilinear,"single policy, full delta",0,0,1,0.37713073508160777,0,0
+0,tolerant,4,Bilinear,"portfolio, delta/8",0,0,1,0.4199605576875582,0,0
+0,tolerant,4,Bicubic,"single policy, full delta",0,0,1,0.41173663665248833,0,0
+0,tolerant,4,Bicubic,"portfolio, delta/8",0,0,1,0.4670462167446986,0,0
+0,tolerant,4,Smoothed bicubic,"single policy, full delta",0,0,1,0.38800823220505204,0,0
+0,tolerant,4,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.43052315167271343,0,0
+0,tolerant,4,Sharpened bicubic,"single policy, full delta",1,0,1,0.3936831141995736,0,0
+0,tolerant,4,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.44753849413718944,0,0
+0,tolerant,4,Learned,"single policy, full delta",0,0,1,0.34633381834144306,0,0
+0,tolerant,4,Learned,"portfolio, delta/8",0,0,1,0.3904225882221266,0,0
+0,tolerant,4,Restoration-only pool,"single policy, full delta",0,0,1,0.41346032932701116,0,0
+0,tolerant,4,Restoration-only pool,"portfolio, delta/8",0,0,1,0.4653728189333543,0,0
+0,tolerant,4,All-action policy,"single policy, full delta",0,0,1,0.4287865285032922,0,0
+0,tolerant,4,All-action policy,"portfolio, delta/8",0,0,1,0.4807316042037337,0,0
+0,tolerant,5,Acquired image,"single policy, full delta",0,0,1,0.37682779987656295,0,0
+0,tolerant,5,Acquired image,"portfolio, delta/8",0,0,1,0.43052315167271343,0,0
+0,tolerant,5,Bilinear,"single policy, full delta",0,0,1,0.366088796822517,0,0
+0,tolerant,5,Bilinear,"portfolio, delta/8",0,0,1,0.41879438493649745,0,0
+0,tolerant,5,Bicubic,"single policy, full delta",0,0,1,0.3995245248580898,0,0
+0,tolerant,5,Bicubic,"portfolio, delta/8",0,0,1,0.45386159535747395,0,0
+0,tolerant,5,Smoothed bicubic,"single policy, full delta",0,0,1,0.37138142548252484,0,0
+0,tolerant,5,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.4245792828762903,0,0
+0,tolerant,5,Sharpened bicubic,"single policy, full delta",1,0,1,0.38230297641481265,0,0
+0,tolerant,5,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.4378935914074542,0,0
+0,tolerant,5,Learned,"single policy, full delta",0,0,1,0.37682779987656295,0,0
+0,tolerant,5,Learned,"portfolio, delta/8",0,0,1,0.43052315167271343,0,0
+0,tolerant,5,Restoration-only pool,"single policy, full delta",0,0,1,0.4045049300603701,0,0
+0,tolerant,5,Restoration-only pool,"portfolio, delta/8",0,0,1,0.4579995648136146,0,0
+0,tolerant,5,All-action policy,"single policy, full delta",0,0,1,0.3987701635529261,0,0
+0,tolerant,5,All-action policy,"portfolio, delta/8",0,0,1,0.45181023424205907,0,0
+0,strict,1,Acquired image,"single policy, full delta",0,0,1,0.3446259456610564,0,0
+0,strict,1,Acquired image,"portfolio, delta/8",0,0,1,0.38583538606837015,0,0
+0,strict,1,Bilinear,"single policy, full delta",0,0,1,0.34823392016327703,0,0
+0,strict,1,Bilinear,"portfolio, delta/8",0,0,1,0.3883795652885314,0,0
+0,strict,1,Bicubic,"single policy, full delta",0,0,1,0.33218160072386255,0,0
+0,strict,1,Bicubic,"portfolio, delta/8",0,0,1,0.37468899165434283,0,0
+0,strict,1,Smoothed bicubic,"single policy, full delta",0,0,1,0.36094357006712136,0,0
+0,strict,1,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.41316231797781333,0,0
+0,strict,1,Sharpened bicubic,"single policy, full delta",1,0,1,0.33983660073315103,0,0
+0,strict,1,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.384987958646363,0,0
+0,strict,1,Learned,"single policy, full delta",0,0,1,0.366088796822517,0,0
+0,strict,1,Learned,"portfolio, delta/8",0,0,1,0.41879438493649745,0,0
+0,strict,1,Restoration-only pool,"single policy, full delta",0,0,1,0.33517757446370805,0,0
+0,strict,1,Restoration-only pool,"portfolio, delta/8",0,0,1,0.3803655493194228,0,0
+0,strict,1,All-action policy,"single policy, full delta",0,0,1,0.3507607979173012,0,0
+0,strict,1,All-action policy,"portfolio, delta/8",0,0,1,0.39128284312200223,0,0
+0,strict,2,Acquired image,"single policy, full delta",0,0,1,0.42699923672800383,0,0
+0,strict,2,Acquired image,"portfolio, delta/8",0,0,1,0.48098651944930193,0,0
+0,strict,2,Bilinear,"single policy, full delta",0,0,1,0.41346032932701116,0,0
+0,strict,2,Bilinear,"portfolio, delta/8",0,0,1,0.4653728189333543,0,0
+0,strict,2,Bicubic,"single policy, full delta",1,0,1,0.4113200778270719,0,0
+0,strict,2,Bicubic,"portfolio, delta/8",1,0,1,0.4718782480489703,0,0
+0,strict,2,Smoothed bicubic,"single policy, full delta",0,0,1,0.4195786359518114,0,0
+0,strict,2,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.4835438704216725,0,0
+0,strict,2,Sharpened bicubic,"single policy, full delta",0,0,1,0.4104050056318182,0,0
+0,strict,2,Sharpened bicubic,"portfolio, delta/8",0,0,1,0.4643568025740327,0,0
+0,strict,2,Learned,"single policy, full delta",0,0,1,0.3950351844155977,0,0
+0,strict,2,Learned,"portfolio, delta/8",0,0,1,0.45330784857086265,0,0
+0,strict,2,Restoration-only pool,"single policy, full delta",0,0,1,0.37682779987656295,0,0
+0,strict,2,Restoration-only pool,"portfolio, delta/8",0,0,1,0.43052315167271343,0,0
+0,strict,2,All-action policy,"single policy, full delta",0,0,1,0.36993959685648287,0,0
+0,strict,2,All-action policy,"portfolio, delta/8",0,0,1,0.4258792047393956,0,0
+0,strict,3,Acquired image,"single policy, full delta",0,0,1,0.4104050056318182,0,0
+0,strict,3,Acquired image,"portfolio, delta/8",0,0,1,0.4635264545973781,0,0
+0,strict,3,Bilinear,"single policy, full delta",0,0,1,0.38776992102297275,0,0
+0,strict,3,Bilinear,"portfolio, delta/8",0,0,1,0.4372489833638999,0,0
+0,strict,3,Bicubic,"single policy, full delta",0,0,1,0.409138847346688,0,0
+0,strict,3,Bicubic,"portfolio, delta/8",0,0,1,0.46182594820123374,0,0
+0,strict,3,Smoothed bicubic,"single policy, full delta",0,0,1,0.3931939582051438,0,0
+0,strict,3,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.4457824513536585,0,0
+0,strict,3,Sharpened bicubic,"single policy, full delta",1,0,1,0.4088420773296559,0,0
+0,strict,3,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.46036174404375885,0,0
+0,strict,3,Learned,"single policy, full delta",0,0,1,0.42699923672800383,0,0
+0,strict,3,Learned,"portfolio, delta/8",0,0,1,0.4807093978637494,0,0
+0,strict,3,Restoration-only pool,"single policy, full delta",0,0,1,0.41647751717358833,0,0
+0,strict,3,Restoration-only pool,"portfolio, delta/8",0,0,1,0.4708886264253885,0,0
+0,strict,3,All-action policy,"single policy, full delta",0,0,1,0.41647751717358833,0,0
+0,strict,3,All-action policy,"portfolio, delta/8",0,0,1,0.4708886264253885,0,0
+0,strict,4,Acquired image,"single policy, full delta",0,0,1,0.40029087715277334,0,0
+0,strict,4,Acquired image,"portfolio, delta/8",0,0,1,0.45602274560630673,0,0
+0,strict,4,Bilinear,"single policy, full delta",0,0,1,0.37713073508160777,0,0
+0,strict,4,Bilinear,"portfolio, delta/8",0,0,1,0.4199605576875582,0,0
+0,strict,4,Bicubic,"single policy, full delta",0,0,1,0.41173663665248833,0,0
+0,strict,4,Bicubic,"portfolio, delta/8",0,0,1,0.4670462167446986,0,0
+0,strict,4,Smoothed bicubic,"single policy, full delta",0,0,1,0.38800823220505204,0,0
+0,strict,4,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.43052315167271343,0,0
+0,strict,4,Sharpened bicubic,"single policy, full delta",1,0,1,0.3936831141995736,0,0
+0,strict,4,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.44753849413718944,0,0
+0,strict,4,Learned,"single policy, full delta",0,0,1,0.34633381834144306,0,0
+0,strict,4,Learned,"portfolio, delta/8",0,0,1,0.3904225882221266,0,0
+0,strict,4,Restoration-only pool,"single policy, full delta",0,0,1,0.41346032932701116,0,0
+0,strict,4,Restoration-only pool,"portfolio, delta/8",0,0,1,0.4653728189333543,0,0
+0,strict,4,All-action policy,"single policy, full delta",0,0,1,0.4287865285032922,0,0
+0,strict,4,All-action policy,"portfolio, delta/8",0,0,1,0.4807316042037337,0,0
+0,strict,5,Acquired image,"single policy, full delta",0,0,1,0.37682779987656295,0,0
+0,strict,5,Acquired image,"portfolio, delta/8",0,0,1,0.43052315167271343,0,0
+0,strict,5,Bilinear,"single policy, full delta",0,0,1,0.366088796822517,0,0
+0,strict,5,Bilinear,"portfolio, delta/8",0,0,1,0.41879438493649745,0,0
+0,strict,5,Bicubic,"single policy, full delta",0,0,1,0.3995245248580898,0,0
+0,strict,5,Bicubic,"portfolio, delta/8",0,0,1,0.45386159535747395,0,0
+0,strict,5,Smoothed bicubic,"single policy, full delta",0,0,1,0.37138142548252484,0,0
+0,strict,5,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.4245792828762903,0,0
+0,strict,5,Sharpened bicubic,"single policy, full delta",1,0,1,0.38230297641481265,0,0
+0,strict,5,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.4378935914074542,0,0
+0,strict,5,Learned,"single policy, full delta",0,0,1,0.37682779987656295,0,0
+0,strict,5,Learned,"portfolio, delta/8",0,0,1,0.43052315167271343,0,0
+0,strict,5,Restoration-only pool,"single policy, full delta",0,0,1,0.4045049300603701,0,0
+0,strict,5,Restoration-only pool,"portfolio, delta/8",0,0,1,0.4579995648136146,0,0
+0,strict,5,All-action policy,"single policy, full delta",0,0,1,0.3987701635529261,0,0
+0,strict,5,All-action policy,"portfolio, delta/8",0,0,1,0.45181023424205907,0,0
+2,tolerant,1,Acquired image,"single policy, full delta",0,0,1,0.33287216073481585,0,0
+2,tolerant,1,Acquired image,"portfolio, delta/8",0,0,1,0.38362399215839876,0,0
+2,tolerant,1,Bilinear,"single policy, full delta",0,0,1,0.33287216073481585,0,0
+2,tolerant,1,Bilinear,"portfolio, delta/8",0,0,1,0.384987958646363,0,0
+2,tolerant,1,Bicubic,"single policy, full delta",0,0,1,0.31156757110897965,0,0
+2,tolerant,1,Bicubic,"portfolio, delta/8",0,0,1,0.35732130487253383,0,0
+2,tolerant,1,Smoothed bicubic,"single policy, full delta",0,0,1,0.34955109733782674,0,0
+2,tolerant,1,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.4019954243240758,0,0
+2,tolerant,1,Sharpened bicubic,"single policy, full delta",1,0,1,0.33287216073481585,0,0
+2,tolerant,1,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.384987958646363,0,0
+2,tolerant,1,Learned,"single policy, full delta",0,0,1,0.3469719555917316,0,0
+2,tolerant,1,Learned,"portfolio, delta/8",0,0,1,0.39296814155265875,0,0
+2,tolerant,1,Restoration-only pool,"single policy, full delta",0,0,1,0.32359842915202897,0,0
+2,tolerant,1,Restoration-only pool,"portfolio, delta/8",0,0,1,0.36775876740331576,0,0
+2,tolerant,1,All-action policy,"single policy, full delta",0,0,1,0.3426888425870587,0,0
+2,tolerant,1,All-action policy,"portfolio, delta/8",0,0,1,0.39586029769776393,0,0
+2,tolerant,2,Acquired image,"single policy, full delta",0,0,1,0.3817435858489616,0,0
+2,tolerant,2,Acquired image,"portfolio, delta/8",0,0,1,0.4473822305823383,0,0
+2,tolerant,2,Bilinear,"single policy, full delta",0,0,1,0.40106565524591553,0,0
+2,tolerant,2,Bilinear,"portfolio, delta/8",0,0,1,0.4583030323307616,0,0
+2,tolerant,2,Bicubic,"single policy, full delta",1,0,1,0.38836328266321707,0,0
+2,tolerant,2,Bicubic,"portfolio, delta/8",1,0,1,0.44955459032102246,0,0
+2,tolerant,2,Smoothed bicubic,"single policy, full delta",0,0,1,0.405686577202939,0,0
+2,tolerant,2,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.45504399658636785,0,0
+2,tolerant,2,Sharpened bicubic,"single policy, full delta",0,0,1,0.39415843144475143,0,0
+2,tolerant,2,Sharpened bicubic,"portfolio, delta/8",0,0,1,0.44937489737754427,0,0
+2,tolerant,2,Learned,"single policy, full delta",0,0,1,0.37525334092357726,0,0
+2,tolerant,2,Learned,"portfolio, delta/8",0,0,1,0.4333507498667726,0,0
+2,tolerant,2,Restoration-only pool,"single policy, full delta",0,0,1,0.35461785202439106,0,0
+2,tolerant,2,Restoration-only pool,"portfolio, delta/8",0,0,1,0.40982132845944075,0,0
+2,tolerant,2,All-action policy,"single policy, full delta",0,0,1,0.35179936006236284,0,0
+2,tolerant,2,All-action policy,"portfolio, delta/8",0,0,1,0.4184321105240542,0,0
+2,tolerant,3,Acquired image,"single policy, full delta",0,0,1,0.3894876521097927,0,0
+2,tolerant,3,Acquired image,"portfolio, delta/8",0,0,1,0.4314803676151516,0,0
+2,tolerant,3,Bilinear,"single policy, full delta",0,0,1,0.37713073508160777,0,0
+2,tolerant,3,Bilinear,"portfolio, delta/8",0,0,1,0.4238087493646971,0,0
+2,tolerant,3,Bicubic,"single policy, full delta",0,0,1,0.3834172035916424,0,0
+2,tolerant,3,Bicubic,"portfolio, delta/8",0,0,1,0.4324268950854123,0,0
+2,tolerant,3,Smoothed bicubic,"single policy, full delta",0,0,1,0.392926775537272,0,0
+2,tolerant,3,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.43539610509709314,0,0
+2,tolerant,3,Sharpened bicubic,"single policy, full delta",1,0,1,0.37686262194216735,0,0
+2,tolerant,3,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.41977007618897105,0,0
+2,tolerant,3,Learned,"single policy, full delta",0,0,1,0.41647751717358833,0,0
+2,tolerant,3,Learned,"portfolio, delta/8",0,0,1,0.4649961347094566,0,0
+2,tolerant,3,Restoration-only pool,"single policy, full delta",0,0,1,0.3598323356579653,0,0
+2,tolerant,3,Restoration-only pool,"portfolio, delta/8",0,0,1,0.41330092758546433,0,0
+2,tolerant,3,All-action policy,"single policy, full delta",0,0,1,0.3598323356579653,0,0
+2,tolerant,3,All-action policy,"portfolio, delta/8",0,0,1,0.41330092758546433,0,0
+2,tolerant,4,Acquired image,"single policy, full delta",0,0,1,0.3882090001189642,0,0
+2,tolerant,4,Acquired image,"portfolio, delta/8",0,0,1,0.4429139797609208,0,0
+2,tolerant,4,Bilinear,"single policy, full delta",0,0,1,0.35133411763701633,0,0
+2,tolerant,4,Bilinear,"portfolio, delta/8",0,0,1,0.40152633585944125,0,0
+2,tolerant,4,Bicubic,"single policy, full delta",0,0,1,0.38230297641481265,0,0
+2,tolerant,4,Bicubic,"portfolio, delta/8",0,0,1,0.4378935914074542,0,0
+2,tolerant,4,Smoothed bicubic,"single policy, full delta",0,0,1,0.37682779987656295,0,0
+2,tolerant,4,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.43052315167271343,0,0
+2,tolerant,4,Sharpened bicubic,"single policy, full delta",1,0,1,0.3884596682215877,0,0
+2,tolerant,4,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.44753849413718944,0,0
+2,tolerant,4,Learned,"single policy, full delta",0,0,1,0.33517757446370805,0,0
+2,tolerant,4,Learned,"portfolio, delta/8",0,0,1,0.3747922904253257,0,0
+2,tolerant,4,Restoration-only pool,"single policy, full delta",0,0,1,0.4045049300603701,0,0
+2,tolerant,4,Restoration-only pool,"portfolio, delta/8",0,0,1,0.4579995648136146,0,0
+2,tolerant,4,All-action policy,"single policy, full delta",0,0,1,0.4208772316465117,0,0
+2,tolerant,4,All-action policy,"portfolio, delta/8",0,0,1,0.4744297789883027,0,0
+2,tolerant,5,Acquired image,"single policy, full delta",0,0,1,0.32762675185040113,0,0
+2,tolerant,5,Acquired image,"portfolio, delta/8",0,0,1,0.4017536086541938,0,0
+2,tolerant,5,Bilinear,"single policy, full delta",0,0,1,0.3437498874094223,0,0
+2,tolerant,5,Bilinear,"portfolio, delta/8",0,0,1,0.38545684893815935,0,0
+2,tolerant,5,Bicubic,"single policy, full delta",0,0,1,0.3703738791808947,0,0
+2,tolerant,5,Bicubic,"portfolio, delta/8",0,0,1,0.4258792047393956,0,0
+2,tolerant,5,Smoothed bicubic,"single policy, full delta",0,0,1,0.35461785202439106,0,0
+2,tolerant,5,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.40152633585944125,0,0
+2,tolerant,5,Sharpened bicubic,"single policy, full delta",1,0,1,0.3624720610556602,0,0
+2,tolerant,5,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.41977007618897105,0,0
+2,tolerant,5,Learned,"single policy, full delta",0,0,1,0.37682779987656295,0,0
+2,tolerant,5,Learned,"portfolio, delta/8",0,0,1,0.4191912490220691,0,0
+2,tolerant,5,Restoration-only pool,"single policy, full delta",0,0,1,0.4026173821894412,0,0
+2,tolerant,5,Restoration-only pool,"portfolio, delta/8",0,0,1,0.46326286935850247,0,0
+2,tolerant,5,All-action policy,"single policy, full delta",0,0,1,0.3995245248580898,0,0
+2,tolerant,5,All-action policy,"portfolio, delta/8",0,0,1,0.45386159535747395,0,0
+2,strict,1,Acquired image,"single policy, full delta",0,0,1,0.3446259456610564,0,0
+2,strict,1,Acquired image,"portfolio, delta/8",0,0,1,0.39656791003466635,0,0
+2,strict,1,Bilinear,"single policy, full delta",0,0,1,0.34823392016327703,0,0
+2,strict,1,Bilinear,"portfolio, delta/8",0,0,1,0.3883795652885314,0,0
+2,strict,1,Bicubic,"single policy, full delta",0,0,1,0.3306174641532748,0,0
+2,strict,1,Bicubic,"portfolio, delta/8",0,0,1,0.37468899165434283,0,0
+2,strict,1,Smoothed bicubic,"single policy, full delta",0,0,1,0.36094357006712136,0,0
+2,strict,1,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.41316231797781333,0,0
+2,strict,1,Sharpened bicubic,"single policy, full delta",1,0,1,0.33983660073315103,0,0
+2,strict,1,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.384987958646363,0,0
+2,strict,1,Learned,"single policy, full delta",0,0,1,0.366088796822517,0,0
+2,strict,1,Learned,"portfolio, delta/8",0,0,1,0.41879438493649745,0,0
+2,strict,1,Restoration-only pool,"single policy, full delta",0,0,1,0.33417023774413107,0,0
+2,strict,1,Restoration-only pool,"portfolio, delta/8",0,0,1,0.37468899165434283,0,0
+2,strict,1,All-action policy,"single policy, full delta",0,0,1,0.33983660073315103,0,0
+2,strict,1,All-action policy,"portfolio, delta/8",0,0,1,0.39128284312200223,0,0
+2,strict,2,Acquired image,"single policy, full delta",0,0,1,0.42699923672800383,0,0
+2,strict,2,Acquired image,"portfolio, delta/8",0,0,1,0.48098651944930193,0,0
+2,strict,2,Bilinear,"single policy, full delta",0,0,1,0.41346032932701116,0,0
+2,strict,2,Bilinear,"portfolio, delta/8",0,0,1,0.4653728189333543,0,0
+2,strict,2,Bicubic,"single policy, full delta",1,0,1,0.40477844291914944,0,0
+2,strict,2,Bicubic,"portfolio, delta/8",1,0,1,0.4718782480489703,0,0
+2,strict,2,Smoothed bicubic,"single policy, full delta",0,0,1,0.4195786359518114,0,0
+2,strict,2,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.4835438704216725,0,0
+2,strict,2,Sharpened bicubic,"single policy, full delta",0,0,1,0.4066147723680136,0,0
+2,strict,2,Sharpened bicubic,"portfolio, delta/8",0,0,1,0.46286547232864483,0,0
+2,strict,2,Learned,"single policy, full delta",0,0,1,0.3950351844155977,0,0
+2,strict,2,Learned,"portfolio, delta/8",0,0,1,0.45330784857086265,0,0
+2,strict,2,Restoration-only pool,"single policy, full delta",0,0,1,0.3707307835068863,0,0
+2,strict,2,Restoration-only pool,"portfolio, delta/8",0,0,1,0.42524872162729055,0,0
+2,strict,2,All-action policy,"single policy, full delta",0,0,1,0.36993959685648287,0,0
+2,strict,2,All-action policy,"portfolio, delta/8",0,0,1,0.4258792047393956,0,0
+2,strict,3,Acquired image,"single policy, full delta",0,0,1,0.4104050056318182,0,0
+2,strict,3,Acquired image,"portfolio, delta/8",0,0,1,0.4643568025740327,0,0
+2,strict,3,Bilinear,"single policy, full delta",0,0,1,0.38776992102297275,0,0
+2,strict,3,Bilinear,"portfolio, delta/8",0,0,1,0.4372489833638999,0,0
+2,strict,3,Bicubic,"single policy, full delta",0,0,1,0.409138847346688,0,0
+2,strict,3,Bicubic,"portfolio, delta/8",0,0,1,0.46182594820123374,0,0
+2,strict,3,Smoothed bicubic,"single policy, full delta",0,0,1,0.3931939582051438,0,0
+2,strict,3,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.4457824513536585,0,0
+2,strict,3,Sharpened bicubic,"single policy, full delta",1,0,1,0.41173663665248833,0,0
+2,strict,3,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.4637972077884796,0,0
+2,strict,3,Learned,"single policy, full delta",0,0,1,0.42699923672800383,0,0
+2,strict,3,Learned,"portfolio, delta/8",0,0,1,0.4807093978637494,0,0
+2,strict,3,Restoration-only pool,"single policy, full delta",0,0,1,0.4208772316465117,0,0
+2,strict,3,Restoration-only pool,"portfolio, delta/8",0,0,1,0.4744297789883027,0,0
+2,strict,3,All-action policy,"single policy, full delta",0,0,1,0.4208772316465117,0,0
+2,strict,3,All-action policy,"portfolio, delta/8",0,0,1,0.4744297789883027,0,0
+2,strict,4,Acquired image,"single policy, full delta",0,0,1,0.40029087715277334,0,0
+2,strict,4,Acquired image,"portfolio, delta/8",0,0,1,0.45602274560630673,0,0
+2,strict,4,Bilinear,"single policy, full delta",0,0,1,0.37713073508160777,0,0
+2,strict,4,Bilinear,"portfolio, delta/8",0,0,1,0.4199605576875582,0,0
+2,strict,4,Bicubic,"single policy, full delta",0,0,1,0.41173663665248833,0,0
+2,strict,4,Bicubic,"portfolio, delta/8",0,0,1,0.4670462167446986,0,0
+2,strict,4,Smoothed bicubic,"single policy, full delta",0,0,1,0.38800823220505204,0,0
+2,strict,4,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.43052315167271343,0,0
+2,strict,4,Sharpened bicubic,"single policy, full delta",1,0,1,0.3936831141995736,0,0
+2,strict,4,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.44753849413718944,0,0
+2,strict,4,Learned,"single policy, full delta",0,0,1,0.34633381834144306,0,0
+2,strict,4,Learned,"portfolio, delta/8",0,0,1,0.3904225882221266,0,0
+2,strict,4,Restoration-only pool,"single policy, full delta",0,0,1,0.41346032932701116,0,0
+2,strict,4,Restoration-only pool,"portfolio, delta/8",0,0,1,0.4653728189333543,0,0
+2,strict,4,All-action policy,"single policy, full delta",0,0,1,0.4287865285032922,0,0
+2,strict,4,All-action policy,"portfolio, delta/8",0,0,1,0.4807316042037337,0,0
+2,strict,5,Acquired image,"single policy, full delta",0,0,1,0.37682779987656295,0,0
+2,strict,5,Acquired image,"portfolio, delta/8",0,0,1,0.43052315167271343,0,0
+2,strict,5,Bilinear,"single policy, full delta",0,0,1,0.366088796822517,0,0
+2,strict,5,Bilinear,"portfolio, delta/8",0,0,1,0.41879438493649745,0,0
+2,strict,5,Bicubic,"single policy, full delta",0,0,1,0.3995245248580898,0,0
+2,strict,5,Bicubic,"portfolio, delta/8",0,0,1,0.45386159535747395,0,0
+2,strict,5,Smoothed bicubic,"single policy, full delta",0,0,1,0.37138142548252484,0,0
+2,strict,5,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.4245792828762903,0,0
+2,strict,5,Sharpened bicubic,"single policy, full delta",1,0,1,0.38230297641481265,0,0
+2,strict,5,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.4378935914074542,0,0
+2,strict,5,Learned,"single policy, full delta",0,0,1,0.37682779987656295,0,0
+2,strict,5,Learned,"portfolio, delta/8",0,0,1,0.43052315167271343,0,0
+2,strict,5,Restoration-only pool,"single policy, full delta",0,0,1,0.4045049300603701,0,0
+2,strict,5,Restoration-only pool,"portfolio, delta/8",0,0,1,0.4579995648136146,0,0
+2,strict,5,All-action policy,"single policy, full delta",0,0,1,0.3987701635529261,0,0
+2,strict,5,All-action policy,"portfolio, delta/8",0,0,1,0.45181023424205907,0,0
+4,tolerant,1,Acquired image,"single policy, full delta",0,0,1,0.3302694245156404,0,0
+4,tolerant,1,Acquired image,"portfolio, delta/8",0,0,1,0.37117107510838987,0,0
+4,tolerant,1,Bilinear,"single policy, full delta",0,0,1,0.32222497990047266,0,0
+4,tolerant,1,Bilinear,"portfolio, delta/8",0,0,1,0.3708191584273675,0,0
+4,tolerant,1,Bicubic,"single policy, full delta",0,0,1,0.2990527557819538,0,0
+4,tolerant,1,Bicubic,"portfolio, delta/8",0,0,1,0.35029222789277975,0,0
+4,tolerant,1,Smoothed bicubic,"single policy, full delta",1,0,1,0.3426888425870587,0,0
+4,tolerant,1,Smoothed bicubic,"portfolio, delta/8",1,0,1,0.3949718909064321,0,0
+4,tolerant,1,Sharpened bicubic,"single policy, full delta",0,0,1,0.30563888890531543,0,0
+4,tolerant,1,Sharpened bicubic,"portfolio, delta/8",0,0,1,0.34299117956165903,0,0
+4,tolerant,1,Learned,"single policy, full delta",0,0,1,0.28968191528751414,0,0
+4,tolerant,1,Learned,"portfolio, delta/8",0,0,1,0.34329998194698735,0,0
+4,tolerant,1,Restoration-only pool,"single policy, full delta",0,0,1,0.32200591099714304,0,0
+4,tolerant,1,Restoration-only pool,"portfolio, delta/8",0,0,1,0.365467965966821,0,0
+4,tolerant,1,All-action policy,"single policy, full delta",0,0,1,0.3302694245156404,0,0
+4,tolerant,1,All-action policy,"portfolio, delta/8",0,0,1,0.38362399215839876,0,0
+4,tolerant,2,Acquired image,"single policy, full delta",0,0,1,0.336824019560981,0,0
+4,tolerant,2,Acquired image,"portfolio, delta/8",0,0,1,0.40155125997469676,0,0
+4,tolerant,2,Bilinear,"single policy, full delta",0,0,1,0.3817435858489616,0,0
+4,tolerant,2,Bilinear,"portfolio, delta/8",0,0,1,0.4378935914074542,0,0
+4,tolerant,2,Bicubic,"single policy, full delta",1,0,1,0.3506933470352047,0,0
+4,tolerant,2,Bicubic,"portfolio, delta/8",1,0,1,0.4120745265224859,0,0
+4,tolerant,2,Smoothed bicubic,"single policy, full delta",0,0,1,0.367807511200787,0,0
+4,tolerant,2,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.42695279809656334,0,0
+4,tolerant,2,Sharpened bicubic,"single policy, full delta",0,0,1,0.3368739185089907,0,0
+4,tolerant,2,Sharpened bicubic,"portfolio, delta/8",0,0,1,0.4053706353828086,0,0
+4,tolerant,2,Learned,"single policy, full delta",0,0,1,0.36946458603649285,0,0
+4,tolerant,2,Learned,"portfolio, delta/8",0,0,1,0.42231087975272885,0,0
+4,tolerant,2,Restoration-only pool,"single policy, full delta",0,0,1,0.34172122235578234,0,0
+4,tolerant,2,Restoration-only pool,"portfolio, delta/8",0,0,1,0.3920497532161222,0,0
+4,tolerant,2,All-action policy,"single policy, full delta",0,0,1,0.34339811312743307,0,0
+4,tolerant,2,All-action policy,"portfolio, delta/8",0,0,1,0.39762515294852685,0,0
+4,tolerant,3,Acquired image,"single policy, full delta",0,0,1,0.36993959685648287,0,0
+4,tolerant,3,Acquired image,"portfolio, delta/8",0,0,1,0.419523173295537,0,0
+4,tolerant,3,Bilinear,"single policy, full delta",0,0,1,0.366088796822517,0,0
+4,tolerant,3,Bilinear,"portfolio, delta/8",0,0,1,0.4088901011092721,0,0
+4,tolerant,3,Bicubic,"single policy, full delta",0,0,1,0.3674359919435528,0,0
+4,tolerant,3,Bicubic,"portfolio, delta/8",0,0,1,0.40944853959433386,0,0
+4,tolerant,3,Smoothed bicubic,"single policy, full delta",0,0,1,0.37138142548252484,0,0
+4,tolerant,3,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.4152889493885734,0,0
+4,tolerant,3,Sharpened bicubic,"single policy, full delta",1,0,1,0.34773368983805897,0,0
+4,tolerant,3,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.40472323040059366,0,0
+4,tolerant,3,Learned,"single policy, full delta",0,0,1,0.40553978401866875,0,0
+4,tolerant,3,Learned,"portfolio, delta/8",0,0,1,0.45900113624122824,0,0
+4,tolerant,3,Restoration-only pool,"single policy, full delta",0,0,1,0.3598323356579653,0,0
+4,tolerant,3,Restoration-only pool,"portfolio, delta/8",0,0,1,0.41330092758546433,0,0
+4,tolerant,3,All-action policy,"single policy, full delta",0,0,1,0.3598323356579653,0,0
+4,tolerant,3,All-action policy,"portfolio, delta/8",0,0,1,0.41330092758546433,0,0
+4,tolerant,4,Acquired image,"single policy, full delta",0,0,1,0.3882090001189642,0,0
+4,tolerant,4,Acquired image,"portfolio, delta/8",0,0,1,0.4429139797609208,0,0
+4,tolerant,4,Bilinear,"single policy, full delta",0,0,1,0.3325503412428689,0,0
+4,tolerant,4,Bilinear,"portfolio, delta/8",0,0,1,0.38005740727513765,0,0
+4,tolerant,4,Bicubic,"single policy, full delta",0,0,1,0.36520102713081454,0,0
+4,tolerant,4,Bicubic,"portfolio, delta/8",0,0,1,0.4191912490220691,0,0
+4,tolerant,4,Smoothed bicubic,"single policy, full delta",0,0,1,0.3183176656638739,0,0
+4,tolerant,4,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.3783222484432049,0,0
+4,tolerant,4,Sharpened bicubic,"single policy, full delta",1,0,1,0.3570305591669195,0,0
+4,tolerant,4,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.4132882316531206,0,0
+4,tolerant,4,Learned,"single policy, full delta",0,0,1,0.32359842915202897,0,0
+4,tolerant,4,Learned,"portfolio, delta/8",0,0,1,0.37468899165434283,0,0
+4,tolerant,4,Restoration-only pool,"single policy, full delta",0,0,1,0.34955109733782674,0,0
+4,tolerant,4,Restoration-only pool,"portfolio, delta/8",0,0,1,0.4019954243240758,0,0
+4,tolerant,4,All-action policy,"single policy, full delta",0,0,1,0.366088796822517,0,0
+4,tolerant,4,All-action policy,"portfolio, delta/8",0,0,1,0.41879438493649745,0,0
+4,tolerant,5,Acquired image,"single policy, full delta",0,0,1,0.23054285080233342,0,0
+4,tolerant,5,Acquired image,"portfolio, delta/8",0,0,1,0.29650868820144827,0,0
+4,tolerant,5,Bilinear,"single policy, full delta",0,0,1,0.2805620535354213,0,0
+4,tolerant,5,Bilinear,"portfolio, delta/8",0,0,1,0.3280217273473777,0,0
+4,tolerant,5,Bicubic,"single policy, full delta",0,0,1,0.35853979440481315,0,0
+4,tolerant,5,Bicubic,"portfolio, delta/8",0,0,1,0.4133507177915109,0,0
+4,tolerant,5,Smoothed bicubic,"single policy, full delta",0,0,1,0.2626161546521668,0,0
+4,tolerant,5,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.31532050679584483,0,0
+4,tolerant,5,Sharpened bicubic,"single policy, full delta",0,0,1,0.33978578221201083,0,0
+4,tolerant,5,Sharpened bicubic,"portfolio, delta/8",0,0,1,0.4079594190960358,0,0
+4,tolerant,5,Learned,"single policy, full delta",0,0,1,0.3384901673910048,0,0
+4,tolerant,5,Learned,"portfolio, delta/8",0,0,1,0.37950437929780145,0,0
+4,tolerant,5,Restoration-only pool,"single policy, full delta",0,0,1,0.32461312088442545,0,0
+4,tolerant,5,Restoration-only pool,"portfolio, delta/8",0,0,1,0.3906970618727467,0,0
+4,tolerant,5,All-action policy,"single policy, full delta",1,0,1,0.3430496859905821,0,0
+4,tolerant,5,All-action policy,"portfolio, delta/8",1,0,1,0.4120745265224859,0,0
+4,strict,1,Acquired image,"single policy, full delta",0,0,1,0.355939740394408,0,0
+4,strict,1,Acquired image,"portfolio, delta/8",0,0,1,0.39656791003466635,0,0
+4,strict,1,Bilinear,"single policy, full delta",0,0,1,0.34470438046033197,0,0
+4,strict,1,Bilinear,"portfolio, delta/8",0,0,1,0.3883795652885314,0,0
+4,strict,1,Bicubic,"single policy, full delta",0,0,1,0.33517757446370805,0,0
+4,strict,1,Bicubic,"portfolio, delta/8",0,0,1,0.37468899165434283,0,0
+4,strict,1,Smoothed bicubic,"single policy, full delta",0,0,1,0.36094357006712136,0,0
+4,strict,1,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.40200063738568503,0,0
+4,strict,1,Sharpened bicubic,"single policy, full delta",1,0,1,0.33983660073315103,0,0
+4,strict,1,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.38626123430987497,0,0
+4,strict,1,Learned,"single policy, full delta",0,0,1,0.3753149771713583,0,0
+4,strict,1,Learned,"portfolio, delta/8",0,0,1,0.41879438493649745,0,0
+4,strict,1,Restoration-only pool,"single policy, full delta",0,0,1,0.3250328233529978,0,0
+4,strict,1,Restoration-only pool,"portfolio, delta/8",0,0,1,0.37468899165434283,0,0
+4,strict,1,All-action policy,"single policy, full delta",0,0,1,0.33983660073315103,0,0
+4,strict,1,All-action policy,"portfolio, delta/8",0,0,1,0.39128284312200223,0,0
+4,strict,2,Acquired image,"single policy, full delta",0,0,1,0.42699923672800383,0,0
+4,strict,2,Acquired image,"portfolio, delta/8",0,0,1,0.48098651944930193,0,0
+4,strict,2,Bilinear,"single policy, full delta",0,0,1,0.41346032932701116,0,0
+4,strict,2,Bilinear,"portfolio, delta/8",0,0,1,0.4653728189333543,0,0
+4,strict,2,Bicubic,"single policy, full delta",1,0,1,0.40477844291914944,0,0
+4,strict,2,Bicubic,"portfolio, delta/8",1,0,1,0.4718782480489703,0,0
+4,strict,2,Smoothed bicubic,"single policy, full delta",0,0,1,0.4195786359518114,0,0
+4,strict,2,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.4835438704216725,0,0
+4,strict,2,Sharpened bicubic,"single policy, full delta",0,0,1,0.4104050056318182,0,0
+4,strict,2,Sharpened bicubic,"portfolio, delta/8",0,0,1,0.4643568025740327,0,0
+4,strict,2,Learned,"single policy, full delta",0,0,1,0.3950351844155977,0,0
+4,strict,2,Learned,"portfolio, delta/8",0,0,1,0.45330784857086265,0,0
+4,strict,2,Restoration-only pool,"single policy, full delta",0,0,1,0.3824346265024261,0,0
+4,strict,2,Restoration-only pool,"portfolio, delta/8",0,0,1,0.43663245096009695,0,0
+4,strict,2,All-action policy,"single policy, full delta",0,0,1,0.3882090001189642,0,0
+4,strict,2,All-action policy,"portfolio, delta/8",0,0,1,0.4429139797609208,0,0
+4,strict,3,Acquired image,"single policy, full delta",0,0,1,0.4104050056318182,0,0
+4,strict,3,Acquired image,"portfolio, delta/8",0,0,1,0.4643568025740327,0,0
+4,strict,3,Bilinear,"single policy, full delta",0,0,1,0.38776992102297275,0,0
+4,strict,3,Bilinear,"portfolio, delta/8",0,0,1,0.43959575148028296,0,0
+4,strict,3,Bicubic,"single policy, full delta",0,0,1,0.41298961820696944,0,0
+4,strict,3,Bicubic,"portfolio, delta/8",0,0,1,0.46596549626311967,0,0
+4,strict,3,Smoothed bicubic,"single policy, full delta",0,0,1,0.3931939582051438,0,0
+4,strict,3,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.4457824513536585,0,0
+4,strict,3,Sharpened bicubic,"single policy, full delta",1,0,1,0.4161799105101438,0,0
+4,strict,3,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.4762526507249152,0,0
+4,strict,3,Learned,"single policy, full delta",0,0,1,0.42699923672800383,0,0
+4,strict,3,Learned,"portfolio, delta/8",0,0,1,0.4807093978637494,0,0
+4,strict,3,Restoration-only pool,"single policy, full delta",0,0,1,0.426827443875214,0,0
+4,strict,3,Restoration-only pool,"portfolio, delta/8",0,0,1,0.4846490290541772,0,0
+4,strict,3,All-action policy,"single policy, full delta",0,0,1,0.426827443875214,0,0
+4,strict,3,All-action policy,"portfolio, delta/8",0,0,1,0.4846490290541772,0,0
+4,strict,4,Acquired image,"single policy, full delta",0,0,1,0.40029087715277334,0,0
+4,strict,4,Acquired image,"portfolio, delta/8",0,0,1,0.45602274560630673,0,0
+4,strict,4,Bilinear,"single policy, full delta",0,0,1,0.3699351950540796,0,0
+4,strict,4,Bilinear,"portfolio, delta/8",0,0,1,0.41330092758546433,0,0
+4,strict,4,Bicubic,"single policy, full delta",0,0,1,0.4077307324689066,0,0
+4,strict,4,Bicubic,"portfolio, delta/8",0,0,1,0.46552514696515496,0,0
+4,strict,4,Smoothed bicubic,"single policy, full delta",0,0,1,0.38800823220505204,0,0
+4,strict,4,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.4413855232983733,0,0
+4,strict,4,Sharpened bicubic,"single policy, full delta",1,0,1,0.3936831141995736,0,0
+4,strict,4,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.44753849413718944,0,0
+4,strict,4,Learned,"single policy, full delta",0,0,1,0.34633381834144306,0,0
+4,strict,4,Learned,"portfolio, delta/8",0,0,1,0.3932306049404546,0,0
+4,strict,4,Restoration-only pool,"single policy, full delta",0,0,1,0.41346032932701116,0,0
+4,strict,4,Restoration-only pool,"portfolio, delta/8",0,0,1,0.4653728189333543,0,0
+4,strict,4,All-action policy,"single policy, full delta",0,0,1,0.4287865285032922,0,0
+4,strict,4,All-action policy,"portfolio, delta/8",0,0,1,0.4807316042037337,0,0
+4,strict,5,Acquired image,"single policy, full delta",0,0,1,0.37682779987656295,0,0
+4,strict,5,Acquired image,"portfolio, delta/8",0,0,1,0.43052315167271343,0,0
+4,strict,5,Bilinear,"single policy, full delta",0,0,1,0.366088796822517,0,0
+4,strict,5,Bilinear,"portfolio, delta/8",0,0,1,0.4152889493885734,0,0
+4,strict,5,Bicubic,"single policy, full delta",0,0,1,0.40553978401866875,0,0
+4,strict,5,Bicubic,"portfolio, delta/8",0,0,1,0.46036174404375885,0,0
+4,strict,5,Smoothed bicubic,"single policy, full delta",0,0,1,0.37138142548252484,0,0
+4,strict,5,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.4245792828762903,0,0
+4,strict,5,Sharpened bicubic,"single policy, full delta",1,0,1,0.3883612757621381,0,0
+4,strict,5,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.4444962041052486,0,0
+4,strict,5,Learned,"single policy, full delta",0,0,1,0.37682779987656295,0,0
+4,strict,5,Learned,"portfolio, delta/8",0,0,1,0.43052315167271343,0,0
+4,strict,5,Restoration-only pool,"single policy, full delta",0,0,1,0.4045049300603701,0,0
+4,strict,5,Restoration-only pool,"portfolio, delta/8",0,0,1,0.4579995648136146,0,0
+4,strict,5,All-action policy,"single policy, full delta",0,0,1,0.3987701635529261,0,0
+4,strict,5,All-action policy,"portfolio, delta/8",0,0,1,0.45181023424205907,0,0
+6,tolerant,1,Acquired image,"single policy, full delta",0,0,1,0.1533920245261827,0,0
+6,tolerant,1,Acquired image,"portfolio, delta/8",0,0,1,0.22270553067282556,0,0
+6,tolerant,1,Bilinear,"single policy, full delta",0,0,1,0.16397439474530717,0,0
+6,tolerant,1,Bilinear,"portfolio, delta/8",0,0,1,0.23267850122555447,0,0
+6,tolerant,1,Bicubic,"single policy, full delta",0,0,1,0.18103627252208462,0,0
+6,tolerant,1,Bicubic,"portfolio, delta/8",0,0,1,0.2540040096878002,0,0
+6,tolerant,1,Smoothed bicubic,"single policy, full delta",1,0,1,0.15331755395727817,0,0
+6,tolerant,1,Smoothed bicubic,"portfolio, delta/8",1,0,1,0.2456916941486123,0,0
+6,tolerant,1,Sharpened bicubic,"single policy, full delta",0,0,1,0.16983122300038342,0,0
+6,tolerant,1,Sharpened bicubic,"portfolio, delta/8",0,0,1,0.24543372842884,0,0
+6,tolerant,1,Learned,"single policy, full delta",0,0,1,0.13294591102652337,3,1
+6,tolerant,1,Learned,"portfolio, delta/8",0,0,1,0.21355987504495155,0,0
+6,tolerant,1,Restoration-only pool,"single policy, full delta",0,0,1,0.10883035576078481,5,1
+6,tolerant,1,Restoration-only pool,"portfolio, delta/8",0,0,1,0.17732906390325634,0,0
+6,tolerant,1,All-action policy,"single policy, full delta",0,0,1,0.10883035576078481,5,1
+6,tolerant,1,All-action policy,"portfolio, delta/8",0,0,1,0.17732906390325634,0,0
+6,tolerant,2,Acquired image,"single policy, full delta",0,0,1,0.23188172593102926,0,0
+6,tolerant,2,Acquired image,"portfolio, delta/8",0,0,1,0.28956905739841804,0,0
+6,tolerant,2,Bilinear,"single policy, full delta",0,0,1,0.3206478840945853,0,0
+6,tolerant,2,Bilinear,"portfolio, delta/8",0,0,1,0.37146239251549645,0,0
+6,tolerant,2,Bicubic,"single policy, full delta",1,0,1,0.2702200775264126,0,0
+6,tolerant,2,Bicubic,"portfolio, delta/8",1,0,1,0.3236014801868404,0,0
+6,tolerant,2,Smoothed bicubic,"single policy, full delta",0,0,1,0.33906190212446674,0,0
+6,tolerant,2,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.3879111718764892,0,0
+6,tolerant,2,Sharpened bicubic,"single policy, full delta",0,0,1,0.24503051264971193,0,0
+6,tolerant,2,Sharpened bicubic,"portfolio, delta/8",0,0,1,0.30901083517506484,0,0
+6,tolerant,2,Learned,"single policy, full delta",0,0,1,0.2616173520110007,0,0
+6,tolerant,2,Learned,"portfolio, delta/8",0,0,1,0.3210010927478753,0,0
+6,tolerant,2,Restoration-only pool,"single policy, full delta",0,0,1,0.2664955719982254,0,0
+6,tolerant,2,Restoration-only pool,"portfolio, delta/8",0,0,1,0.31503952340368124,0,0
+6,tolerant,2,All-action policy,"single policy, full delta",0,0,1,0.25590725323421715,0,0
+6,tolerant,2,All-action policy,"portfolio, delta/8",0,0,1,0.3113294165446599,0,0
+6,tolerant,3,Acquired image,"single policy, full delta",0,0,1,0.3404815841496085,0,0
+6,tolerant,3,Acquired image,"portfolio, delta/8",0,0,1,0.3949718909064321,0,0
+6,tolerant,3,Bilinear,"single policy, full delta",0,0,1,0.3500218647658743,0,0
+6,tolerant,3,Bilinear,"portfolio, delta/8",0,0,1,0.3854905540319103,0,0
+6,tolerant,3,Bicubic,"single policy, full delta",0,0,1,0.35309707382588124,0,0
+6,tolerant,3,Bicubic,"portfolio, delta/8",0,0,1,0.3962464852738646,0,0
+6,tolerant,3,Smoothed bicubic,"single policy, full delta",0,0,1,0.37138142548252484,0,0
+6,tolerant,3,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.40944853959433386,0,0
+6,tolerant,3,Sharpened bicubic,"single policy, full delta",1,0,1,0.33981164883299253,0,0
+6,tolerant,3,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.3807970622139331,0,0
+6,tolerant,3,Learned,"single policy, full delta",0,0,1,0.3650521842973819,0,0
+6,tolerant,3,Learned,"portfolio, delta/8",0,0,1,0.401136574654212,0,0
+6,tolerant,3,Restoration-only pool,"single policy, full delta",0,0,1,0.33046123493166624,0,0
+6,tolerant,3,Restoration-only pool,"portfolio, delta/8",0,0,1,0.38051980470943936,0,0
+6,tolerant,3,All-action policy,"single policy, full delta",0,0,1,0.3352983615111459,0,0
+6,tolerant,3,All-action policy,"portfolio, delta/8",0,0,1,0.38820794233606337,0,0
+6,tolerant,4,Acquired image,"single policy, full delta",0,0,1,0.2862189422085896,0,0
+6,tolerant,4,Acquired image,"portfolio, delta/8",0,0,1,0.34658287492199463,0,0
+6,tolerant,4,Bilinear,"single policy, full delta",0,0,1,0.2840519180195663,0,0
+6,tolerant,4,Bilinear,"portfolio, delta/8",0,0,1,0.3372599961764134,0,0
+6,tolerant,4,Bicubic,"single policy, full delta",0,0,1,0.32394562470302046,0,0
+6,tolerant,4,Bicubic,"portfolio, delta/8",0,0,1,0.38005740727513765,0,0
+6,tolerant,4,Smoothed bicubic,"single policy, full delta",1,0,1,0.2739325791664344,0,0
+6,tolerant,4,Smoothed bicubic,"portfolio, delta/8",1,0,1,0.31855116412563433,0,0
+6,tolerant,4,Sharpened bicubic,"single policy, full delta",0,0,1,0.31457685449356154,0,0
+6,tolerant,4,Sharpened bicubic,"portfolio, delta/8",0,0,1,0.3715251954775128,0,0
+6,tolerant,4,Learned,"single policy, full delta",0,0,1,0.31156757110897965,0,0
+6,tolerant,4,Learned,"portfolio, delta/8",0,0,1,0.3627543992740747,0,0
+6,tolerant,4,Restoration-only pool,"single policy, full delta",0,0,1,0.2806807343125659,0,0
+6,tolerant,4,Restoration-only pool,"portfolio, delta/8",0,0,1,0.3389760192485001,0,0
+6,tolerant,4,All-action policy,"single policy, full delta",0,0,1,0.2582143484505436,0,0
+6,tolerant,4,All-action policy,"portfolio, delta/8",0,0,1,0.3092625487790133,0,0
+6,tolerant,5,Acquired image,"single policy, full delta",0,0,1,0.19532604365492595,0,0
+6,tolerant,5,Acquired image,"portfolio, delta/8",0,0,1,0.2670092610203488,0,0
+6,tolerant,5,Bilinear,"single policy, full delta",0,0,1,0.16473473302405445,0,0
+6,tolerant,5,Bilinear,"portfolio, delta/8",0,0,1,0.22980181967548546,0,0
+6,tolerant,5,Bicubic,"single policy, full delta",0,0,1,0.29580201397505035,0,0
+6,tolerant,5,Bicubic,"portfolio, delta/8",0,0,1,0.3943657614736498,0,0
+6,tolerant,5,Smoothed bicubic,"single policy, full delta",0,0,1,0.16473473302405445,0,0
+6,tolerant,5,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.22683955065444814,0,0
+6,tolerant,5,Sharpened bicubic,"single policy, full delta",1,0,1,0.23150297514336832,0,0
+6,tolerant,5,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.31309413274808795,0,0
+6,tolerant,5,Learned,"single policy, full delta",0,0,1,0.20950530270682408,0,0
+6,tolerant,5,Learned,"portfolio, delta/8",0,0,1,0.2705574400046304,0,0
+6,tolerant,5,Restoration-only pool,"single policy, full delta",0,0,1,0.21253387123434073,0,0
+6,tolerant,5,Restoration-only pool,"portfolio, delta/8",0,0,1,0.28372949576459255,0,0
+6,tolerant,5,All-action policy,"single policy, full delta",0,0,1,0.21253387123434073,0,0
+6,tolerant,5,All-action policy,"portfolio, delta/8",0,0,1,0.28372949576459255,0,0
+6,strict,1,Acquired image,"single policy, full delta",0,0,1,0.355939740394408,0,0
+6,strict,1,Acquired image,"portfolio, delta/8",0,0,1,0.39656791003466635,0,0
+6,strict,1,Bilinear,"single policy, full delta",0,0,1,0.36094357006712136,0,0
+6,strict,1,Bilinear,"portfolio, delta/8",0,0,1,0.4019954243240758,0,0
+6,strict,1,Bicubic,"single policy, full delta",0,0,1,0.33517757446370805,0,0
+6,strict,1,Bicubic,"portfolio, delta/8",0,0,1,0.37468899165434283,0,0
+6,strict,1,Smoothed bicubic,"single policy, full delta",0,0,1,0.36094357006712136,0,0
+6,strict,1,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.4019954243240758,0,0
+6,strict,1,Sharpened bicubic,"single policy, full delta",1,0,1,0.33983660073315103,0,0
+6,strict,1,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.384987958646363,0,0
+6,strict,1,Learned,"single policy, full delta",0,0,1,0.3732231760193071,0,0
+6,strict,1,Learned,"portfolio, delta/8",0,0,1,0.41879438493649745,0,0
+6,strict,1,Restoration-only pool,"single policy, full delta",0,0,1,0.34717965896752073,0,0
+6,strict,1,Restoration-only pool,"portfolio, delta/8",0,0,1,0.39128284312200223,0,0
+6,strict,1,All-action policy,"single policy, full delta",0,0,1,0.355939740394408,0,0
+6,strict,1,All-action policy,"portfolio, delta/8",0,0,1,0.4076772434536858,0,0
+6,strict,2,Acquired image,"single policy, full delta",0,0,1,0.4332994137889867,0,0
+6,strict,2,Acquired image,"portfolio, delta/8",0,0,1,0.48772205427995885,0,0
+6,strict,2,Bilinear,"single policy, full delta",0,0,1,0.41913728956370866,0,0
+6,strict,2,Bilinear,"portfolio, delta/8",0,0,1,0.47145856855628593,0,0
+6,strict,2,Bicubic,"single policy, full delta",1,0,1,0.4100851463384662,0,0
+6,strict,2,Bicubic,"portfolio, delta/8",1,0,1,0.4643568025740327,0,0
+6,strict,2,Smoothed bicubic,"single policy, full delta",0,0,1,0.42497024142475953,0,0
+6,strict,2,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.4835841631594359,0,0
+6,strict,2,Sharpened bicubic,"single policy, full delta",0,0,1,0.41647751717358833,0,0
+6,strict,2,Sharpened bicubic,"portfolio, delta/8",0,0,1,0.4708886264253885,0,0
+6,strict,2,Learned,"single policy, full delta",0,0,1,0.39415843144475143,0,0
+6,strict,2,Learned,"portfolio, delta/8",0,0,1,0.44937489737754427,0,0
+6,strict,2,Restoration-only pool,"single policy, full delta",0,0,1,0.3936831141995736,0,0
+6,strict,2,Restoration-only pool,"portfolio, delta/8",0,0,1,0.44753849413718944,0,0
+6,strict,2,All-action policy,"single policy, full delta",0,0,1,0.3785060548196592,0,0
+6,strict,2,All-action policy,"portfolio, delta/8",0,0,1,0.4429139797609208,0,0
+6,strict,3,Acquired image,"single policy, full delta",0,0,1,0.4287865285032922,0,0
+6,strict,3,Acquired image,"portfolio, delta/8",0,0,1,0.4807316042037337,0,0
+6,strict,3,Bilinear,"single policy, full delta",0,0,1,0.38776992102297275,0,0
+6,strict,3,Bilinear,"portfolio, delta/8",0,0,1,0.43959575148028296,0,0
+6,strict,3,Bicubic,"single policy, full delta",0,0,1,0.4208772316465117,0,0
+6,strict,3,Bicubic,"portfolio, delta/8",0,0,1,0.4744297789883027,0,0
+6,strict,3,Smoothed bicubic,"single policy, full delta",0,0,1,0.3931939582051438,0,0
+6,strict,3,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.4457824513536585,0,0
+6,strict,3,Sharpened bicubic,"single policy, full delta",1,0,1,0.4371300488591503,0,0
+6,strict,3,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.490683369402528,0,0
+6,strict,3,Learned,"single policy, full delta",0,0,1,0.42699923672800383,0,0
+6,strict,3,Learned,"portfolio, delta/8",0,0,1,0.48098651944930193,0,0
+6,strict,3,Restoration-only pool,"single policy, full delta",0,0,1,0.4406923216574297,0,0
+6,strict,3,Restoration-only pool,"portfolio, delta/8",0,0,1,0.49341546468255243,0,0
+6,strict,3,All-action policy,"single policy, full delta",0,0,1,0.4406923216574297,0,0
+6,strict,3,All-action policy,"portfolio, delta/8",0,0,1,0.49341546468255243,0,0
+6,strict,4,Acquired image,"single policy, full delta",0,0,1,0.426827443875214,0,0
+6,strict,4,Acquired image,"portfolio, delta/8",0,0,1,0.4846490290541772,0,0
+6,strict,4,Bilinear,"single policy, full delta",0,0,1,0.3598323356579653,0,0
+6,strict,4,Bilinear,"portfolio, delta/8",0,0,1,0.41330092758546433,0,0
+6,strict,4,Bicubic,"single policy, full delta",0,0,1,0.41913728956370866,0,0
+6,strict,4,Bicubic,"portfolio, delta/8",0,0,1,0.47145856855628593,0,0
+6,strict,4,Smoothed bicubic,"single policy, full delta",0,0,1,0.38800823220505204,0,0
+6,strict,4,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.4413855232983733,0,0
+6,strict,4,Sharpened bicubic,"single policy, full delta",1,0,1,0.40553978401866875,0,0
+6,strict,4,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.46036174404375885,0,0
+6,strict,4,Learned,"single policy, full delta",0,0,1,0.34633381834144306,0,0
+6,strict,4,Learned,"portfolio, delta/8",0,0,1,0.38613479658400174,0,0
+6,strict,4,Restoration-only pool,"single policy, full delta",0,0,1,0.4079332880914912,0,0
+6,strict,4,Restoration-only pool,"portfolio, delta/8",0,0,1,0.45943865688920943,0,0
+6,strict,4,All-action policy,"single policy, full delta",0,0,1,0.4230685158876941,0,0
+6,strict,4,All-action policy,"portfolio, delta/8",0,0,1,0.47462504934670435,0,0
+6,strict,5,Acquired image,"single policy, full delta",0,0,1,0.3707307835068863,0,0
+6,strict,5,Acquired image,"portfolio, delta/8",0,0,1,0.42524872162729055,0,0
+6,strict,5,Bilinear,"single policy, full delta",0,0,1,0.366088796822517,0,0
+6,strict,5,Bilinear,"portfolio, delta/8",0,0,1,0.41330092758546433,0,0
+6,strict,5,Bicubic,"single policy, full delta",0,0,1,0.43580718123638534,0,0
+6,strict,5,Bicubic,"portfolio, delta/8",0,0,1,0.490683369402528,0,0
+6,strict,5,Smoothed bicubic,"single policy, full delta",0,0,1,0.37138142548252484,0,0
+6,strict,5,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.4245792828762903,0,0
+6,strict,5,Sharpened bicubic,"single policy, full delta",1,0,1,0.40106565524591553,0,0
+6,strict,5,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.4583030323307616,0,0
+6,strict,5,Learned,"single policy, full delta",0,0,1,0.37682779987656295,0,0
+6,strict,5,Learned,"portfolio, delta/8",0,0,1,0.43052315167271343,0,0
+6,strict,5,Restoration-only pool,"single policy, full delta",0,0,1,0.41173663665248833,0,0
+6,strict,5,Restoration-only pool,"portfolio, delta/8",0,0,1,0.4670462167446986,0,0
+6,strict,5,All-action policy,"single policy, full delta",0,0,1,0.409138847346688,0,0
+6,strict,5,All-action policy,"portfolio, delta/8",0,0,1,0.46182594820123374,0,0
+8,tolerant,1,Acquired image,"single policy, full delta",0,0,1,0.14859606865911312,1,1
+8,tolerant,1,Acquired image,"portfolio, delta/8",0,0,1,0.21603221223726152,0,0
+8,tolerant,1,Bilinear,"single policy, full delta",0,0,1,0.15655730158942688,0,0
+8,tolerant,1,Bilinear,"portfolio, delta/8",0,0,1,0.2159947930571376,0,0
+8,tolerant,1,Bicubic,"single policy, full delta",0,0,1,0.14409039131834475,1,1
+8,tolerant,1,Bicubic,"portfolio, delta/8",0,0,1,0.2097453440284674,0,0
+8,tolerant,1,Smoothed bicubic,"single policy, full delta",1,0,1,0.19020396669201167,0,0
+8,tolerant,1,Smoothed bicubic,"portfolio, delta/8",1,0,1,0.26433743525030484,0,0
+8,tolerant,1,Sharpened bicubic,"single policy, full delta",0,0,1,0.15850717439163578,0,0
+8,tolerant,1,Sharpened bicubic,"portfolio, delta/8",0,0,1,0.22980181967548546,0,0
+8,tolerant,1,Learned,"single policy, full delta",0,0,1,0.14586850331224344,1,1
+8,tolerant,1,Learned,"portfolio, delta/8",0,0,1,0.21095048151334983,0,0
+8,tolerant,1,Restoration-only pool,"single policy, full delta",0,0,1,0.12850103634130067,4,1
+8,tolerant,1,Restoration-only pool,"portfolio, delta/8",0,0,1,0.18786326460169797,0,0
+8,tolerant,1,All-action policy,"single policy, full delta",0,0,1,0.12850103634130067,4,1
+8,tolerant,1,All-action policy,"portfolio, delta/8",0,0,1,0.18786326460169797,0,0
+8,tolerant,2,Acquired image,"single policy, full delta",0,0,1,0.21439763851614463,0,0
+8,tolerant,2,Acquired image,"portfolio, delta/8",0,0,1,0.2766132869628626,0,0
+8,tolerant,2,Bilinear,"single policy, full delta",0,0,1,0.19020396669201167,0,0
+8,tolerant,2,Bilinear,"portfolio, delta/8",0,0,1,0.27328409639720375,0,0
+8,tolerant,2,Bicubic,"single policy, full delta",1,0,1,0.18103627252208462,0,0
+8,tolerant,2,Bicubic,"portfolio, delta/8",1,0,1,0.27328409639720375,0,0
+8,tolerant,2,Smoothed bicubic,"single policy, full delta",0,0,1,0.19020396669201167,0,0
+8,tolerant,2,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.27328409639720375,0,0
+8,tolerant,2,Sharpened bicubic,"single policy, full delta",0,0,1,0.21075976109784997,0,0
+8,tolerant,2,Sharpened bicubic,"portfolio, delta/8",0,0,1,0.26743790115387195,0,0
+8,tolerant,2,Learned,"single policy, full delta",0,0,1,0.14409039131834475,3,1
+8,tolerant,2,Learned,"portfolio, delta/8",0,0,1,0.2097453440284674,0,0
+8,tolerant,2,Restoration-only pool,"single policy, full delta",0,0,1,0.15655730158942688,0,0
+8,tolerant,2,Restoration-only pool,"portfolio, delta/8",0,0,1,0.2159947930571376,0,0
+8,tolerant,2,All-action policy,"single policy, full delta",0,0,1,0.1533920245261827,0,0
+8,tolerant,2,All-action policy,"portfolio, delta/8",0,0,1,0.2159947930571376,0,0
+8,tolerant,3,Acquired image,"single policy, full delta",0,0,1,0.298999526014083,0,0
+8,tolerant,3,Acquired image,"portfolio, delta/8",0,0,1,0.35605472301579943,0,0
+8,tolerant,3,Bilinear,"single policy, full delta",0,0,1,0.30380973001535294,0,0
+8,tolerant,3,Bilinear,"portfolio, delta/8",0,0,1,0.3548603780201569,0,0
+8,tolerant,3,Bicubic,"single policy, full delta",0,0,1,0.30412563352965405,0,0
+8,tolerant,3,Bicubic,"portfolio, delta/8",0,0,1,0.3597027559761663,0,0
+8,tolerant,3,Smoothed bicubic,"single policy, full delta",0,0,1,0.322242795758427,0,0
+8,tolerant,3,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.36711073466833133,0,0
+8,tolerant,3,Sharpened bicubic,"single policy, full delta",1,0,1,0.2776224010774938,0,0
+8,tolerant,3,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.33393901117621805,0,0
+8,tolerant,3,Learned,"single policy, full delta",0,0,1,0.3079189623191782,0,0
+8,tolerant,3,Learned,"portfolio, delta/8",0,0,1,0.35763419658488027,0,0
+8,tolerant,3,Restoration-only pool,"single policy, full delta",0,0,1,0.30380973001535294,0,0
+8,tolerant,3,Restoration-only pool,"portfolio, delta/8",0,0,1,0.35739669041632927,0,0
+8,tolerant,3,All-action policy,"single policy, full delta",0,0,1,0.3086068717561474,0,0
+8,tolerant,3,All-action policy,"portfolio, delta/8",0,0,1,0.36280801953892583,0,0
+8,tolerant,4,Acquired image,"single policy, full delta",0,0,1,0.2394706708183629,0,0
+8,tolerant,4,Acquired image,"portfolio, delta/8",0,0,1,0.3023048850398424,0,0
+8,tolerant,4,Bilinear,"single policy, full delta",0,0,1,0.18804182938649258,0,0
+8,tolerant,4,Bilinear,"portfolio, delta/8",0,0,1,0.2521368564036059,0,0
+8,tolerant,4,Bicubic,"single policy, full delta",0,0,1,0.20672537900806995,0,0
+8,tolerant,4,Bicubic,"portfolio, delta/8",0,0,1,0.29560999226270535,0,0
+8,tolerant,4,Smoothed bicubic,"single policy, full delta",1,0,1,0.176120710604518,0,0
+8,tolerant,4,Smoothed bicubic,"portfolio, delta/8",1,0,1,0.2521368564036059,0,0
+8,tolerant,4,Sharpened bicubic,"single policy, full delta",0,0,1,0.27190195515553406,0,0
+8,tolerant,4,Sharpened bicubic,"portfolio, delta/8",0,0,1,0.35425415581050046,0,0
+8,tolerant,4,Learned,"single policy, full delta",0,0,1,0.19812213163688158,0,0
+8,tolerant,4,Learned,"portfolio, delta/8",0,0,1,0.2829441685199746,0,0
+8,tolerant,4,Restoration-only pool,"single policy, full delta",0,0,1,0.21953609544733202,0,0
+8,tolerant,4,Restoration-only pool,"portfolio, delta/8",0,0,1,0.27813798120323574,0,0
+8,tolerant,4,All-action policy,"single policy, full delta",0,0,1,0.2242031631294326,0,0
+8,tolerant,4,All-action policy,"portfolio, delta/8",0,0,1,0.2838130685715277,0,0
+8,tolerant,5,Acquired image,"single policy, full delta",0,0,1,0.18258685001590122,0,0
+8,tolerant,5,Acquired image,"portfolio, delta/8",0,0,1,0.24530117352725797,0,0
+8,tolerant,5,Bilinear,"single policy, full delta",0,0,1,0.16473473302405445,0,0
+8,tolerant,5,Bilinear,"portfolio, delta/8",0,0,1,0.22683955065444814,0,0
+8,tolerant,5,Bicubic,"single policy, full delta",0,0,1,0.29580201397505035,0,0
+8,tolerant,5,Bicubic,"portfolio, delta/8",0,0,1,0.3728345295691042,0,0
+8,tolerant,5,Smoothed bicubic,"single policy, full delta",0,0,1,0.18289246975564633,0,0
+8,tolerant,5,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.2391162378572397,0,0
+8,tolerant,5,Sharpened bicubic,"single policy, full delta",1,0,1,0.19263617565013527,0,0
+8,tolerant,5,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.3040743265523979,0,0
+8,tolerant,5,Learned,"single policy, full delta",0,0,1,0.21439763851614463,0,0
+8,tolerant,5,Learned,"portfolio, delta/8",0,0,1,0.2766132869628626,0,0
+8,tolerant,5,Restoration-only pool,"single policy, full delta",0,0,1,0.176120710604518,0,0
+8,tolerant,5,Restoration-only pool,"portfolio, delta/8",0,0,1,0.2540692143369046,0,0
+8,tolerant,5,All-action policy,"single policy, full delta",0,0,1,0.176120710604518,0,0
+8,tolerant,5,All-action policy,"portfolio, delta/8",0,0,1,0.2540692143369046,0,0
+8,strict,1,Acquired image,"single policy, full delta",0,0,1,0.355939740394408,0,0
+8,strict,1,Acquired image,"portfolio, delta/8",0,0,1,0.4019954243240758,0,0
+8,strict,1,Bilinear,"single policy, full delta",0,0,1,0.355939740394408,0,0
+8,strict,1,Bilinear,"portfolio, delta/8",0,0,1,0.4019954243240758,0,0
+8,strict,1,Bicubic,"single policy, full delta",0,0,1,0.33517757446370805,0,0
+8,strict,1,Bicubic,"portfolio, delta/8",0,0,1,0.37468899165434283,0,0
+8,strict,1,Smoothed bicubic,"single policy, full delta",0,0,1,0.36094357006712136,0,0
+8,strict,1,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.40200063738568503,0,0
+8,strict,1,Sharpened bicubic,"single policy, full delta",1,0,1,0.3446259456610564,0,0
+8,strict,1,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.39656791003466635,0,0
+8,strict,1,Learned,"single policy, full delta",0,0,1,0.366088796822517,0,0
+8,strict,1,Learned,"portfolio, delta/8",0,0,1,0.40409496228006603,0,0
+8,strict,1,Restoration-only pool,"single policy, full delta",0,0,1,0.35107162010132026,0,0
+8,strict,1,Restoration-only pool,"portfolio, delta/8",0,0,1,0.4023336068521998,0,0
+8,strict,1,All-action policy,"single policy, full delta",0,0,1,0.3668409670796058,0,0
+8,strict,1,All-action policy,"portfolio, delta/8",0,0,1,0.4183480874126911,0,0
+8,strict,2,Acquired image,"single policy, full delta",0,0,1,0.42142902853248215,0,0
+8,strict,2,Acquired image,"portfolio, delta/8",0,0,1,0.4844111463772432,0,0
+8,strict,2,Bilinear,"single policy, full delta",0,0,1,0.4208772316465117,0,0
+8,strict,2,Bilinear,"portfolio, delta/8",0,0,1,0.4744297789883027,0,0
+8,strict,2,Bicubic,"single policy, full delta",1,0,1,0.38836328266321707,0,0
+8,strict,2,Bicubic,"portfolio, delta/8",1,0,1,0.44955459032102246,0,0
+8,strict,2,Smoothed bicubic,"single policy, full delta",0,0,1,0.43580718123638534,0,0
+8,strict,2,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.490683369402528,0,0
+8,strict,2,Sharpened bicubic,"single policy, full delta",0,0,1,0.44646564446522585,0,0
+8,strict,2,Sharpened bicubic,"portfolio, delta/8",0,0,1,0.4982827533848659,0,0
+8,strict,2,Learned,"single policy, full delta",0,0,1,0.38845095042724936,0,0
+8,strict,2,Learned,"portfolio, delta/8",0,0,1,0.44613191925630613,0,0
+8,strict,2,Restoration-only pool,"single policy, full delta",0,0,1,0.39269662222676893,0,0
+8,strict,2,Restoration-only pool,"portfolio, delta/8",0,0,1,0.44753849413718944,0,0
+8,strict,2,All-action policy,"single policy, full delta",0,0,1,0.3960655796462355,0,0
+8,strict,2,All-action policy,"portfolio, delta/8",0,0,1,0.46036174404375885,0,0
+8,strict,3,Acquired image,"single policy, full delta",0,0,1,0.4287865285032922,0,0
+8,strict,3,Acquired image,"portfolio, delta/8",0,0,1,0.4807316042037337,0,0
+8,strict,3,Bilinear,"single policy, full delta",0,0,1,0.38776992102297275,0,0
+8,strict,3,Bilinear,"portfolio, delta/8",0,0,1,0.4399101587850507,0,0
+8,strict,3,Bicubic,"single policy, full delta",0,0,1,0.4309655810261259,0,0
+8,strict,3,Bicubic,"portfolio, delta/8",0,0,1,0.484107767171033,0,0
+8,strict,3,Smoothed bicubic,"single policy, full delta",0,0,1,0.40350896271650766,0,0
+8,strict,3,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.4557662670924821,0,0
+8,strict,3,Sharpened bicubic,"single policy, full delta",1,0,1,0.44689287248359055,0,0
+8,strict,3,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.5000044970221016,0,0
+8,strict,3,Learned,"single policy, full delta",0,0,1,0.42699923672800383,0,0
+8,strict,3,Learned,"portfolio, delta/8",0,0,1,0.48098651944930193,0,0
+8,strict,3,Restoration-only pool,"single policy, full delta",0,0,1,0.44401237203664595,0,0
+8,strict,3,Restoration-only pool,"portfolio, delta/8",0,0,1,0.4959417878090503,0,0
+8,strict,3,All-action policy,"single policy, full delta",0,0,1,0.44401237203664595,0,0
+8,strict,3,All-action policy,"portfolio, delta/8",0,0,1,0.4959417878090503,0,0
+8,strict,4,Acquired image,"single policy, full delta",0,0,1,0.44143940962027906,0,0
+8,strict,4,Acquired image,"portfolio, delta/8",0,0,1,0.4989075847915714,0,0
+8,strict,4,Bilinear,"single policy, full delta",0,0,1,0.3598323356579653,0,0
+8,strict,4,Bilinear,"portfolio, delta/8",0,0,1,0.41330092758546433,0,0
+8,strict,4,Bicubic,"single policy, full delta",0,0,1,0.4309655810261259,0,0
+8,strict,4,Bicubic,"portfolio, delta/8",0,0,1,0.484107767171033,0,0
+8,strict,4,Smoothed bicubic,"single policy, full delta",0,0,1,0.38800823220505204,0,0
+8,strict,4,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.4413855232983733,0,0
+8,strict,4,Sharpened bicubic,"single policy, full delta",1,0,1,0.41173663665248833,0,0
+8,strict,4,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.4670462167446986,0,0
+8,strict,4,Learned,"single policy, full delta",0,0,1,0.3456521092293119,0,0
+8,strict,4,Learned,"portfolio, delta/8",0,0,1,0.38613479658400174,0,0
+8,strict,4,Restoration-only pool,"single policy, full delta",0,0,1,0.4079332880914912,0,0
+8,strict,4,Restoration-only pool,"portfolio, delta/8",0,0,1,0.45943865688920943,0,0
+8,strict,4,All-action policy,"single policy, full delta",0,0,1,0.4230685158876941,0,0
+8,strict,4,All-action policy,"portfolio, delta/8",0,0,1,0.47462504934670435,0,0
+8,strict,5,Acquired image,"single policy, full delta",0,0,1,0.367544274125585,0,0
+8,strict,5,Acquired image,"portfolio, delta/8",0,0,1,0.419523173295537,0,0
+8,strict,5,Bilinear,"single policy, full delta",0,0,1,0.366088796822517,0,0
+8,strict,5,Bilinear,"portfolio, delta/8",0,0,1,0.41879438493649745,0,0
+8,strict,5,Bicubic,"single policy, full delta",0,0,1,0.45007786263956917,0,0
+8,strict,5,Bicubic,"portfolio, delta/8",0,0,1,0.5023753472749418,0,0
+8,strict,5,Smoothed bicubic,"single policy, full delta",0,0,1,0.37138142548252484,0,0
+8,strict,5,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.4245792828762903,0,0
+8,strict,5,Sharpened bicubic,"single policy, full delta",1,0,1,0.3957291060559484,0,0
+8,strict,5,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.45761666808298707,0,0
+8,strict,5,Learned,"single policy, full delta",0,0,1,0.37682779987656295,0,0
+8,strict,5,Learned,"portfolio, delta/8",0,0,1,0.43052315167271343,0,0
+8,strict,5,Restoration-only pool,"single policy, full delta",0,0,1,0.42699923672800383,0,0
+8,strict,5,Restoration-only pool,"portfolio, delta/8",0,0,1,0.4807316042037337,0,0
+8,strict,5,All-action policy,"single policy, full delta",0,0,1,0.422729996556143,0,0
+8,strict,5,All-action policy,"portfolio, delta/8",0,0,1,0.4776020528564585,0,0
+12,tolerant,1,Acquired image,"single policy, full delta",0,0,1,0.16915162947175352,0,0
+12,tolerant,1,Acquired image,"portfolio, delta/8",0,0,1,0.23267850122555447,0,0
+12,tolerant,1,Bilinear,"single policy, full delta",0,0,1,0.15331755395727817,0,0
+12,tolerant,1,Bilinear,"portfolio, delta/8",0,0,1,0.2159947930571376,0,0
+12,tolerant,1,Bicubic,"single policy, full delta",0,0,1,0.13585064679854747,2,1
+12,tolerant,1,Bicubic,"portfolio, delta/8",0,0,1,0.19820464273753938,0,0
+12,tolerant,1,Smoothed bicubic,"single policy, full delta",1,0,1,0.13294591102652337,1,1
+12,tolerant,1,Smoothed bicubic,"portfolio, delta/8",1,0,1,0.21468859341993957,0,0
+12,tolerant,1,Sharpened bicubic,"single policy, full delta",0,0,1,0.15850717439163578,0,0
+12,tolerant,1,Sharpened bicubic,"portfolio, delta/8",0,0,1,0.22980181967548546,0,0
+12,tolerant,1,Learned,"single policy, full delta",0,0,1,0.14409039131834475,2,1
+12,tolerant,1,Learned,"portfolio, delta/8",0,0,1,0.2097453440284674,0,0
+12,tolerant,1,Restoration-only pool,"single policy, full delta",0,1,2,0.12850103634130067,3,0
+12,tolerant,1,Restoration-only pool,"portfolio, delta/8",0,0,1,0.18786326460169797,0,0
+12,tolerant,1,All-action policy,"single policy, full delta",0,1,2,0.12850103634130067,3,0
+12,tolerant,1,All-action policy,"portfolio, delta/8",0,0,1,0.18786326460169797,0,0
+12,tolerant,2,Acquired image,"single policy, full delta",0,0,1,0.19812213163688158,0,0
+12,tolerant,2,Acquired image,"portfolio, delta/8",0,0,1,0.2705574400046304,0,0
+12,tolerant,2,Bilinear,"single policy, full delta",0,0,1,0.18289246975564633,0,0
+12,tolerant,2,Bilinear,"portfolio, delta/8",0,0,1,0.2633294648919168,0,0
+12,tolerant,2,Bicubic,"single policy, full delta",1,0,1,0.19020396669201167,0,0
+12,tolerant,2,Bicubic,"portfolio, delta/8",1,0,1,0.27328409639720375,0,0
+12,tolerant,2,Smoothed bicubic,"single policy, full delta",0,0,1,0.20672537900806995,0,0
+12,tolerant,2,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.2928923316269798,0,0
+12,tolerant,2,Sharpened bicubic,"single policy, full delta",0,0,1,0.16156611126074005,0,0
+12,tolerant,2,Sharpened bicubic,"portfolio, delta/8",0,0,1,0.24813512287501943,0,0
+12,tolerant,2,Learned,"single policy, full delta",0,0,1,0.13984946027422598,5,1
+12,tolerant,2,Learned,"portfolio, delta/8",0,0,1,0.20381246806242348,0,0
+12,tolerant,2,Restoration-only pool,"single policy, full delta",0,0,1,0.15850717439163578,0,0
+12,tolerant,2,Restoration-only pool,"portfolio, delta/8",0,0,1,0.22128504090942608,0,0
+12,tolerant,2,All-action policy,"single policy, full delta",0,0,1,0.15850717439163578,0,0
+12,tolerant,2,All-action policy,"portfolio, delta/8",0,0,1,0.22683955065444814,0,0
+12,tolerant,3,Acquired image,"single policy, full delta",0,0,1,0.14409039131834475,1,1
+12,tolerant,3,Acquired image,"portfolio, delta/8",0,0,1,0.2097453440284674,0,0
+12,tolerant,3,Bilinear,"single policy, full delta",0,0,1,0.18289246975564633,0,0
+12,tolerant,3,Bilinear,"portfolio, delta/8",0,0,1,0.2633294648919168,0,0
+12,tolerant,3,Bicubic,"single policy, full delta",0,0,1,0.16473473302405445,0,0
+12,tolerant,3,Bicubic,"portfolio, delta/8",0,0,1,0.22683955065444814,0,0
+12,tolerant,3,Smoothed bicubic,"single policy, full delta",0,0,1,0.13910834066826516,2,1
+12,tolerant,3,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.22412099376946884,0,0
+12,tolerant,3,Sharpened bicubic,"single policy, full delta",1,0,1,0.16338838109952247,0,0
+12,tolerant,3,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.21790006062223857,0,0
+12,tolerant,3,Learned,"single policy, full delta",0,0,1,0.27009978496663367,0,0
+12,tolerant,3,Learned,"portfolio, delta/8",0,0,1,0.3390594734729732,0,0
+12,tolerant,3,Restoration-only pool,"single policy, full delta",0,0,1,0.16156611126074005,0,0
+12,tolerant,3,Restoration-only pool,"portfolio, delta/8",0,0,1,0.25809912485689124,0,0
+12,tolerant,3,All-action policy,"single policy, full delta",0,0,1,0.16156611126074005,0,0
+12,tolerant,3,All-action policy,"portfolio, delta/8",0,0,1,0.22683955065444814,0,0
+12,tolerant,4,Acquired image,"single policy, full delta",0,0,1,0.2195230683231269,0,0
+12,tolerant,4,Acquired image,"portfolio, delta/8",0,0,1,0.2829441685199746,0,0
+12,tolerant,4,Bilinear,"single policy, full delta",0,0,1,0.18946446742553866,0,0
+12,tolerant,4,Bilinear,"portfolio, delta/8",0,0,1,0.2538731590832825,0,0
+12,tolerant,4,Bicubic,"single policy, full delta",0,0,1,0.19812213163688158,0,0
+12,tolerant,4,Bicubic,"portfolio, delta/8",0,0,1,0.28401331910421923,0,0
+12,tolerant,4,Smoothed bicubic,"single policy, full delta",1,0,1,0.16983122300038342,0,0
+12,tolerant,4,Smoothed bicubic,"portfolio, delta/8",1,0,1,0.24543372842884,0,0
+12,tolerant,4,Sharpened bicubic,"single policy, full delta",0,0,1,0.25416973645091434,0,0
+12,tolerant,4,Sharpened bicubic,"portfolio, delta/8",0,0,1,0.3324554538676656,0,0
+12,tolerant,4,Learned,"single policy, full delta",0,0,1,0.15331755395727817,0,0
+12,tolerant,4,Learned,"portfolio, delta/8",0,0,1,0.22683955065444814,0,0
+12,tolerant,4,Restoration-only pool,"single policy, full delta",0,0,1,0.16156611126074005,0,0
+12,tolerant,4,Restoration-only pool,"portfolio, delta/8",0,0,1,0.25809912485689124,0,0
+12,tolerant,4,All-action policy,"single policy, full delta",0,0,1,0.16156611126074005,0,0
+12,tolerant,4,All-action policy,"portfolio, delta/8",0,0,1,0.25809912485689124,0,0
+12,tolerant,5,Acquired image,"single policy, full delta",0,0,1,0.15276510530744303,0,0
+12,tolerant,5,Acquired image,"portfolio, delta/8",0,0,1,0.21095048151334983,0,0
+12,tolerant,5,Bilinear,"single policy, full delta",0,0,1,0.16473473302405445,0,0
+12,tolerant,5,Bilinear,"portfolio, delta/8",0,0,1,0.22683955065444814,0,0
+12,tolerant,5,Bicubic,"single policy, full delta",0,0,1,0.2705516993045313,0,0
+12,tolerant,5,Bicubic,"portfolio, delta/8",0,0,1,0.36303692719384106,0,0
+12,tolerant,5,Smoothed bicubic,"single policy, full delta",0,0,1,0.16983122300038342,0,0
+12,tolerant,5,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.24384193757439618,0,0
+12,tolerant,5,Sharpened bicubic,"single policy, full delta",1,0,1,0.17074972298248087,0,0
+12,tolerant,5,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.2718137047489127,0,0
+12,tolerant,5,Learned,"single policy, full delta",0,0,1,0.21505872596224146,0,0
+12,tolerant,5,Learned,"portfolio, delta/8",0,0,1,0.27268377291418416,0,0
+12,tolerant,5,Restoration-only pool,"single policy, full delta",0,0,1,0.16983122300038342,0,0
+12,tolerant,5,Restoration-only pool,"portfolio, delta/8",0,0,1,0.24543372842884,0,0
+12,tolerant,5,All-action policy,"single policy, full delta",0,0,1,0.16983122300038342,0,0
+12,tolerant,5,All-action policy,"portfolio, delta/8",0,0,1,0.24543372842884,0,0
+12,strict,1,Acquired image,"single policy, full delta",0,0,1,0.355939740394408,0,0
+12,strict,1,Acquired image,"portfolio, delta/8",0,0,1,0.39656791003466635,0,0
+12,strict,1,Bilinear,"single policy, full delta",0,0,1,0.355939740394408,0,0
+12,strict,1,Bilinear,"portfolio, delta/8",0,0,1,0.39656791003466635,0,0
+12,strict,1,Bicubic,"single policy, full delta",0,0,1,0.33517757446370805,0,0
+12,strict,1,Bicubic,"portfolio, delta/8",0,0,1,0.38234278160948576,0,0
+12,strict,1,Smoothed bicubic,"single policy, full delta",0,0,1,0.36094357006712136,0,0
+12,strict,1,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.4019954243240758,0,0
+12,strict,1,Sharpened bicubic,"single policy, full delta",1,0,1,0.3446259456610564,0,0
+12,strict,1,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.39656791003466635,0,0
+12,strict,1,Learned,"single policy, full delta",0,0,1,0.35511852088981194,0,0
+12,strict,1,Learned,"portfolio, delta/8",0,0,1,0.39586029769776393,0,0
+12,strict,1,Restoration-only pool,"single policy, full delta",0,0,1,0.35107162010132026,0,0
+12,strict,1,Restoration-only pool,"portfolio, delta/8",0,0,1,0.4019954243240758,0,0
+12,strict,1,All-action policy,"single policy, full delta",0,0,1,0.366088796822517,0,0
+12,strict,1,All-action policy,"portfolio, delta/8",0,0,1,0.4183480874126911,0,0
+12,strict,2,Acquired image,"single policy, full delta",0,0,1,0.4053662523712772,0,0
+12,strict,2,Acquired image,"portfolio, delta/8",0,0,1,0.4751125473203807,0,0
+12,strict,2,Bilinear,"single policy, full delta",0,0,1,0.4161799105101438,0,0
+12,strict,2,Bilinear,"portfolio, delta/8",0,0,1,0.4762526507249152,0,0
+12,strict,2,Bicubic,"single policy, full delta",1,0,1,0.38249199155982966,0,0
+12,strict,2,Bicubic,"portfolio, delta/8",1,0,1,0.445470874442362,0,0
+12,strict,2,Smoothed bicubic,"single policy, full delta",0,0,1,0.43422115093534336,0,0
+12,strict,2,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.491603583115389,0,0
+12,strict,2,Sharpened bicubic,"single policy, full delta",0,0,1,0.4471130768469394,0,0
+12,strict,2,Sharpened bicubic,"portfolio, delta/8",0,0,1,0.4982827533848659,0,0
+12,strict,2,Learned,"single policy, full delta",0,0,1,0.3822347824698008,0,0
+12,strict,2,Learned,"portfolio, delta/8",0,0,1,0.4391747881130296,0,0
+12,strict,2,Restoration-only pool,"single policy, full delta",0,0,1,0.3707307835068863,0,0
+12,strict,2,Restoration-only pool,"portfolio, delta/8",0,0,1,0.4363760017822873,0,0
+12,strict,2,All-action policy,"single policy, full delta",0,0,1,0.37191536487850213,0,0
+12,strict,2,All-action policy,"portfolio, delta/8",0,0,1,0.4363760017822873,0,0
+12,strict,3,Acquired image,"single policy, full delta",0,0,1,0.4287865285032922,0,0
+12,strict,3,Acquired image,"portfolio, delta/8",0,0,1,0.4807316042037337,0,0
+12,strict,3,Bilinear,"single policy, full delta",0,0,1,0.38776992102297275,0,0
+12,strict,3,Bilinear,"portfolio, delta/8",0,0,1,0.43959575148028296,0,0
+12,strict,3,Bicubic,"single policy, full delta",0,0,1,0.4332994137889867,0,0
+12,strict,3,Bicubic,"portfolio, delta/8",0,0,1,0.48772205427995885,0,0
+12,strict,3,Smoothed bicubic,"single policy, full delta",0,0,1,0.3931939582051438,0,0
+12,strict,3,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.4457824513536585,0,0
+12,strict,3,Sharpened bicubic,"single policy, full delta",1,0,1,0.44689287248359055,0,0
+12,strict,3,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.5000044970221016,0,0
+12,strict,3,Learned,"single policy, full delta",0,0,1,0.42699923672800383,0,0
+12,strict,3,Learned,"portfolio, delta/8",0,0,1,0.47802619252788225,0,0
+12,strict,3,Restoration-only pool,"single policy, full delta",0,0,1,0.4371300488591503,0,0
+12,strict,3,Restoration-only pool,"portfolio, delta/8",0,0,1,0.490683369402528,0,0
+12,strict,3,All-action policy,"single policy, full delta",0,0,1,0.44401237203664595,0,0
+12,strict,3,All-action policy,"portfolio, delta/8",0,0,1,0.4959417878090503,0,0
+12,strict,4,Acquired image,"single policy, full delta",0,0,1,0.44970603330518644,0,0
+12,strict,4,Acquired image,"portfolio, delta/8",0,0,1,0.5064250276304196,0,0
+12,strict,4,Bilinear,"single policy, full delta",0,0,1,0.3646292886141564,0,0
+12,strict,4,Bilinear,"portfolio, delta/8",0,0,1,0.4191912490220691,0,0
+12,strict,4,Bicubic,"single policy, full delta",0,0,1,0.42699923672800383,0,0
+12,strict,4,Bicubic,"portfolio, delta/8",0,0,1,0.48098651944930193,0,0
+12,strict,4,Smoothed bicubic,"single policy, full delta",0,0,1,0.38800823220505204,0,0
+12,strict,4,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.4413855232983733,0,0
+12,strict,4,Sharpened bicubic,"single policy, full delta",1,0,1,0.41461808044466625,0,0
+12,strict,4,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.4729725097063328,0,0
+12,strict,4,Learned,"single policy, full delta",0,0,1,0.340884940386009,0,0
+12,strict,4,Learned,"portfolio, delta/8",0,0,1,0.38613479658400174,0,0
+12,strict,4,Restoration-only pool,"single policy, full delta",0,0,1,0.39269662222676893,0,0
+12,strict,4,Restoration-only pool,"portfolio, delta/8",0,0,1,0.44410205674960035,0,0
+12,strict,4,All-action policy,"single policy, full delta",0,0,1,0.41346032932701116,0,0
+12,strict,4,All-action policy,"portfolio, delta/8",0,0,1,0.4653728189333543,0,0
+12,strict,5,Acquired image,"single policy, full delta",0,0,1,0.3957291060559484,0,0
+12,strict,5,Acquired image,"portfolio, delta/8",0,0,1,0.45761666808298707,0,0
+12,strict,5,Bilinear,"single policy, full delta",0,0,1,0.37042335413853955,0,0
+12,strict,5,Bilinear,"portfolio, delta/8",0,0,1,0.4199057004687358,0,0
+12,strict,5,Bicubic,"single policy, full delta",0,0,1,0.45304844347485185,0,0
+12,strict,5,Bicubic,"portfolio, delta/8",0,0,1,0.5045674841068957,0,0
+12,strict,5,Smoothed bicubic,"single policy, full delta",0,0,1,0.3817435858489616,0,0
+12,strict,5,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.4220855274268782,0,0
+12,strict,5,Sharpened bicubic,"single policy, full delta",1,0,1,0.3957291060559484,0,0
+12,strict,5,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.45761666808298707,0,0
+12,strict,5,Learned,"single policy, full delta",0,0,1,0.37682779987656295,0,0
+12,strict,5,Learned,"portfolio, delta/8",0,0,1,0.43052315167271343,0,0
+12,strict,5,Restoration-only pool,"single policy, full delta",0,0,1,0.4287865285032922,0,0
+12,strict,5,Restoration-only pool,"portfolio, delta/8",0,0,1,0.4807316042037337,0,0
+12,strict,5,All-action policy,"single policy, full delta",0,0,1,0.44462329581884186,0,0
+12,strict,5,All-action policy,"portfolio, delta/8",0,0,1,0.5023753472749418,0,0
+16,tolerant,1,Acquired image,"single policy, full delta",0,0,1,0.16397439474530717,0,0
+16,tolerant,1,Acquired image,"portfolio, delta/8",0,0,1,0.2373623117209894,0,0
+16,tolerant,1,Bilinear,"single policy, full delta",0,0,1,0.15276510530744303,0,0
+16,tolerant,1,Bilinear,"portfolio, delta/8",0,0,1,0.21095048151334983,0,0
+16,tolerant,1,Bicubic,"single policy, full delta",0,0,1,0.14915196127321298,1,1
+16,tolerant,1,Bicubic,"portfolio, delta/8",0,0,1,0.2061354274415601,0,0
+16,tolerant,1,Smoothed bicubic,"single policy, full delta",1,0,1,0.10883035576078481,2,1
+16,tolerant,1,Smoothed bicubic,"portfolio, delta/8",1,0,1,0.17732906390325634,0,0
+16,tolerant,1,Sharpened bicubic,"single policy, full delta",0,0,1,0.15850717439163578,0,0
+16,tolerant,1,Sharpened bicubic,"portfolio, delta/8",0,0,1,0.22980181967548546,0,0
+16,tolerant,1,Learned,"single policy, full delta",0,0,1,0.14409039131834475,1,1
+16,tolerant,1,Learned,"portfolio, delta/8",0,0,1,0.2097453440284674,0,0
+16,tolerant,1,Restoration-only pool,"single policy, full delta",0,1,4,0.13585064679854747,1,0
+16,tolerant,1,Restoration-only pool,"portfolio, delta/8",0,0,1,0.19820464273753938,0,0
+16,tolerant,1,All-action policy,"single policy, full delta",0,1,4,0.13585064679854747,1,0
+16,tolerant,1,All-action policy,"portfolio, delta/8",0,0,1,0.19820464273753938,0,0
+16,tolerant,2,Acquired image,"single policy, full delta",0,0,1,0.2195230683231269,0,0
+16,tolerant,2,Acquired image,"portfolio, delta/8",0,0,1,0.2829441685199746,0,0
+16,tolerant,2,Bilinear,"single policy, full delta",0,0,1,0.20672537900806995,0,0
+16,tolerant,2,Bilinear,"portfolio, delta/8",0,0,1,0.27813798120323574,0,0
+16,tolerant,2,Bicubic,"single policy, full delta",1,0,1,0.18289246975564633,0,0
+16,tolerant,2,Bicubic,"portfolio, delta/8",1,0,1,0.2633294648919168,0,0
+16,tolerant,2,Smoothed bicubic,"single policy, full delta",0,0,1,0.19812213163688158,0,0
+16,tolerant,2,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.2751177352525323,0,0
+16,tolerant,2,Sharpened bicubic,"single policy, full delta",0,0,1,0.15850717439163578,0,0
+16,tolerant,2,Sharpened bicubic,"portfolio, delta/8",0,0,1,0.22980181967548546,0,0
+16,tolerant,2,Learned,"single policy, full delta",0,0,1,0.14409039131834475,4,1
+16,tolerant,2,Learned,"portfolio, delta/8",0,0,1,0.2097453440284674,0,0
+16,tolerant,2,Restoration-only pool,"single policy, full delta",0,0,1,0.16054216738744537,0,0
+16,tolerant,2,Restoration-only pool,"portfolio, delta/8",0,0,1,0.22128504090942608,0,0
+16,tolerant,2,All-action policy,"single policy, full delta",0,0,1,0.16054216738744537,0,0
+16,tolerant,2,All-action policy,"portfolio, delta/8",0,0,1,0.22128504090942608,0,0
+16,tolerant,3,Acquired image,"single policy, full delta",0,0,1,0.18394346817692872,0,0
+16,tolerant,3,Acquired image,"portfolio, delta/8",0,0,1,0.2521368564036059,0,0
+16,tolerant,3,Bilinear,"single policy, full delta",0,0,1,0.19020396669201167,0,0
+16,tolerant,3,Bilinear,"portfolio, delta/8",0,0,1,0.2666096234031629,0,0
+16,tolerant,3,Bicubic,"single policy, full delta",0,0,1,0.1787342875974976,0,0
+16,tolerant,3,Bicubic,"portfolio, delta/8",0,0,1,0.24252974151223153,0,0
+16,tolerant,3,Smoothed bicubic,"single policy, full delta",0,0,1,0.13910834066826516,2,1
+16,tolerant,3,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.22412099376946884,0,0
+16,tolerant,3,Sharpened bicubic,"single policy, full delta",1,0,1,0.18289246975564633,0,0
+16,tolerant,3,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.2528382363815941,0,0
+16,tolerant,3,Learned,"single policy, full delta",0,0,1,0.2161061642068473,0,0
+16,tolerant,3,Learned,"portfolio, delta/8",0,0,1,0.3081821631095901,0,0
+16,tolerant,3,Restoration-only pool,"single policy, full delta",0,0,1,0.17074972298248087,0,0
+16,tolerant,3,Restoration-only pool,"portfolio, delta/8",0,0,1,0.2521368564036059,0,0
+16,tolerant,3,All-action policy,"single policy, full delta",0,0,1,0.17074972298248087,0,0
+16,tolerant,3,All-action policy,"portfolio, delta/8",0,0,1,0.24530117352725797,0,0
+16,tolerant,4,Acquired image,"single policy, full delta",0,0,1,0.23054285080233342,0,0
+16,tolerant,4,Acquired image,"portfolio, delta/8",0,0,1,0.29650868820144827,0,0
+16,tolerant,4,Bilinear,"single policy, full delta",0,0,1,0.19607849681256045,0,0
+16,tolerant,4,Bilinear,"portfolio, delta/8",0,0,1,0.2540040096878002,0,0
+16,tolerant,4,Bicubic,"single policy, full delta",0,0,1,0.20672537900806995,0,0
+16,tolerant,4,Bicubic,"portfolio, delta/8",0,0,1,0.29560999226270535,0,0
+16,tolerant,4,Smoothed bicubic,"single policy, full delta",1,0,1,0.17381130653830862,0,0
+16,tolerant,4,Smoothed bicubic,"portfolio, delta/8",1,0,1,0.23882416306453083,0,0
+16,tolerant,4,Sharpened bicubic,"single policy, full delta",0,0,1,0.2883720089910313,0,0
+16,tolerant,4,Sharpened bicubic,"portfolio, delta/8",0,0,1,0.35605472301579943,0,0
+16,tolerant,4,Learned,"single policy, full delta",0,0,1,0.16054216738744537,0,0
+16,tolerant,4,Learned,"portfolio, delta/8",0,0,1,0.22128504090942608,0,0
+16,tolerant,4,Restoration-only pool,"single policy, full delta",0,0,1,0.17074972298248087,0,0
+16,tolerant,4,Restoration-only pool,"portfolio, delta/8",0,0,1,0.2718137047489127,0,0
+16,tolerant,4,All-action policy,"single policy, full delta",0,0,1,0.17074972298248087,0,0
+16,tolerant,4,All-action policy,"portfolio, delta/8",0,0,1,0.2718137047489127,0,0
+16,tolerant,5,Acquired image,"single policy, full delta",0,0,1,0.15276510530744303,0,0
+16,tolerant,5,Acquired image,"portfolio, delta/8",0,0,1,0.21095048151334983,0,0
+16,tolerant,5,Bilinear,"single policy, full delta",0,0,1,0.16473473302405445,0,0
+16,tolerant,5,Bilinear,"portfolio, delta/8",0,0,1,0.22683955065444814,0,0
+16,tolerant,5,Bicubic,"single policy, full delta",0,0,1,0.28261852488586087,0,0
+16,tolerant,5,Bicubic,"portfolio, delta/8",0,0,1,0.36567106201416666,0,0
+16,tolerant,5,Smoothed bicubic,"single policy, full delta",0,0,1,0.16397439474530717,0,0
+16,tolerant,5,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.2373623117209894,0,0
+16,tolerant,5,Sharpened bicubic,"single policy, full delta",1,0,1,0.17074972298248087,0,0
+16,tolerant,5,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.2718137047489127,0,0
+16,tolerant,5,Learned,"single policy, full delta",0,0,1,0.20156058792150391,0,0
+16,tolerant,5,Learned,"portfolio, delta/8",0,0,1,0.27268377291418416,0,0
+16,tolerant,5,Restoration-only pool,"single policy, full delta",0,0,1,0.15850717439163578,0,0
+16,tolerant,5,Restoration-only pool,"portfolio, delta/8",0,0,1,0.22980181967548546,0,0
+16,tolerant,5,All-action policy,"single policy, full delta",0,0,1,0.15850717439163578,0,0
+16,tolerant,5,All-action policy,"portfolio, delta/8",0,0,1,0.22980181967548546,0,0
+16,strict,1,Acquired image,"single policy, full delta",0,0,1,0.355939740394408,0,0
+16,strict,1,Acquired image,"portfolio, delta/8",0,0,1,0.39656791003466635,0,0
+16,strict,1,Bilinear,"single policy, full delta",0,0,1,0.355939740394408,0,0
+16,strict,1,Bilinear,"portfolio, delta/8",0,0,1,0.39656791003466635,0,0
+16,strict,1,Bicubic,"single policy, full delta",0,0,1,0.33517757446370805,0,0
+16,strict,1,Bicubic,"portfolio, delta/8",0,0,1,0.37863758898316185,0,0
+16,strict,1,Smoothed bicubic,"single policy, full delta",0,0,1,0.36094357006712136,0,0
+16,strict,1,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.4019954243240758,0,0
+16,strict,1,Sharpened bicubic,"single policy, full delta",1,0,1,0.34955109733782674,0,0
+16,strict,1,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.4019954243240758,0,0
+16,strict,1,Learned,"single policy, full delta",0,0,1,0.35511852088981194,0,0
+16,strict,1,Learned,"portfolio, delta/8",0,0,1,0.39586029769776393,0,0
+16,strict,1,Restoration-only pool,"single policy, full delta",0,0,1,0.33517757446370805,0,0
+16,strict,1,Restoration-only pool,"portfolio, delta/8",0,0,1,0.38613479658400174,0,0
+16,strict,1,All-action policy,"single policy, full delta",0,0,1,0.35107162010132026,0,0
+16,strict,1,All-action policy,"portfolio, delta/8",0,0,1,0.4019954243240758,0,0
+16,strict,2,Acquired image,"single policy, full delta",0,0,1,0.4233882646604119,0,0
+16,strict,2,Acquired image,"portfolio, delta/8",0,0,1,0.4921899137434044,0,0
+16,strict,2,Bilinear,"single policy, full delta",0,0,1,0.4161799105101438,0,0
+16,strict,2,Bilinear,"portfolio, delta/8",0,0,1,0.4762526507249152,0,0
+16,strict,2,Bicubic,"single policy, full delta",1,0,1,0.398030192681915,0,0
+16,strict,2,Bicubic,"portfolio, delta/8",1,0,1,0.4531332311948811,0,0
+16,strict,2,Smoothed bicubic,"single policy, full delta",0,0,1,0.43580718123638534,0,0
+16,strict,2,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.491603583115389,0,0
+16,strict,2,Sharpened bicubic,"single policy, full delta",0,0,1,0.4471130768469394,0,0
+16,strict,2,Sharpened bicubic,"portfolio, delta/8",0,0,1,0.4982827533848659,0,0
+16,strict,2,Learned,"single policy, full delta",0,0,1,0.3884417855832339,0,0
+16,strict,2,Learned,"portfolio, delta/8",0,0,1,0.4391747881130296,0,0
+16,strict,2,Restoration-only pool,"single policy, full delta",0,0,1,0.3883612757621381,0,0
+16,strict,2,Restoration-only pool,"portfolio, delta/8",0,0,1,0.4444962041052486,0,0
+16,strict,2,All-action policy,"single policy, full delta",0,0,1,0.368152901128835,0,0
+16,strict,2,All-action policy,"portfolio, delta/8",0,0,1,0.4274044613153173,0,0
+16,strict,3,Acquired image,"single policy, full delta",0,0,1,0.4287865285032922,0,0
+16,strict,3,Acquired image,"portfolio, delta/8",0,0,1,0.4807316042037337,0,0
+16,strict,3,Bilinear,"single policy, full delta",0,0,1,0.38776992102297275,0,0
+16,strict,3,Bilinear,"portfolio, delta/8",0,0,1,0.43959575148028296,0,0
+16,strict,3,Bicubic,"single policy, full delta",0,0,1,0.42699923672800383,0,0
+16,strict,3,Bicubic,"portfolio, delta/8",0,0,1,0.48098651944930193,0,0
+16,strict,3,Smoothed bicubic,"single policy, full delta",0,0,1,0.3931939582051438,0,0
+16,strict,3,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.4457824513536585,0,0
+16,strict,3,Sharpened bicubic,"single policy, full delta",1,0,1,0.4362597996269653,0,0
+16,strict,3,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.497434894582146,0,0
+16,strict,3,Learned,"single policy, full delta",0,0,1,0.42699923672800383,0,0
+16,strict,3,Learned,"portfolio, delta/8",0,0,1,0.4708886264253885,0,0
+16,strict,3,Restoration-only pool,"single policy, full delta",0,0,1,0.4371300488591503,0,0
+16,strict,3,Restoration-only pool,"portfolio, delta/8",0,0,1,0.490683369402528,0,0
+16,strict,3,All-action policy,"single policy, full delta",0,0,1,0.4371300488591503,0,0
+16,strict,3,All-action policy,"portfolio, delta/8",0,0,1,0.490683369402528,0,0
+16,strict,4,Acquired image,"single policy, full delta",0,0,1,0.44970603330518644,0,0
+16,strict,4,Acquired image,"portfolio, delta/8",0,0,1,0.5064250276304196,0,0
+16,strict,4,Bilinear,"single policy, full delta",0,0,1,0.36520102713081454,0,0
+16,strict,4,Bilinear,"portfolio, delta/8",0,0,1,0.4191912490220691,0,0
+16,strict,4,Bicubic,"single policy, full delta",0,0,1,0.42699923672800383,0,0
+16,strict,4,Bicubic,"portfolio, delta/8",0,0,1,0.48098651944930193,0,0
+16,strict,4,Smoothed bicubic,"single policy, full delta",0,0,1,0.3987701635529261,0,0
+16,strict,4,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.45181023424205907,0,0
+16,strict,4,Sharpened bicubic,"single policy, full delta",1,0,1,0.41461808044466625,0,0
+16,strict,4,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.4729725097063328,0,0
+16,strict,4,Learned,"single policy, full delta",0,0,1,0.34633381834144306,0,0
+16,strict,4,Learned,"portfolio, delta/8",0,0,1,0.38613479658400174,0,0
+16,strict,4,Restoration-only pool,"single policy, full delta",0,0,1,0.39269662222676893,0,0
+16,strict,4,Restoration-only pool,"portfolio, delta/8",0,0,1,0.44410205674960035,0,0
+16,strict,4,All-action policy,"single policy, full delta",0,0,1,0.41346032932701116,0,0
+16,strict,4,All-action policy,"portfolio, delta/8",0,0,1,0.4653728189333543,0,0
+16,strict,5,Acquired image,"single policy, full delta",0,0,1,0.3959578103455091,0,0
+16,strict,5,Acquired image,"portfolio, delta/8",0,0,1,0.4579995648136146,0,0
+16,strict,5,Bilinear,"single policy, full delta",0,0,1,0.3759129252277231,0,0
+16,strict,5,Bilinear,"portfolio, delta/8",0,0,1,0.4199057004687358,0,0
+16,strict,5,Bicubic,"single policy, full delta",0,0,1,0.44912076825279795,0,0
+16,strict,5,Bicubic,"portfolio, delta/8",0,0,1,0.5045674841068957,0,0
+16,strict,5,Smoothed bicubic,"single policy, full delta",0,0,1,0.3822347824698008,0,0
+16,strict,5,Smoothed bicubic,"portfolio, delta/8",0,0,1,0.4324268950854123,0,0
+16,strict,5,Sharpened bicubic,"single policy, full delta",1,0,1,0.38771520784647484,0,0
+16,strict,5,Sharpened bicubic,"portfolio, delta/8",1,0,1,0.45133011808699147,0,0
+16,strict,5,Learned,"single policy, full delta",0,0,1,0.37682779987656295,0,0
+16,strict,5,Learned,"portfolio, delta/8",0,0,1,0.43052315167271343,0,0
+16,strict,5,Restoration-only pool,"single policy, full delta",0,0,1,0.4287865285032922,0,0
+16,strict,5,Restoration-only pool,"portfolio, delta/8",0,0,1,0.4807316042037337,0,0
+16,strict,5,All-action policy,"single policy, full delta",0,0,1,0.44462329581884186,0,0
+16,strict,5,All-action policy,"portfolio, delta/8",0,0,1,0.5023753472749418,0,0

@@ -1,0 +1,16 @@
+{
+ "files": {
+  "test/observations.csv": "88accb514bb912122c74afaba6c8601e8efd1f0afe71b7a0c5f02c8f632e05e8",
+  "test/records_degraded_1.csv": "538660b0316b6692c0027378fde02a8752ff3cddafc2cead0673d8c7732ff11e",
+  "test/records_native_1.csv": "fb6865292c9e0a463a56ddfd2a8f5f387f771610d55d34d92d489bff4c1f1c9f",
+  "test/records_degraded_2.csv": "e0fc8f5162bcdac16b87a578a19e168bd2540d06ac913f5209b6dd2cfc5e26c8",
+  "test/records_native_2.csv": "b80c1269f2f2b3435bc4eb75d201b6bf6f903405f87b20a7683cc56ddbd76263",
+  "test/records_degraded_3.csv": "43e19f0b7255fb10cd820e1a796de8d62cfd03552e2d517f1be9605edcdc9dc0",
+  "test/records_native_3.csv": "70d58ea5e333d36ff85e4215ba04dd09e55f04e99af4f30053a3639afa8b00d0",
+  "test/records_degraded_4.csv": "18c5a4ed3f7da39ba094e4482c995770f9e741a21b8117ce7bde4c7aa0630017",
+  "test/records_native_4.csv": "950009b658f83491637bebcb58c4e76a1e5c8fef4800679c3c8e4c0d3635edc7",
+  "test/records_degraded_5.csv": "afd221cf4b1faf6de70ae2d6977e822aed44515d541aaf19ca68c78ed3eb76d2",
+  "test/records_native_5.csv": "ce056ab054d13dac6f526e41fd41a655c8057aeaba4be572593d7632eca5399f"
+ },
+ "records": "test/observations.csv"
+}

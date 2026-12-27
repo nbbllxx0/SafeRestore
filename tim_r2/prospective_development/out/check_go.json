@@ -1,0 +1,12 @@
+{
+ "designated": "degraded|1|0.15|portfolio_fixed_sequence",
+ "stage_count": 200,
+ "count_authors_functions": 200,
+ "count_frozen_orders": 200,
+ "draws_with_a_different_policy_gate_or_count": 0,
+ "draws": 200,
+ "required": 180,
+ "refitted_score_models_equal": true,
+ "draw_support_equals_first_version": true,
+ "confirmed": true
+}
